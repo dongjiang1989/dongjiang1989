@@ -3,9 +3,9 @@
 > **统计周期**：2025年5月12日 — 2025年5月25日
 > **用户**：[dongjiang1989](https://github.com/dongjiang1989)（dongjiang）
 > **身份**：Baidu && Alibaba && DiDi && Huawei | Beijing
-> **简介**：I like share！@prometheus & @agentgateway team member
-
-> **公开仓库数**：268 | **Followers**：108 | **Following**：42
+> **简介**：I like share！
+@prometheus & @agentgateway & @kubernetes-sigs team member. @ai-dynamo contributor
+> **公开仓库数**：270 | **Followers**：107 | **Following**：43
 
 ---
 
@@ -104,19 +104,19 @@ guilhermerossoni7-commits      █                    2%
 
 | 日期 | 活动数 | 活跃度 | 主要工作 |
 |------|--------|--------|----------|
-| **2025-05-12（一）** | **9** | █████████ | 9 项活动（yunshenliu92/prometheus, Scaling-Smart/prometheus-helm-charts, idadmin007/prometheus） |
-| **2025-05-13（二）** | **7** | ███████ | 7 项活动（wangw111/thanos, ChristianTryti/thanos-fork-of-fork, thanos-io/thanos） |
+| **2025-05-12（一）** | **9** | █████████ | 9 项活动（prometheus-community/helm-charts, Scaling-Smart/prometheus-helm-charts, thanos-io/thanos)） |
+| **2025-05-13（二）** | **7** | ███████ | 7 项活动（ChristianTryti/thanos-fork-of-fork, wangw111/thanos, kubeservice-stack/echo） |
 | 2025-05-14（三） | 1 | █░░░░ | Issue #81 |
-| **2025-05-15（四）** | **7** | ███████ | 7 项活动（kubernetes-sigs/controller-tools), kubernetes-sigs/controller-tools, prometheus-operator/prometheus-operator） |
+| **2025-05-15（四）** | **7** | ███████ | 7 项活动（jacobsee/usr-kubernetes-sigs-controller-tools, kubernetes-sigs/controller-tools, kubernetes-sigs/controller-tools)） |
 | 2025-05-16（五） | 2 | ██░░░ | PR #7526 (prometheus-operator/prometheus-operator); prometheus-operator/prometheus-operator: ignore is |
 | 2025-05-17（六） | 0 | ░░░░░ | — |
 | 2025-05-18（日） | 0 | ░░░░░ | — |
-| **2025-05-19（一）** | **7** | ███████ | 7 项活动（prometheus/prometheus), prometheus-operator/prometheus-operator), prometheus-operator/prometheus-operator） |
+| **2025-05-19（一）** | **7** | ███████ | 7 项活动（prometheus-operator/prometheus-operator), dongjiang1989/dongjiang1989, prometheus-operator/prometheus-operator） |
 | 2025-05-20（二） | 3 | ███░░ | PR #7547 (prometheus-operator/prometheus-operator); PR #7543 (prometheus-operator/prometheus-operator); prometheus-operator/prometheus-operator: add conve |
 | 2025-05-21（三） | 0 | ░░░░░ | — |
 | 2025-05-22（四） | 1 | █░░░░ | PR #16625 (prometheus/prometheus) |
 | 2025-05-23（五） | 0 | ░░░░░ | — |
-| **2025-05-24（六）** | **24** | ████████████████████ | 24 项活动（aimultiple-benchmark/prometheus-bench-cr-2, shawnlinator/beryl-seal, sg-scale/prometheus--v3.8.1） |
+| **2025-05-24（六）** | **24** | ████████████████████ | 24 项活动（embryo-zero/embryo-monitor, demogxp-mig/prometheus, aimultiple-benchmark/prometheus-bench-cp-2） |
 | 2025-05-25（日） | 0 | ░░░░░ | — |
 
 > **活跃高峰**：2025-05-24（24 次活动）为最高峰。
@@ -332,4 +332,4 @@ guilhermerossoni7-commits      █                    2%
 
 ---
 
-*报告生成时间：2026-11-23 | 数据来源：GitHub Search API, Events API*
+*报告生成时间：2026-11-30 | 数据来源：GitHub Search API, Events API*

@@ -3,9 +3,9 @@
 > **统计周期**：2025年4月14日 — 2025年4月27日
 > **用户**：[dongjiang1989](https://github.com/dongjiang1989)（dongjiang）
 > **身份**：Baidu && Alibaba && DiDi && Huawei | Beijing
-> **简介**：I like share！@prometheus & @agentgateway team member
-
-> **公开仓库数**：268 | **Followers**：108 | **Following**：42
+> **简介**：I like share！
+@prometheus & @agentgateway & @kubernetes-sigs team member. @ai-dynamo contributor
+> **公开仓库数**：270 | **Followers**：107 | **Following**：43
 
 ---
 
@@ -15,18 +15,18 @@
 
 | 维度 | 数值 |
 |------|------|
-| 涉及组织数 | **26** 个 |
-| 涉及仓库数 | **35** 个 |
+| 涉及组织数 | **27** 个 |
+| 涉及仓库数 | **36** 个 |
 | Pull Request 数 | **23** 个（已合并 21，开放 2） |
 | Issue 数 | **0** 个 |
-| Commit 数 | **48** 次 |
-| 总活动量 | **71** |
+| Commit 数 | **50** 次 |
+| 总活动量 | **73** |
 
 ### 🎯 工作重心分布
 
 ```
-kubeservice-stack              ███                  20%
-ACRT-EVAL                      ███                  17%
+kubeservice-stack              ███                  19%
+ACRT-EVAL                      ███                  16%
 prometheus-operator            ██                   14%
 volcano-sh                     █                    4%
 helm                           █                    4%
@@ -35,6 +35,7 @@ apache                         █                    3%
 Apexmail                       █                    3%
 iv57yf034b                     █                    3%
 Govardhan988                   █                    3%
+manisha5986                    █                    3%
 sg-scale                       █                    3%
 Sanjaykumar2-creator           █                    3%
 hoppipolla-dev                 █                    3%
@@ -55,11 +56,11 @@ kev1N916                       █                    1%
 
 ### 💡 核心总结
 
-1. **kubeservice-stack** 是最大贡献方向（20%），涉及 5 个仓库，共 14 次活动。
+1. **kubeservice-stack** 是最大贡献方向（19%），涉及 5 个仓库，共 14 次活动。
 2. 共 **21** 个 PR 已合并，覆盖 13 个仓库。
 3. **2** 个 PR 仍在开放/Review 中。
-4. 活跃高峰出现在 **2025-04-18**（25 次活动），展现了高强度的工作节奏。
-5. 在 28 个仓库提交了 **48** 次代码。
+4. 活跃高峰出现在 **2025-04-18**（26 次活动），展现了高强度的工作节奏。
+5. 在 29 个仓库提交了 **50** 次代码。
 
 ### 📊 与上一个双周对比
 
@@ -67,12 +68,12 @@ kev1N916                       █                    1%
 
 | 指标 | 上双周 | 本双周 | 变化 | 趋势 |
 |------|--------|--------|------|------|
-| **总活动量** | 41 | **71** | +73% | 📈 +30 |
+| **总活动量** | 41 | **73** | +78% | 📈 +32 |
 | Pull Request | 14 | 23 | +64% | 📈 +9 |
 | Issue | 1 | 0 | -100% | 📉 -1 |
-| Commit | 26 | 48 | +85% | 📈 +22 |
+| Commit | 26 | 50 | +92% | 📈 +24 |
 
-- 🆕 **新增活跃仓库**：`ACRT-EVAL/helm-431-cr1`, `ACRT-EVAL/helm-431-cr10`, `ACRT-EVAL/helm-431-cr11`, `ACRT-EVAL/helm-431-cr5`, `ACRT-EVAL/helm-431-cr7`, `ACRT-EVAL/helm-431-cr9`, `Apexmail/helm`, `Govardhan988/helm-repo`, `NVIDIA/k8s-device-plugin`, `Sanjaykumar2-creator/aispm-test-28`, `apache/dubbo-go`, `dongjiang1989/api-server`, `helm/helm`, `hoppipolla-dev/helm`, `iv57yf034b/helm__helm.bec5b06e`, `kubegems/modelx`, `kubeservice-stack/common`, `kubeservice-stack/custom-limit-range`, `kubeservice-stack/kubservice-charts`, `kubeservice-stack/modelx`, `kubeservice-stack/node-metrics`, `oliver006/redis_exporter`, `sg-scale/helm--v4.0.4`, `thanos-io/thanos`, `yankeguo-deprecated/helm-enhanced`
+- 🆕 **新增活跃仓库**：`ACRT-EVAL/helm-431-cr1`, `ACRT-EVAL/helm-431-cr10`, `ACRT-EVAL/helm-431-cr11`, `ACRT-EVAL/helm-431-cr5`, `ACRT-EVAL/helm-431-cr7`, `ACRT-EVAL/helm-431-cr9`, `Apexmail/helm`, `Govardhan988/helm-repo`, `NVIDIA/k8s-device-plugin`, `Sanjaykumar2-creator/aispm-test-28`, `apache/dubbo-go`, `dongjiang1989/api-server`, `helm/helm`, `hoppipolla-dev/helm`, `iv57yf034b/helm__helm.bec5b06e`, `kubegems/modelx`, `kubeservice-stack/common`, `kubeservice-stack/custom-limit-range`, `kubeservice-stack/kubservice-charts`, `kubeservice-stack/modelx`, `kubeservice-stack/node-metrics`, `manisha5986/HELM1`, `oliver006/redis_exporter`, `sg-scale/helm--v4.0.4`, `thanos-io/thanos`, `yankeguo-deprecated/helm-enhanced`
 - ❌ **不再活跃的仓库**：`Project-HAMi/HAMi-core`, `golangci/golangci-lint`, `koordinator-sh/koordinator`, `kubernetes-sigs/controller-runtime`, `kubernetes-sigs/controller-tools`, `kubernetes-sigs/kubebuilder`, `kubernetes-sigs/scheduler-plugins`, `kubernetes/kubernetes`, `kubeservice-stack/lxcfs-webhook`, `n2h9/fork-kubernetes-sigs-kubebuilder-debug-00`, `punith1006/LaaS-Hami`
 - 🔄 **工作重心转移**：从 **kubernetes-sigs** 转向 **kubeservice-stack**
 
@@ -82,10 +83,10 @@ kev1N916                       █                    1%
 
 | 指标 | 数量 | 说明 |
 |------|------|------|
-| 📊 **总活动** | **71** | PR + Issue + Commit |
+| 📊 **总活动** | **73** | PR + Issue + Commit |
 | 📝 **Pull Request** | 23 | 已合并 21，开放 2 |
 | 📋 **Issue** | 0 | 创建 Issue |
-| 💻 **Commit** | 48 | 代码提交 |
+| 💻 **Commit** | 50 | 代码提交 |
 
 ---
 
@@ -94,21 +95,21 @@ kev1N916                       █                    1%
 | 日期 | 活动数 | 活跃度 | 主要工作 |
 |------|--------|--------|----------|
 | 2025-04-14（一） | 2 | ██░░░ | PR #2833 (apache/dubbo-go); PR #2831 (apache/dubbo-go) |
-| **2025-04-15（二）** | **5** | █████ | 5 项活动（NVIDIA/k8s-device-plugin), kubeservice-stack/node-metrics, kubeservice-stack/custom-limit-range)） |
-| **2025-04-16（三）** | **8** | ████████ | 8 项活动（karmada-io/karmada), kubeservice-stack/kubservice-charts), kubeservice-stack/custom-limit-range） |
-| **2025-04-17（四）** | **17** | █████████████████ | 17 项活动（Govardhan988/helm-repo, kubeservice-stack/common), iv57yf034b/helm__helm.bec5b06e） |
-| **2025-04-18（五）** | **25** | ████████████████████ | 25 项活动（bhcoder23/volcano, ACRT-EVAL/helm-431-cr10, volcano-sh/volcano)） |
+| **2025-04-15（二）** | **5** | █████ | 5 项活动（kubeservice-stack/node-metrics), NVIDIA/k8s-device-plugin), kubeservice-stack/node-metrics） |
+| **2025-04-16（三）** | **8** | ████████ | 8 项活动（kubegems/modelx), kubeservice-stack/kubservice-charts, kubeservice-stack/modelx)） |
+| **2025-04-17（四）** | **18** | ██████████████████ | 18 项活动（manisha5986/HELM1, Sanjaykumar2-creator/aispm-test-28, ACRT-EVAL/helm-431-cr1） |
+| **2025-04-18（五）** | **26** | ████████████████████ | 26 项活动（ckyuto/volcano-upstream, ACRT-EVAL/helm-431-cr1, volcano-sh/volcano） |
 | 2025-04-19（六） | 0 | ░░░░░ | — |
 | 2025-04-20（日） | 0 | ░░░░░ | — |
-| **2025-04-21（一）** | **5** | █████ | 5 项活动（prometheus-operator/prometheus-operator), prometheus-operator/prometheus-operator, kubeservice-stack/kubservice-charts） |
+| **2025-04-21（一）** | **5** | █████ | 5 项活动（prometheus-operator/prometheus-operator), kubeservice-stack/kubservice-charts, prometheus-operator/prometheus-operator） |
 | 2025-04-22（二） | 1 | █░░░░ | PR #7478 (prometheus-operator/prometheus-operator) |
 | 2025-04-23（三） | 1 | █░░░░ | PR #7480 (prometheus-operator/prometheus-operator) |
-| **2025-04-24（四）** | **7** | ███████ | 7 项活动（dongjiang1989/api-server, oliver006/redis_exporter), prometheus-operator/prometheus-operator） |
+| **2025-04-24（四）** | **7** | ███████ | 7 项活动（dongjiang1989/api-server, thanos-io/thanos), oliver006/redis_exporter)） |
 | 2025-04-25（五） | 0 | ░░░░░ | — |
 | 2025-04-26（六） | 0 | ░░░░░ | — |
 | 2025-04-27（日） | 0 | ░░░░░ | — |
 
-> **活跃高峰**：2025-04-18（25 次活动）为最高峰。
+> **活跃高峰**：2025-04-18（26 次活动）为最高峰。
 
 ---
 
@@ -118,19 +119,20 @@ kev1N916                       █                    1%
 
 | 组织 | 活动数 | 占比 | 核心仓库 | 贡献类型 |
 |------|--------|------|----------|----------|
-| kubeservice-stack | 14 | 19.7% | kubeservice-stack/kubservice-charts(6), kubeservice-stack/node-metrics(3), kubeservice-stack/common(2) | PR, Push |
-| ACRT-EVAL | 12 | 16.9% | ACRT-EVAL/helm-431-cr7(2), ACRT-EVAL/helm-431-cr9(2), ACRT-EVAL/helm-431-cr5(2) | Push |
-| prometheus-operator | 10 | 14.1% | prometheus-operator/prometheus-operator(10) | PR, Push |
-| volcano-sh | 3 | 4.2% | volcano-sh/volcano(3) | PR, Push |
-| helm | 3 | 4.2% | helm/helm(3) | PR, Push |
-| thanos-io | 2 | 2.8% | thanos-io/thanos(2) | PR |
-| apache | 2 | 2.8% | apache/dubbo-go(2) | PR |
-| Apexmail | 2 | 2.8% | Apexmail/helm(2) | Push |
-| iv57yf034b | 2 | 2.8% | iv57yf034b/helm__helm.bec5b06e(2) | Push |
-| Govardhan988 | 2 | 2.8% | Govardhan988/helm-repo(2) | Push |
-| sg-scale | 2 | 2.8% | sg-scale/helm--v4.0.4(2) | Push |
-| Sanjaykumar2-creator | 2 | 2.8% | Sanjaykumar2-creator/aispm-test-28(2) | Push |
-| hoppipolla-dev | 2 | 2.8% | hoppipolla-dev/helm(2) | Push |
+| kubeservice-stack | 14 | 19.2% | kubeservice-stack/kubservice-charts(6), kubeservice-stack/node-metrics(3), kubeservice-stack/common(2) | PR, Push |
+| ACRT-EVAL | 12 | 16.4% | ACRT-EVAL/helm-431-cr7(2), ACRT-EVAL/helm-431-cr9(2), ACRT-EVAL/helm-431-cr5(2) | Push |
+| prometheus-operator | 10 | 13.7% | prometheus-operator/prometheus-operator(10) | PR, Push |
+| volcano-sh | 3 | 4.1% | volcano-sh/volcano(3) | PR, Push |
+| helm | 3 | 4.1% | helm/helm(3) | PR, Push |
+| thanos-io | 2 | 2.7% | thanos-io/thanos(2) | PR |
+| apache | 2 | 2.7% | apache/dubbo-go(2) | PR |
+| Apexmail | 2 | 2.7% | Apexmail/helm(2) | Push |
+| iv57yf034b | 2 | 2.7% | iv57yf034b/helm__helm.bec5b06e(2) | Push |
+| Govardhan988 | 2 | 2.7% | Govardhan988/helm-repo(2) | Push |
+| manisha5986 | 2 | 2.7% | manisha5986/HELM1(2) | Push |
+| sg-scale | 2 | 2.7% | sg-scale/helm--v4.0.4(2) | Push |
+| Sanjaykumar2-creator | 2 | 2.7% | Sanjaykumar2-creator/aispm-test-28(2) | Push |
+| hoppipolla-dev | 2 | 2.7% | hoppipolla-dev/helm(2) | Push |
 | oliver006 | 1 | 1.4% | oliver006/redis_exporter(1) | PR |
 | karmada-io | 1 | 1.4% | karmada-io/karmada(1) | PR |
 | kubegems | 1 | 1.4% | kubegems/modelx(1) | PR |
@@ -272,6 +274,7 @@ kev1N916                       █                    1%
 | Govardhan988/helm-repo | 2 | 2025-04-18 | Update .github/env; Merge branch 'main' into update-golang-version |
 | ACRT-EVAL/helm-431-cr9 | 2 | 2025-04-18 | Update .github/env; Merge branch 'main' into update-golang-version |
 | ACRT-EVAL/helm-431-cr5 | 2 | 2025-04-18 | Update .github/env; Merge branch 'main' into update-golang-version |
+| manisha5986/HELM1 | 2 | 2025-04-18 | Update .github/env; Merge branch 'main' into update-golang-version |
 | ACRT-EVAL/helm-431-cr1 | 2 | 2025-04-18 | Update .github/env; Merge branch 'main' into update-golang-version |
 | sg-scale/helm--v4.0.4 | 2 | 2025-04-18 | Update .github/env; Merge branch 'main' into update-golang-version |
 | Sanjaykumar2-creator/aispm-test-28 | 2 | 2025-04-18 | Update .github/env; Merge branch 'main' into update-golang-version |
@@ -310,4 +313,4 @@ kev1N916                       █                    1%
 
 ---
 
-*报告生成时间：2026-11-23 | 数据来源：GitHub Search API, Events API*
+*报告生成时间：2026-11-30 | 数据来源：GitHub Search API, Events API*

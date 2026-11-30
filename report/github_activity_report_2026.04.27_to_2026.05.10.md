@@ -3,9 +3,9 @@
 > **统计周期**：2026年4月27日 — 2026年5月10日
 > **用户**：[dongjiang1989](https://github.com/dongjiang1989)（dongjiang）
 > **身份**：Baidu && Alibaba && DiDi && Huawei | Beijing
-> **简介**：I like share！@prometheus & @agentgateway team member
-
-> **公开仓库数**：268 | **Followers**：108 | **Following**：42
+> **简介**：I like share！
+@prometheus & @agentgateway & @kubernetes-sigs team member. @ai-dynamo contributor
+> **公开仓库数**：270 | **Followers**：107 | **Following**：43
 
 ---
 
@@ -93,17 +93,17 @@ kubeservice-stack              █                    1%
 |------|--------|--------|----------|
 | 2026-04-27（一） | 2 | ██░░░ | PR #810 (prometheus/procfs); PR #1759 (kagent-dev/kagent) |
 | 2026-04-28（二） | 3 | ███░░ | PR #706 (kubernetes-sigs/agent-sandbox); PR #705 (kubernetes-sigs/agent-sandbox); PR #704 (kubernetes-sigs/agent-sandbox) |
-| **2026-04-29（三）** | **5** | █████ | 5 项活动（dongjiang1989/opensearch-api, prometheus-operator/prometheus-operator, kubeservice-stack/echo） |
+| **2026-04-29（三）** | **5** | █████ | 5 项活动（prometheus-operator/prometheus-operator, kubeservice-stack/echo, dongjiang1989/opensearch-api） |
 | 2026-04-30（四） | 0 | ░░░░░ | — |
 | 2026-05-01（五） | 0 | ░░░░░ | — |
 | 2026-05-02（六） | 0 | ░░░░░ | — |
 | 2026-05-03（日） | 0 | ░░░░░ | — |
 | 2026-05-04（一） | 1 | █░░░░ | prometheus-operator/prometheus-operator: feat: add |
 | 2026-05-05（二） | 2 | ██░░░ | PR #8553 (prometheus-operator/prometheus-operator); prometheus-operator/prometheus-operator: update go |
-| **2026-05-06（三）** | **9** | █████████ | 9 项活动（kubernetes-sigs/controller-tools), kubernetes-sigs/kubebuilder), kubernetes-sigs/controller-tools） |
-| **2026-05-07（四）** | **29** | ████████████████████ | 29 项活动（zhangjun123400/skillhub, dongjiang1989/opensearch-api, xiaoyaosanshi/skillhub） |
-| **2026-05-08（五）** | **11** | ███████████ | 11 项活动（kagent-dev/kagent, pukacho/kagent, kagent-dev/kagent)） |
-| **2026-05-09（六）** | **8** | ████████ | 8 项活动（volcano-sh/volcano), kagent-dev/kagent, pukacho/kagent） |
+| **2026-05-06（三）** | **9** | █████████ | 9 项活动（jacobsee/usr-kubernetes-sigs-controller-tools, kubernetes-sigs/controller-tools, kubernetes-sigs/controller-tools)） |
+| **2026-05-07（四）** | **29** | ████████████████████ | 29 项活动（xiaoyaosanshi/skillhub, tellbom/skillhub, zhangjun123400/skillhub） |
+| **2026-05-08（五）** | **11** | ███████████ | 11 项活动（kagent-dev/kagent, kubernetes-sigs/agent-sandbox), erauner12/kagent-detached） |
+| **2026-05-09（六）** | **8** | ████████ | 8 项活动（volcano-sh/volcano), kagent-dev/kagent, erauner12/kagent-detached） |
 | 2026-05-10（日） | 0 | ░░░░░ | — |
 
 > **活跃高峰**：2026-05-07（29 次活动）为最高峰。
@@ -305,4 +305,4 @@ kubeservice-stack              █                    1%
 
 ---
 
-*报告生成时间：2026-11-23 | 数据来源：GitHub Search API, Events API*
+*报告生成时间：2026-11-30 | 数据来源：GitHub Search API, Events API*

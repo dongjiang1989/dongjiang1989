@@ -3,9 +3,9 @@
 > **统计周期**：2025年7月21日 — 2025年8月3日
 > **用户**：[dongjiang1989](https://github.com/dongjiang1989)（dongjiang）
 > **身份**：Baidu && Alibaba && DiDi && Huawei | Beijing
-> **简介**：I like share！@prometheus & @agentgateway team member
-
-> **公开仓库数**：268 | **Followers**：108 | **Following**：42
+> **简介**：I like share！
+@prometheus & @agentgateway & @kubernetes-sigs team member. @ai-dynamo contributor
+> **公开仓库数**：270 | **Followers**：107 | **Following**：43
 
 ---
 
@@ -15,19 +15,19 @@
 
 | 维度 | 数值 |
 |------|------|
-| 涉及组织数 | **15** 个 |
-| 涉及仓库数 | **18** 个 |
+| 涉及组织数 | **16** 个 |
+| 涉及仓库数 | **19** 个 |
 | Pull Request 数 | **16** 个（已合并 16，开放 0） |
 | Issue 数 | **0** 个 |
-| Commit 数 | **34** 次 |
-| 总活动量 | **50** |
+| Commit 数 | **35** 次 |
+| 总活动量 | **51** |
 
 ### 🎯 工作重心分布
 
 ```
 kubernetes-sigs                ████                 22%
-prometheus-operator            ████                 20%
-kagent-dev                     ██                   10%
+prometheus-operator            ███                  20%
+kagent-dev                     █                    10%
 prometheus                     █                    6%
 jacobsee                       █                    6%
 dongjiang1989                  █                    6%
@@ -38,6 +38,7 @@ chromium-full-mirror           █                    4%
 tmohanvamsi                    █                    4%
 erauner12                      █                    4%
 chrischdi                      █                    2%
+kaicontext                     █                    2%
 punith1006                     █                    2%
 jimmidyson                     █                    2%
 ```
@@ -47,7 +48,7 @@ jimmidyson                     █                    2%
 1. **kubernetes-sigs** 是最大贡献方向（22%），涉及 4 个仓库，共 11 次活动。
 2. 共 **16** 个 PR 已合并，覆盖 8 个仓库。
 3. 活跃高峰出现在 **2025-07-21**（13 次活动），展现了高强度的工作节奏。
-4. 在 17 个仓库提交了 **34** 次代码。
+4. 在 18 个仓库提交了 **35** 次代码。
 
 ### 📊 与上一个双周对比
 
@@ -55,13 +56,13 @@ jimmidyson                     █                    2%
 
 | 指标 | 上双周 | 本双周 | 变化 | 趋势 |
 |------|--------|--------|------|------|
-| **总活动量** | 19 | **50** | +163% | 📈 +31 |
+| **总活动量** | 6 | **51** | +750% | 📈 +45 |
 | Pull Request | 5 | 16 | +220% | 📈 +11 |
 | Issue | 1 | 0 | -100% | 📉 -1 |
-| Commit | 13 | 34 | +162% | 📈 +21 |
+| Commit | 0 | 35 | 🆕 新增 | 📈 +35 |
 
-- 🆕 **新增活跃仓库**：`CodeLinaro-mirror/yocto-mirrors_github_prometheus_procfs`, `Project-HAMi/HAMi-core`, `chrischdi/openshift-cluster-api`, `chromium-full-mirror/external_github.com_prometheus_procfs`, `dongjiang1989/dongjiang1989`, `erauner12/kagent-detached`, `jacobsee/usr-kubernetes-sigs-controller-tools`, `jimmidyson/kcp-cluster-api`, `kagent-dev/kagent`, `kubernetes-sigs/cluster-api`, `kubernetes-sigs/controller-runtime`, `kubernetes-sigs/controller-tools`, `kubernetes-sigs/external-dns`, `prometheus/procfs`, `pukacho/kagent`, `punith1006/LaaS-Hami`, `tmohanvamsi/kagent`
-- ❌ **不再活跃的仓库**：`AhmaadKaleeem/volcano`, `GsonZhao/volcano`, `apecloud/kubeblocks-addons`, `bhcoder23/volcano`, `ckyuto/volcano-upstream`, `handan-yxh/volcano-old-test`, `helloworldjhb/volcano`, `kev1N916/volcano`, `kubeservice-stack/golang-tools`, `volcano-sh/volcano`
+- 🆕 **新增活跃仓库**：`CodeLinaro-mirror/yocto-mirrors_github_prometheus_procfs`, `Project-HAMi/HAMi-core`, `chrischdi/openshift-cluster-api`, `chromium-full-mirror/external_github.com_prometheus_procfs`, `dongjiang1989/dongjiang1989`, `erauner12/kagent-detached`, `jacobsee/usr-kubernetes-sigs-controller-tools`, `jimmidyson/kcp-cluster-api`, `kagent-dev/kagent`, `kaicontext/replay-cluster-api-1`, `kubernetes-sigs/cluster-api`, `kubernetes-sigs/controller-runtime`, `kubernetes-sigs/controller-tools`, `kubernetes-sigs/external-dns`, `prometheus/procfs`, `pukacho/kagent`, `punith1006/LaaS-Hami`, `tmohanvamsi/kagent`
+- ❌ **不再活跃的仓库**：`kubeservice-stack/golang-tools`, `volcano-sh/volcano`
 - 🔄 **工作重心转移**：从 **prometheus-operator** 转向 **kubernetes-sigs**
 
 ---
@@ -70,10 +71,10 @@ jimmidyson                     █                    2%
 
 | 指标 | 数量 | 说明 |
 |------|------|------|
-| 📊 **总活动** | **50** | PR + Issue + Commit |
+| 📊 **总活动** | **51** | PR + Issue + Commit |
 | 📝 **Pull Request** | 16 | 已合并 16，开放 0 |
 | 📋 **Issue** | 0 | 创建 Issue |
-| 💻 **Commit** | 34 | 代码提交 |
+| 💻 **Commit** | 35 | 代码提交 |
 
 ---
 
@@ -81,19 +82,19 @@ jimmidyson                     █                    2%
 
 | 日期 | 活动数 | 活跃度 | 主要工作 |
 |------|--------|--------|----------|
-| **2025-07-21（一）** | **13** | █████████████ | 13 项活动（kubernetes-sigs/controller-tools), kubernetes-sigs/controller-tools, chromium-full-mirror/external_github.com_prometheus_procfs） |
+| **2025-07-21（一）** | **13** | █████████████ | 13 项活动（jacobsee/usr-kubernetes-sigs-controller-tools, kubernetes-sigs/controller-tools, CodeLinaro-mirror/yocto-mirrors_github_prometheus_procfs） |
 | 2025-07-22（二） | 0 | ░░░░░ | — |
 | 2025-07-23（三） | 2 | ██░░░ | PR #7737 (prometheus-operator/prometheus-operator); prometheus-operator/prometheus-operator: update go |
-| **2025-07-24（四）** | **12** | ████████████ | 12 项活动（kagent-dev/kagent, pukacho/kagent, prometheus-operator/prometheus-operator） |
+| **2025-07-24（四）** | **12** | ████████████ | 12 项活动（kagent-dev/kagent, erauner12/kagent-detached, tmohanvamsi/kagent） |
 | 2025-07-25（五） | 1 | █░░░░ | PR #650 (kagent-dev/kagent) |
 | 2025-07-26（六） | 0 | ░░░░░ | — |
 | 2025-07-27（日） | 0 | ░░░░░ | — |
 | 2025-07-28（一） | 0 | ░░░░░ | — |
 | 2025-07-29（二） | 3 | ███░░ | PR #7750 (prometheus-operator/prometheus-operator); PR #7748 (prometheus-operator/prometheus-operator); prometheus-operator/prometheus-operator: update th |
-| 2025-07-30（三） | 4 | ████░ | 4 项活动（jacobsee/usr-kubernetes-sigs-controller-tools, kubernetes-sigs/controller-tools), kubernetes-sigs/controller-tools） |
-| **2025-07-31（四）** | **8** | ████████ | 8 项活动（kubernetes-sigs/controller-tools), kubernetes-sigs/controller-tools, kubernetes-sigs/controller-runtime） |
+| 2025-07-30（三） | 4 | ████░ | 4 项活动（kubernetes-sigs/controller-tools), kubernetes-sigs/controller-tools, prometheus-operator/prometheus-operator） |
+| **2025-07-31（四）** | **8** | ████████ | 8 项活动（jacobsee/usr-kubernetes-sigs-controller-tools, kubernetes-sigs/controller-tools, dongjiang1989/dongjiang1989） |
 | 2025-08-01（五） | 0 | ░░░░░ | — |
-| **2025-08-02（六）** | **7** | ███████ | 7 项活动（Project-HAMi/HAMi-core), punith1006/LaaS-Hami, chrischdi/openshift-cluster-api） |
+| **2025-08-02（六）** | **8** | ████████ | 8 项活动（punith1006/LaaS-Hami, jimmidyson/kcp-cluster-api, Project-HAMi/HAMi-core） |
 | 2025-08-03（日） | 0 | ░░░░░ | — |
 
 > **活跃高峰**：2025-07-21（13 次活动）为最高峰。
@@ -106,19 +107,20 @@ jimmidyson                     █                    2%
 
 | 组织 | 活动数 | 占比 | 核心仓库 | 贡献类型 |
 |------|--------|------|----------|----------|
-| **kubernetes-sigs** | 11 | 22.0% | kubernetes-sigs/controller-tools(6), kubernetes-sigs/cluster-api(2), kubernetes-sigs/controller-runtime(2) | PR, Push |
-| prometheus-operator | 10 | 20.0% | prometheus-operator/prometheus-operator(10) | PR, Push |
-| kagent-dev | 5 | 10.0% | kagent-dev/kagent(5) | PR, Push |
-| prometheus | 3 | 6.0% | prometheus/procfs(3) | PR, Push |
-| jacobsee | 3 | 6.0% | jacobsee/usr-kubernetes-sigs-controller-tools(3) | Push |
-| dongjiang1989 | 3 | 6.0% | dongjiang1989/dongjiang1989(3) | Push |
-| Project-HAMi | 2 | 4.0% | Project-HAMi/HAMi-core(2) | PR, Push |
-| pukacho | 2 | 4.0% | pukacho/kagent(2) | Push |
-| CodeLinaro-mirror | 2 | 4.0% | CodeLinaro-mirror/yocto-mirrors_github_prometheus_procfs(2) | Push |
-| chromium-full-mirror | 2 | 4.0% | chromium-full-mirror/external_github.com_prometheus_procfs(2) | Push |
-| tmohanvamsi | 2 | 4.0% | tmohanvamsi/kagent(2) | Push |
-| erauner12 | 2 | 4.0% | erauner12/kagent-detached(2) | Push |
+| **kubernetes-sigs** | 11 | 21.6% | kubernetes-sigs/controller-tools(6), kubernetes-sigs/cluster-api(2), kubernetes-sigs/controller-runtime(2) | PR, Push |
+| prometheus-operator | 10 | 19.6% | prometheus-operator/prometheus-operator(10) | PR, Push |
+| kagent-dev | 5 | 9.8% | kagent-dev/kagent(5) | PR, Push |
+| prometheus | 3 | 5.9% | prometheus/procfs(3) | PR, Push |
+| jacobsee | 3 | 5.9% | jacobsee/usr-kubernetes-sigs-controller-tools(3) | Push |
+| dongjiang1989 | 3 | 5.9% | dongjiang1989/dongjiang1989(3) | Push |
+| Project-HAMi | 2 | 3.9% | Project-HAMi/HAMi-core(2) | PR, Push |
+| pukacho | 2 | 3.9% | pukacho/kagent(2) | Push |
+| CodeLinaro-mirror | 2 | 3.9% | CodeLinaro-mirror/yocto-mirrors_github_prometheus_procfs(2) | Push |
+| chromium-full-mirror | 2 | 3.9% | chromium-full-mirror/external_github.com_prometheus_procfs(2) | Push |
+| tmohanvamsi | 2 | 3.9% | tmohanvamsi/kagent(2) | Push |
+| erauner12 | 2 | 3.9% | erauner12/kagent-detached(2) | Push |
 | chrischdi | 1 | 2.0% | chrischdi/openshift-cluster-api(1) | Push |
+| kaicontext | 1 | 2.0% | kaicontext/replay-cluster-api-1(1) | Push |
 | punith1006 | 1 | 2.0% | punith1006/LaaS-Hami(1) | Push |
 | jimmidyson | 1 | 2.0% | jimmidyson/kcp-cluster-api(1) | Push |
 
@@ -247,6 +249,7 @@ jimmidyson                     █                    2%
 | chrischdi/openshift-cluster-api | 1 | 2025-08-02 | update golangci-lint to v2.3.0 |
 | kubernetes-sigs/cluster-api | 1 | 2025-08-02 | update golangci-lint to v2.3.0 |
 | kubernetes-sigs/controller-runtime | 1 | 2025-07-31 | update golangci-lint version |
+| kaicontext/replay-cluster-api-1 | 1 | 2025-08-02 | update golangci-lint to v2.3.0 |
 | punith1006/LaaS-Hami | 1 | 2025-08-02 | add cuMemcpy2D |
 | jimmidyson/kcp-cluster-api | 1 | 2025-08-02 | update golangci-lint to v2.3.0 |
 | Project-HAMi/HAMi-core | 1 | 2025-08-02 | add cuMemcpy2D |
@@ -268,4 +271,4 @@ jimmidyson                     █                    2%
 
 ---
 
-*报告生成时间：2026-11-23 | 数据来源：GitHub Search API, Events API*
+*报告生成时间：2026-11-30 | 数据来源：GitHub Search API, Events API*

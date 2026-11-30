@@ -3,9 +3,9 @@
 > **统计周期**：2026年3月16日 — 2026年3月29日
 > **用户**：[dongjiang1989](https://github.com/dongjiang1989)（dongjiang）
 > **身份**：Baidu && Alibaba && DiDi && Huawei | Beijing
-> **简介**：I like share！@prometheus & @agentgateway team member
-
-> **公开仓库数**：268 | **Followers**：108 | **Following**：42
+> **简介**：I like share！
+@prometheus & @agentgateway & @kubernetes-sigs team member. @ai-dynamo contributor
+> **公开仓库数**：270 | **Followers**：107 | **Following**：43
 
 ---
 
@@ -17,7 +17,7 @@
 |------|------|
 | 涉及组织数 | **12** 个 |
 | 涉及仓库数 | **14** 个 |
-| Pull Request 数 | **18** 个（已合并 17，开放 1） |
+| Pull Request 数 | **18** 个（已合并 18，开放 0） |
 | Issue 数 | **0** 个 |
 | Commit 数 | **15** 次 |
 | 总活动量 | **33** |
@@ -42,10 +42,9 @@ shrutiyam-glitch               █                    3%
 ### 💡 核心总结
 
 1. **kubernetes-sigs** 是最大贡献方向（36%），涉及 3 个仓库，共 12 次活动。
-2. 共 **17** 个 PR 已合并，覆盖 9 个仓库。
-3. **1** 个 PR 仍在开放/Review 中。
-4. 活跃高峰出现在 **2026-03-18**（13 次活动），展现了高强度的工作节奏。
-5. 在 10 个仓库提交了 **15** 次代码。
+2. 共 **18** 个 PR 已合并，覆盖 9 个仓库。
+3. 活跃高峰出现在 **2026-03-18**（13 次活动），展现了高强度的工作节奏。
+4. 在 10 个仓库提交了 **15** 次代码。
 
 ### 📊 与上一个双周对比
 
@@ -68,7 +67,7 @@ shrutiyam-glitch               █                    3%
 | 指标 | 数量 | 说明 |
 |------|------|------|
 | 📊 **总活动** | **33** | PR + Issue + Commit |
-| 📝 **Pull Request** | 18 | 已合并 17，开放 1 |
+| 📝 **Pull Request** | 18 | 已合并 18，开放 0 |
 | 📋 **Issue** | 0 | 创建 Issue |
 | 💻 **Commit** | 15 | 代码提交 |
 
@@ -80,16 +79,16 @@ shrutiyam-glitch               █                    3%
 |------|--------|--------|----------|
 | 2026-03-16（一） | 1 | █░░░░ | PR #421 (kubernetes-sigs/agent-sandbox) |
 | 2026-03-17（二） | 0 | ░░░░░ | — |
-| **2026-03-18（三）** | **13** | █████████████ | 13 项活动（kubernetes-sigs/controller-tools), kubernetes-sigs/controller-tools, Arry8/openclaw-edge） |
-| **2026-03-19（四）** | **6** | ██████ | 6 项活动（kubernetes-sigs/agent-sandbox, e7t1s2n9yo/kubernetes-sigs__agent-sandbox.82d410ef, kubernetes/test-infra)） |
+| **2026-03-18（三）** | **13** | █████████████ | 13 项活动（jacobsee/usr-kubernetes-sigs-controller-tools, kubernetes-sigs/controller-tools, prometheus-operator/prometheus-operator)） |
+| **2026-03-19（四）** | **6** | ██████ | 6 项活动（kubernetes/test-infra, kubernetes-sigs/agent-sandbox, kubernetes-sigs/agent-sandbox)） |
 | 2026-03-20（五） | 0 | ░░░░░ | — |
 | 2026-03-21（六） | 3 | ███░░ | PR #458 (kubernetes-sigs/agent-sandbox); PR #457 (kubernetes-sigs/agent-sandbox); PR #456 (kubernetes-sigs/agent-sandbox) |
 | 2026-03-22（日） | 0 | ░░░░░ | — |
 | 2026-03-23（一） | 0 | ░░░░░ | — |
 | 2026-03-24（二） | 0 | ░░░░░ | — |
 | 2026-03-25（三） | 1 | █░░░░ | PR #1370 (kubernetes-sigs/controller-tools) |
-| 2026-03-26（四） | 4 | ████░ | 4 项活动（anomalyco/opencode), prometheus-operator/prometheus-operator), prometheus-operator/prometheus-operator） |
-| 2026-03-27（五） | 4 | ████░ | 4 项活动（kubeservice-stack/modelx), dongjiang1989/api-server, kubegems/modelx)） |
+| 2026-03-26（四） | 4 | ████░ | 4 项活动（prometheus-operator/prometheus-operator), prometheus-operator/prometheus-operator, anomalyco/opencode)） |
+| 2026-03-27（五） | 4 | ████░ | 4 项活动（dongjiang1989/api-server, kubegems/modelx), kubeservice-stack/modelx)） |
 | 2026-03-28（六） | 0 | ░░░░░ | — |
 | 2026-03-29（日） | 1 | █░░░░ | PR #486 (kubernetes-sigs/agent-sandbox) |
 
@@ -143,25 +142,24 @@ shrutiyam-glitch               █                    3%
 | 2 | kubeservice-stack/modelx | [#410](https://github.com/kubeservice-stack/modelx/pull/410) | chore: update golang version to fix github action | ✅ 已合并 |
 | 3 | kubegems/modelx | [#11](https://github.com/kubegems/modelx/pull/11) | fix: Update golang version to github action golangci-linter | 🔒 已关闭 |
 | 4 | prometheus-operator/prometheus-operator | [#8467](https://github.com/prometheus-operator/prometheus-operator/pull/8467) | chore: Update controller-tools to v0.20.1 | ✅ 已合并 |
-| 5 | anomalyco/opencode | [#19261](https://github.com/anomalyco/opencode/pull/19261) | fix: add defensive checks for undefined values in diff handling | 🔒 已关闭 |
-| 6 | kubernetes-sigs/controller-tools | [#1370](https://github.com/kubernetes-sigs/controller-tools/pull/1370) | ✨Preserve Enum validation for IntOrString type in CRD generation | ✅ 已合并 |
-| 7 | kubernetes-sigs/agent-sandbox | [#458](https://github.com/kubernetes-sigs/agent-sandbox/pull/458) | Migrate to controller-runtime v0.23+ Event Recorder API | ✅ 已合并 |
-| 8 | kubernetes-sigs/agent-sandbox | [#457](https://github.com/kubernetes-sigs/agent-sandbox/pull/457) | feat(env): Add automatic memory limit handling | 🔒 已关闭 |
-| 9 | kubernetes-sigs/agent-sandbox | [#456](https://github.com/kubernetes-sigs/agent-sandbox/pull/456) | Add replicas default value in sandbox crd | ✅ 已合并 |
-| 10 | kubernetes-sigs/agent-sandbox | [#440](https://github.com/kubernetes-sigs/agent-sandbox/pull/440) | Change(crd): rename 'Name' to 'name' in sandboxclaim_types CRD | ✅ 已合并 |
-| 11 | kubernetes/test-infra | [#36685](https://github.com/kubernetes/test-infra/pull/36685) | feat: add kube api linter in presubmits in agent-sandbox | ✅ 已合并 |
-| 12 | kubernetes-sigs/controller-tools | [#1367](https://github.com/kubernetes-sigs/controller-tools/pull/1367) | 🌱chore: Update golangci-linter version to v2.11.3 | ✅ 已合并 |
-| 13 | kubernetes-sigs/controller-runtime | [#3482](https://github.com/kubernetes-sigs/controller-runtime/pull/3482) | 🌱chore: Update golangci-linter version to v2.11.3 | ✅ 已合并 |
-| 14 | openclaw/openclaw | [#49707](https://github.com/openclaw/openclaw/pull/49707) | fix(token): tokens usage statistics show "?" when provider returns zer | 🔒 已关闭 |
-| 15 | anomalyco/opencode | [#18049](https://github.com/anomalyco/opencode/pull/18049) | fix(desktop): fix server addr projectKey  | 🔒 已关闭 |
-| 16 | prometheus-operator/prometheus-operator | [#8452](https://github.com/prometheus-operator/prometheus-operator/pull/8452) | chore: Update golangci-linter version to v2.11.3 | ✅ 已合并 |
-| 17 | kubernetes-sigs/agent-sandbox | [#421](https://github.com/kubernetes-sigs/agent-sandbox/pull/421) | feat: add kube-api-linter checker | ✅ 已合并 |
+| 5 | prometheus-operator/prometheus-operator | [#8466](https://github.com/prometheus-operator/prometheus-operator/pull/8466) | feat: Add fgprof debug endpoint for Off-CPU time analysis. | 🔒 已关闭 |
+| 6 | anomalyco/opencode | [#19261](https://github.com/anomalyco/opencode/pull/19261) | fix: add defensive checks for undefined values in diff handling | 🔒 已关闭 |
+| 7 | kubernetes-sigs/controller-tools | [#1370](https://github.com/kubernetes-sigs/controller-tools/pull/1370) | ✨Preserve Enum validation for IntOrString type in CRD generation | ✅ 已合并 |
+| 8 | kubernetes-sigs/agent-sandbox | [#458](https://github.com/kubernetes-sigs/agent-sandbox/pull/458) | Migrate to controller-runtime v0.23+ Event Recorder API | ✅ 已合并 |
+| 9 | kubernetes-sigs/agent-sandbox | [#457](https://github.com/kubernetes-sigs/agent-sandbox/pull/457) | feat(env): Add automatic memory limit handling | 🔒 已关闭 |
+| 10 | kubernetes-sigs/agent-sandbox | [#456](https://github.com/kubernetes-sigs/agent-sandbox/pull/456) | Add replicas default value in sandbox crd | ✅ 已合并 |
+| 11 | kubernetes-sigs/agent-sandbox | [#440](https://github.com/kubernetes-sigs/agent-sandbox/pull/440) | Change(crd): rename 'Name' to 'name' in sandboxclaim_types CRD | ✅ 已合并 |
+| 12 | kubernetes/test-infra | [#36685](https://github.com/kubernetes/test-infra/pull/36685) | feat: add kube api linter in presubmits in agent-sandbox | ✅ 已合并 |
+| 13 | kubernetes-sigs/controller-tools | [#1367](https://github.com/kubernetes-sigs/controller-tools/pull/1367) | 🌱chore: Update golangci-linter version to v2.11.3 | ✅ 已合并 |
+| 14 | kubernetes-sigs/controller-runtime | [#3482](https://github.com/kubernetes-sigs/controller-runtime/pull/3482) | 🌱chore: Update golangci-linter version to v2.11.3 | ✅ 已合并 |
+| 15 | openclaw/openclaw | [#49707](https://github.com/openclaw/openclaw/pull/49707) | fix(token): tokens usage statistics show "?" when provider returns zer | 🔒 已关闭 |
+| 16 | anomalyco/opencode | [#18049](https://github.com/anomalyco/opencode/pull/18049) | fix(desktop): fix server addr projectKey  | 🔒 已关闭 |
+| 17 | prometheus-operator/prometheus-operator | [#8452](https://github.com/prometheus-operator/prometheus-operator/pull/8452) | chore: Update golangci-linter version to v2.11.3 | ✅ 已合并 |
+| 18 | kubernetes-sigs/agent-sandbox | [#421](https://github.com/kubernetes-sigs/agent-sandbox/pull/421) | feat: add kube-api-linter checker | ✅ 已合并 |
 
 ### 5.2 进行中 / 开放的 PR 🔄
 
-| # | 仓库 | PR | 标题 | 状态 |
-|---|------|----|------|------|
-| 1 | prometheus-operator/prometheus-operator | [#8466](https://github.com/prometheus-operator/prometheus-operator/pull/8466) | feat: Add fgprof debug endpoint for Off-CPU time analysis. | 🔄 开放 |
+> 本周期无开放的 PR。
 
 ---
 
@@ -255,4 +253,4 @@ shrutiyam-glitch               █                    3%
 
 ---
 
-*报告生成时间：2026-11-23 | 数据来源：GitHub Search API, Events API*
+*报告生成时间：2026-11-30 | 数据来源：GitHub Search API, Events API*

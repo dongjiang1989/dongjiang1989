@@ -3,9 +3,9 @@
 > **统计周期**：2026年3月2日 — 2026年3月15日
 > **用户**：[dongjiang1989](https://github.com/dongjiang1989)（dongjiang）
 > **身份**：Baidu && Alibaba && DiDi && Huawei | Beijing
-> **简介**：I like share！@prometheus & @agentgateway team member
-
-> **公开仓库数**：268 | **Followers**：108 | **Following**：42
+> **简介**：I like share！
+@prometheus & @agentgateway & @kubernetes-sigs team member. @ai-dynamo contributor
+> **公开仓库数**：270 | **Followers**：107 | **Following**：43
 
 ---
 
@@ -75,7 +75,7 @@ shrutiyam-glitch               █                    6%
 | 2026-03-03（二） | 2 | ██░░░ | PR #364 (kubernetes-sigs/agent-sandbox); prometheus-operator/prometheus-operator: feat: Add |
 | 2026-03-04（三） | 0 | ░░░░░ | — |
 | 2026-03-05（四） | 2 | ██░░░ | PR #8430 (prometheus-operator/prometheus-operator); prometheus-operator/prometheus-operator: add stand |
-| **2026-03-06（五）** | **9** | █████████ | 9 项活动（kubernetes-sigs/controller-tools), kubernetes-sigs/controller-tools, kubernetes-sigs/agent-sandbox） |
+| **2026-03-06（五）** | **9** | █████████ | 9 项活动（jacobsee/usr-kubernetes-sigs-controller-tools, kubernetes-sigs/agent-sandbox, kubernetes-sigs/controller-tools)） |
 | 2026-03-07（六） | 0 | ░░░░░ | — |
 | 2026-03-08（日） | 0 | ░░░░░ | — |
 | 2026-03-09（一） | 2 | ██░░░ | kubernetes-sigs/controller-runtime: update fix lin; kubernetes-sigs/controller-runtime: fix by coderev |
@@ -216,4 +216,4 @@ shrutiyam-glitch               █                    6%
 
 ---
 
-*报告生成时间：2026-11-23 | 数据来源：GitHub Search API, Events API*
+*报告生成时间：2026-11-30 | 数据来源：GitHub Search API, Events API*

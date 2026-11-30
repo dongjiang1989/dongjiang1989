@@ -3,9 +3,9 @@
 > **统计周期**：2025年11月24日 — 2025年12月7日
 > **用户**：[dongjiang1989](https://github.com/dongjiang1989)（dongjiang）
 > **身份**：Baidu && Alibaba && DiDi && Huawei | Beijing
-> **简介**：I like share！@prometheus & @agentgateway team member
-
-> **公开仓库数**：268 | **Followers**：108 | **Following**：42
+> **简介**：I like share！
+@prometheus & @agentgateway & @kubernetes-sigs team member. @ai-dynamo contributor
+> **公开仓库数**：270 | **Followers**：107 | **Following**：43
 
 ---
 
@@ -95,17 +95,17 @@ guilhermerossoni7-commits      █                    2%
 | 日期 | 活动数 | 活跃度 | 主要工作 |
 |------|--------|--------|----------|
 | 2025-11-24（一） | 3 | ███░░ | PR #12772 (apache/apisix); Issue #631; Issue #629 |
-| 2025-11-25（二） | 4 | ████░ | 4 项活动（kubernetes-sigs/metrics-server, kubernetes-sigs/metrics-server), prometheus-operator/prometheus-operator） |
+| 2025-11-25（二） | 4 | ████░ | 4 项活动（prometheus-operator/prometheus-operator, kubernetes-sigs/metrics-server), kubernetes-sigs/metrics-server） |
 | 2025-11-26（三） | 0 | ░░░░░ | — |
 | 2025-11-27（四） | 0 | ░░░░░ | — |
 | 2025-11-28（五） | 0 | ░░░░░ | — |
 | 2025-11-29（六） | 0 | ░░░░░ | — |
 | 2025-11-30（日） | 0 | ░░░░░ | — |
-| **2025-12-01（一）** | **5** | █████ | 5 项活动（jacobsee/usr-kubernetes-sigs-controller-tools, dongjiang1989/dongjiang1989, kubernetes-sigs/controller-tools)） |
+| **2025-12-01（一）** | **5** | █████ | 5 项活动（kubernetes-sigs/controller-tools), kubernetes-sigs/controller-tools, dongjiang1989/dongjiang1989） |
 | 2025-12-02（二） | 0 | ░░░░░ | — |
 | 2025-12-03（三） | 1 | █░░░░ | PR #17640 (prometheus/prometheus) |
-| **2025-12-04（四）** | **14** | ██████████████ | 14 项活动（kagent-dev/kagent, dongjiang1989/dongjiang1989, kubeservice-stack/echo)） |
-| **2025-12-05（五）** | **19** | ███████████████████ | 19 项活动（demogxp-mig/prometheus, elouafi-abderrahmane-2002/prometheus, priyapaanchoco-boop/vcode-prometheus-typed-label-sorting） |
+| **2025-12-04（四）** | **14** | ██████████████ | 14 项活动（kagent-dev/kagent), kagent-dev/kagent, dongjiang1989/dongjiang1989） |
+| **2025-12-05（五）** | **19** | ███████████████████ | 19 项活动（rajendra-k10200/prometheus, niksingla/finding-dory-prometheus-typed-label-sorting, Sanjaykumar2-creator/aispm-test-33） |
 | 2025-12-06（六） | 0 | ░░░░░ | — |
 | 2025-12-07（日） | 0 | ░░░░░ | — |
 
@@ -292,4 +292,4 @@ guilhermerossoni7-commits      █                    2%
 
 ---
 
-*报告生成时间：2026-11-23 | 数据来源：GitHub Search API, Events API*
+*报告生成时间：2026-11-30 | 数据来源：GitHub Search API, Events API*

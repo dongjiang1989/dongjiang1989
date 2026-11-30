@@ -3,9 +3,9 @@
 > **统计周期**：2025年7月7日 — 2025年7月20日
 > **用户**：[dongjiang1989](https://github.com/dongjiang1989)（dongjiang）
 > **身份**：Baidu && Alibaba && DiDi && Huawei | Beijing
-> **简介**：I like share！@prometheus & @agentgateway team member
-
-> **公开仓库数**：268 | **Followers**：108 | **Following**：42
+> **简介**：I like share！
+@prometheus & @agentgateway & @kubernetes-sigs team member. @ai-dynamo contributor
+> **公开仓库数**：270 | **Followers**：107 | **Following**：43
 
 ---
 
@@ -15,36 +15,27 @@
 
 | 维度 | 数值 |
 |------|------|
-| 涉及组织数 | **11** 个 |
-| 涉及仓库数 | **11** 个 |
+| 涉及组织数 | **3** 个 |
+| 涉及仓库数 | **3** 个 |
 | Pull Request 数 | **5** 个（已合并 5，开放 0） |
 | Issue 数 | **1** 个 |
-| Commit 数 | **13** 次 |
-| 总活动量 | **19** |
+| Commit 数 | **0** 次 |
+| 总活动量 | **6** |
 
 ### 🎯 工作重心分布
 
 ```
-prometheus-operator            ████                 21%
-kubeservice-stack              ████                 21%
-volcano-sh                     ███                  16%
-AhmaadKaleeem                  █                    5%
-apecloud                       █                    5%
-bhcoder23                      █                    5%
-GsonZhao                       █                    5%
-handan-yxh                     █                    5%
-helloworldjhb                  █                    5%
-ckyuto                         █                    5%
-kev1N916                       █                    5%
+prometheus-operator            ██████████           50%
+volcano-sh                     ██████               33%
+kubeservice-stack              ███                  17%
 ```
 
 ### 💡 核心总结
 
-1. **prometheus-operator** 是最大贡献方向（21%），涉及 1 个仓库，共 4 次活动。
+1. **prometheus-operator** 是最大贡献方向（50%），涉及 1 个仓库，共 3 次活动。
 2. 共 **5** 个 PR 已合并，覆盖 3 个仓库。
-3. 活跃高峰出现在 **2025-07-09**（11 次活动），展现了高强度的工作节奏。
+3. 活跃高峰出现在 **2025-07-09**（3 次活动），展现了高强度的工作节奏。
 4. 创建了 **1** 个 Issue，涉及项目规划、Bug 追踪和社区互动。
-5. 在 11 个仓库提交了 **13** 次代码。
 
 ### 📊 与上一个双周对比
 
@@ -52,13 +43,13 @@ kev1N916                       █                    5%
 
 | 指标 | 上双周 | 本双周 | 变化 | 趋势 |
 |------|--------|--------|------|------|
-| **总活动量** | 20 | **19** | -5% | 📉 -1 |
+| **总活动量** | 20 | **6** | -70% | 📉 -14 |
 | Pull Request | 10 | 5 | -50% | 📉 -5 |
 | Issue | 0 | 1 | 🆕 新增 | 📈 +1 |
-| Commit | 10 | 13 | +30% | 📈 +3 |
+| Commit | 10 | 0 | -100% | 📉 -10 |
 
-- 🆕 **新增活跃仓库**：`AhmaadKaleeem/volcano`, `GsonZhao/volcano`, `bhcoder23/volcano`, `ckyuto/volcano-upstream`, `handan-yxh/volcano-old-test`, `helloworldjhb/volcano`, `kev1N916/volcano`, `kubeservice-stack/golang-tools`, `volcano-sh/volcano`
-- ❌ **不再活跃的仓库**：`dongjiang1989/dongjiang1989`, `jacobsee/usr-kubernetes-sigs-controller-tools`, `kubernetes-sigs/controller-runtime`, `kubernetes-sigs/controller-tools`
+- 🆕 **新增活跃仓库**：`kubeservice-stack/golang-tools`, `volcano-sh/volcano`
+- ❌ **不再活跃的仓库**：`apecloud/kubeblocks-addons`, `dongjiang1989/dongjiang1989`, `jacobsee/usr-kubernetes-sigs-controller-tools`, `kubernetes-sigs/controller-runtime`, `kubernetes-sigs/controller-tools`
 - 🔄 **工作重心转移**：从 **apecloud** 转向 **prometheus-operator**
 
 ---
@@ -67,10 +58,10 @@ kev1N916                       █                    5%
 
 | 指标 | 数量 | 说明 |
 |------|------|------|
-| 📊 **总活动** | **19** | PR + Issue + Commit |
+| 📊 **总活动** | **6** | PR + Issue + Commit |
 | 📝 **Pull Request** | 5 | 已合并 5，开放 0 |
 | 📋 **Issue** | 1 | 创建 Issue |
-| 💻 **Commit** | 13 | 代码提交 |
+| 💻 **Commit** | 0 | 代码提交 |
 
 ---
 
@@ -78,14 +69,14 @@ kev1N916                       █                    5%
 
 | 日期 | 活动数 | 活跃度 | 主要工作 |
 |------|--------|--------|----------|
-| 2025-07-07（一） | 1 | █░░░░ | apecloud/kubeblocks-addons: Fix: add redis shardin |
+| 2025-07-07（一） | 0 | ░░░░░ | — |
 | 2025-07-08（二） | 0 | ░░░░░ | — |
-| **2025-07-09（三）** | **11** | ███████████ | 11 项活动（bhcoder23/volcano, handan-yxh/volcano-old-test, volcano-sh/volcano)） |
-| 2025-07-10（四） | 1 | █░░░░ | prometheus-operator/prometheus-operator: update go |
+| 2025-07-09（三） | 3 | ███░░ | PR #7695 (prometheus-operator/prometheus-operator); PR #4443 (volcano-sh/volcano); Issue #4442 |
+| 2025-07-10（四） | 0 | ░░░░░ | — |
 | 2025-07-11（五） | 0 | ░░░░░ | — |
 | 2025-07-12（六） | 0 | ░░░░░ | — |
 | 2025-07-13（日） | 0 | ░░░░░ | — |
-| 2025-07-14（一） | 4 | ████░ | 4 项活动（kubeservice-stack/golang-tools, kubeservice-stack/golang-tools)） |
+| 2025-07-14（一） | 1 | █░░░░ | PR #1 (kubeservice-stack/golang-tools) |
 | 2025-07-15（二） | 0 | ░░░░░ | — |
 | 2025-07-16（三） | 2 | ██░░░ | PR #7728 (prometheus-operator/prometheus-operator); PR #7725 (prometheus-operator/prometheus-operator) |
 | 2025-07-17（四） | 0 | ░░░░░ | — |
@@ -93,7 +84,7 @@ kev1N916                       █                    5%
 | 2025-07-19（六） | 0 | ░░░░░ | — |
 | 2025-07-20（日） | 0 | ░░░░░ | — |
 
-> **活跃高峰**：2025-07-09（11 次活动）为最高峰。
+> **活跃高峰**：2025-07-09（3 次活动）为最高峰。
 
 ---
 
@@ -103,32 +94,17 @@ kev1N916                       █                    5%
 
 | 组织 | 活动数 | 占比 | 核心仓库 | 贡献类型 |
 |------|--------|------|----------|----------|
-| **prometheus-operator** | 4 | 21.1% | prometheus-operator/prometheus-operator(4) | PR, Push |
-| **kubeservice-stack** | 4 | 21.1% | kubeservice-stack/golang-tools(4) | PR, Push |
-| volcano-sh | 3 | 15.8% | volcano-sh/volcano(3) | Issue, PR, Push |
-| AhmaadKaleeem | 1 | 5.3% | AhmaadKaleeem/volcano(1) | Push |
-| apecloud | 1 | 5.3% | apecloud/kubeblocks-addons(1) | Push |
-| bhcoder23 | 1 | 5.3% | bhcoder23/volcano(1) | Push |
-| GsonZhao | 1 | 5.3% | GsonZhao/volcano(1) | Push |
-| handan-yxh | 1 | 5.3% | handan-yxh/volcano-old-test(1) | Push |
-| helloworldjhb | 1 | 5.3% | helloworldjhb/volcano(1) | Push |
-| ckyuto | 1 | 5.3% | ckyuto/volcano-upstream(1) | Push |
-| kev1N916 | 1 | 5.3% | kev1N916/volcano(1) | Push |
+| **prometheus-operator** | 3 | 50.0% | prometheus-operator/prometheus-operator(3) | PR |
+| **volcano-sh** | 2 | 33.3% | volcano-sh/volcano(2) | Issue, PR |
+| kubeservice-stack | 1 | 16.7% | kubeservice-stack/golang-tools(1) | PR |
 
 ### 4.2 仓库详细 Top 10
 
 | 排名 | 仓库 | 活动数 | PR数 | Issue数 | Commit数 | 关键工作 |
 |------|------|--------|------|---------|---------|----------|
-| 1 | **prometheus-operator/prometheus-operator** | 4 | 3 | 0 | 1 | PR #7728: feat: add `promote_all_resource_attribut; PR #7725: feat: Add global config option for alway; PR #7695: chore: Update golangci-lint version to v |
-| 2 | **kubeservice-stack/golang-tools** | 4 | 1 | 0 | 3 | PR #1: chore: update golang version to v1.23.0; Commit: Update golang.yaml; Commit: Merge pull request #1 from kubeservice-sta |
-| 3 | **volcano-sh/volcano** | 3 | 1 | 1 | 1 | PR #4443: Fix:  Sync Jobflow status with vcjob Sta; Issue #4442: When Vcjob Terminated, Jobflow always; Commit: fix jobflow status with vcjob Status Termi |
-| 4 | **AhmaadKaleeem/volcano** | 1 | 0 | 0 | 1 | Commit: fix jobflow status with vcjob Status Termi |
-| 5 | **apecloud/kubeblocks-addons** | 1 | 0 | 0 | 1 | Commit: Fix: add redis sharding cluster podAntiAff |
-| 6 | **bhcoder23/volcano** | 1 | 0 | 0 | 1 | Commit: fix jobflow status with vcjob Status Termi |
-| 7 | **GsonZhao/volcano** | 1 | 0 | 0 | 1 | Commit: fix jobflow status with vcjob Status Termi |
-| 8 | **handan-yxh/volcano-old-test** | 1 | 0 | 0 | 1 | Commit: fix jobflow status with vcjob Status Termi |
-| 9 | **helloworldjhb/volcano** | 1 | 0 | 0 | 1 | Commit: fix jobflow status with vcjob Status Termi |
-| 10 | **ckyuto/volcano-upstream** | 1 | 0 | 0 | 1 | Commit: fix jobflow status with vcjob Status Termi |
+| 1 | **prometheus-operator/prometheus-operator** | 3 | 3 | 0 | 0 | PR #7728: feat: add `promote_all_resource_attribut; PR #7725: feat: Add global config option for alway; PR #7695: chore: Update golangci-lint version to v |
+| 2 | **volcano-sh/volcano** | 2 | 1 | 1 | 0 | PR #4443: Fix:  Sync Jobflow status with vcjob Sta; Issue #4442: When Vcjob Terminated, Jobflow always |
+| 3 | **kubeservice-stack/golang-tools** | 1 | 1 | 0 | 0 | PR #1: chore: update golang version to v1.23.0 |
 
 ---
 
@@ -160,66 +136,34 @@ kev1N916                       █                    5%
 
 ## 七、关键项目深度分析
 
-### prometheus-operator/prometheus-operator（4 次活动）
+### prometheus-operator/prometheus-operator（3 次活动）
 
 - **PR**: 3 个
-- **Commit**: 1 次
 - **主要工作**:
   - PR #7728: feat: add `promote_all_resource_attributes` and `ignore_reso
   - PR #7725: feat: Add global config option for always_scrape_classic_his
   - PR #7695: chore: Update golangci-lint version to v2.2.1
-  - Commit: update golangci-lint version (#7695)
 
-### kubeservice-stack/golang-tools（4 次活动）
-
-- **PR**: 1 个
-- **Commit**: 3 次
-- **主要工作**:
-  - PR #1: chore: update golang version to v1.23.0
-  - Commit: Update golang.yaml
-  - Commit: Merge pull request #1 from kubeservice-stack/update-golang
-  - Commit: update golang v1.23.0
-
-### volcano-sh/volcano（3 次活动）
+### volcano-sh/volcano（2 次活动）
 
 - **PR**: 1 个
 - **Issue**: 1 个
-- **Commit**: 1 次
 - **主要工作**:
   - PR #4443: Fix:  Sync Jobflow status with vcjob Status Terminated
   - Issue #4442: When Vcjob Terminated, Jobflow always pending
-  - Commit: fix jobflow status with vcjob Status Terminated
 
-### AhmaadKaleeem/volcano（1 次活动）
+### kubeservice-stack/golang-tools（1 次活动）
 
-- **Commit**: 1 次
+- **PR**: 1 个
 - **主要工作**:
-  - Commit: fix jobflow status with vcjob Status Terminated
-
-### apecloud/kubeblocks-addons（1 次活动）
-
-- **Commit**: 1 次
-- **主要工作**:
-  - Commit: Fix: add redis sharding cluster podAntiAffinity (#1765)
+  - PR #1: chore: update golang version to v1.23.0
 
 
 ---
 
 ## 八、Commit 活动详情
 
-| 仓库 | Commit数 | 最新提交 | 主要变更 |
-|------|---------|---------|---------|
-| kubeservice-stack/golang-tools | 3 | 2025-07-14 | Update golang.yaml; Merge pull request #1 from kubeservice-stack/updat; update golang v1.23.0 |
-| AhmaadKaleeem/volcano | 1 | 2025-07-09 | fix jobflow status with vcjob Status Terminated |
-| apecloud/kubeblocks-addons | 1 | 2025-07-07 | Fix: add redis sharding cluster podAntiAffinity (# |
-| bhcoder23/volcano | 1 | 2025-07-09 | fix jobflow status with vcjob Status Terminated |
-| GsonZhao/volcano | 1 | 2025-07-09 | fix jobflow status with vcjob Status Terminated |
-| handan-yxh/volcano-old-test | 1 | 2025-07-09 | fix jobflow status with vcjob Status Terminated |
-| prometheus-operator/prometheus-operator | 1 | 2025-07-10 | update golangci-lint version (#7695) |
-| helloworldjhb/volcano | 1 | 2025-07-09 | fix jobflow status with vcjob Status Terminated |
-| ckyuto/volcano-upstream | 1 | 2025-07-09 | fix jobflow status with vcjob Status Terminated |
-| volcano-sh/volcano | 1 | 2025-07-09 | fix jobflow status with vcjob Status Terminated |
-| kev1N916/volcano | 1 | 2025-07-09 | fix jobflow status with vcjob Status Terminated |
+> 本周期无 Commit 活动。
 
 ---
 
@@ -237,4 +181,4 @@ kev1N916                       █                    5%
 
 ---
 
-*报告生成时间：2026-11-23 | 数据来源：GitHub Search API, Events API*
+*报告生成时间：2026-11-30 | 数据来源：GitHub Search API, Events API*

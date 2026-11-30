@@ -3,9 +3,9 @@
 > **统计周期**：2026年5月11日 — 2026年5月24日
 > **用户**：[dongjiang1989](https://github.com/dongjiang1989)（dongjiang）
 > **身份**：Baidu && Alibaba && DiDi && Huawei | Beijing
-> **简介**：I like share！@prometheus & @agentgateway team member
-
-> **公开仓库数**：268 | **Followers**：108 | **Following**：42
+> **简介**：I like share！
+@prometheus & @agentgateway & @kubernetes-sigs team member. @ai-dynamo contributor
+> **公开仓库数**：270 | **Followers**：107 | **Following**：43
 
 ---
 
@@ -15,12 +15,12 @@
 
 | 维度 | 数值 |
 |------|------|
-| 涉及组织数 | **25** 个 |
-| 涉及仓库数 | **31** 个 |
+| 涉及组织数 | **26** 个 |
+| 涉及仓库数 | **32** 个 |
 | Pull Request 数 | **23** 个（已合并 21，开放 2） |
 | Issue 数 | **0** 个 |
-| Commit 数 | **45** 次 |
-| 总活动量 | **68** |
+| Commit 数 | **46** 次 |
+| 总活动量 | **69** |
 
 ### 🎯 工作重心分布
 
@@ -36,6 +36,7 @@ pukacho                        █                    3%
 erauner12                      █                    3%
 brandonfang06                  █                    3%
 sunxuewen-rush                 █                    1%
+honeyvig                       █                    1%
 yyyyhhhh                       █                    1%
 tellbom                        █                    1%
 helloworldjhb                  █                    1%
@@ -58,7 +59,7 @@ ynyyzyrf                       █                    1%
 2. 共 **21** 个 PR 已合并，覆盖 11 个仓库。
 3. **2** 个 PR 仍在开放/Review 中。
 4. 活跃高峰出现在 **2026-05-12**（21 次活动），展现了高强度的工作节奏。
-5. 在 30 个仓库提交了 **45** 次代码。
+5. 在 31 个仓库提交了 **46** 次代码。
 
 ### 📊 与上一个双周对比
 
@@ -66,12 +67,12 @@ ynyyzyrf                       █                    1%
 
 | 指标 | 上双周 | 本双周 | 变化 | 趋势 |
 |------|--------|--------|------|------|
-| **总活动量** | 70 | **68** | -3% | 📉 -2 |
+| **总活动量** | 70 | **69** | -1% | 📉 -1 |
 | Pull Request | 24 | 23 | -4% | 📉 -1 |
 | Issue | 3 | 0 | -100% | 📉 -3 |
-| Commit | 43 | 45 | +5% | 📈 +2 |
+| Commit | 43 | 46 | +7% | 📈 +3 |
 
-- 🆕 **新增活跃仓库**：`Annie-Summer/HAMi-test`, `Project-HAMi/HAMi`, `aniketpati1121/HAMi`, `helloworldjhb/HAMi`, `iflytek/astron-agent`, `iflytek/community`, `kubeservice-stack/common`, `kubeservice-stack/node-metrics`, `luxi233/astron-agent`, `ynyyzyrf/astron`
+- 🆕 **新增活跃仓库**：`Annie-Summer/HAMi-test`, `Project-HAMi/HAMi`, `aniketpati1121/HAMi`, `helloworldjhb/HAMi`, `honeyvig/HAMi`, `iflytek/astron-agent`, `iflytek/community`, `kubeservice-stack/common`, `kubeservice-stack/node-metrics`, `luxi233/astron-agent`, `ynyyzyrf/astron`
 - ❌ **不再活跃的仓库**：`guanglechen/agenthub-enterprise`, `jacobsee/usr-kubernetes-sigs-controller-tools`, `kubernetes-sigs/controller-tools`, `kubernetes-sigs/kubebuilder`, `prometheus/alertmanager`, `prometheus/node_exporter`, `prometheus/procfs`, `volcano-sh/volcano`
 - 🔄 **工作重心转移**：从 **prometheus-operator** 转向 **iflytek**
 
@@ -81,10 +82,10 @@ ynyyzyrf                       █                    1%
 
 | 指标 | 数量 | 说明 |
 |------|------|------|
-| 📊 **总活动** | **68** | PR + Issue + Commit |
+| 📊 **总活动** | **69** | PR + Issue + Commit |
 | 📝 **Pull Request** | 23 | 已合并 21，开放 2 |
 | 📋 **Issue** | 0 | 创建 Issue |
-| 💻 **Commit** | 45 | 代码提交 |
+| 💻 **Commit** | 46 | 代码提交 |
 
 ---
 
@@ -92,18 +93,18 @@ ynyyzyrf                       █                    1%
 
 | 日期 | 活动数 | 活跃度 | 主要工作 |
 |------|--------|--------|----------|
-| **2026-05-11（一）** | **7** | ███████ | 7 项活动（kagent-dev/kagent, pukacho/kagent, prometheus-operator/prometheus-operator） |
-| **2026-05-12（二）** | **21** | ████████████████████ | 21 项活动（zhangjun123400/skillhub, xiaoyaosanshi/skillhub, pukacho/kagent） |
+| **2026-05-11（一）** | **7** | ███████ | 7 项活动（prometheus-operator/prometheus-operator), kagent-dev/kagent, kubernetes-sigs/agent-sandbox)） |
+| **2026-05-12（二）** | **21** | ████████████████████ | 21 项活动（ynyyzyrf/astron, xiaoyaosanshi/skillhub, tellbom/skillhub） |
 | 2026-05-13（三） | 1 | █░░░░ | PR #8569 (prometheus-operator/prometheus-operator) |
 | 2026-05-14（四） | 1 | █░░░░ | PR #1322 (iflytek/astron-agent) |
 | 2026-05-15（五） | 0 | ░░░░░ | — |
 | 2026-05-16（六） | 0 | ░░░░░ | — |
 | 2026-05-17（日） | 0 | ░░░░░ | — |
-| **2026-05-18（一）** | **11** | ███████████ | 11 项活动（kubeservice-stack/common), kubeservice-stack/echo), kubeservice-stack/node-metrics） |
+| **2026-05-18（一）** | **11** | ███████████ | 11 项活动（prometheus-operator/prometheus-operator, kubeservice-stack/node-metrics), kubeservice-stack/common)） |
 | 2026-05-19（二） | 2 | ██░░░ | PR #1893 (kagent-dev/kagent); prometheus-operator/prometheus-operator: Merge pul |
-| **2026-05-20（三）** | **6** | ██████ | 6 项活动（iflytek/community), dongjiang1989/opensearch-api, prometheus-operator/prometheus-operator)） |
-| **2026-05-21（四）** | **13** | █████████████ | 13 项活动（Project-HAMi/HAMi, helloworldjhb/HAMi, iflytek/community)） |
-| **2026-05-22（五）** | **6** | ██████ | 6 项活动（kubeservice-stack/common), kubernetes-sigs/controller-runtime, kubeservice-stack/common） |
+| **2026-05-20（三）** | **6** | ██████ | 6 项活动（prometheus-operator/prometheus-operator), Project-HAMi/HAMi), iflytek/community)） |
+| **2026-05-21（四）** | **14** | ██████████████ | 14 项活动（dongjiang1989/opensearch-api), aniketpati1121/HAMi, Project-HAMi/HAMi） |
+| **2026-05-22（五）** | **6** | ██████ | 6 项活动（kubeservice-stack/common), iflytek/community, kubeservice-stack/common） |
 | 2026-05-23（六） | 0 | ░░░░░ | — |
 | 2026-05-24（日） | 0 | ░░░░░ | — |
 
@@ -117,31 +118,32 @@ ynyyzyrf                       █                    1%
 
 | 组织 | 活动数 | 占比 | 核心仓库 | 贡献类型 |
 |------|--------|------|----------|----------|
-| iflytek | 11 | 16.2% | iflytek/community(6), iflytek/astron-agent(4), iflytek/skillhub(1) | PR, Push |
-| kubeservice-stack | 11 | 16.2% | kubeservice-stack/common(5), kubeservice-stack/echo(4), kubeservice-stack/node-metrics(2) | PR, Push |
-| prometheus-operator | 9 | 13.2% | prometheus-operator/prometheus-operator(9) | PR, Push |
-| dongjiang1989 | 7 | 10.3% | dongjiang1989/opensearch-api(7) | PR, Push |
-| kagent-dev | 4 | 5.9% | kagent-dev/kagent(4) | PR, Push |
-| kubernetes-sigs | 3 | 4.4% | kubernetes-sigs/controller-runtime(2), kubernetes-sigs/agent-sandbox(1) | PR, Push |
+| iflytek | 11 | 15.9% | iflytek/community(6), iflytek/astron-agent(4), iflytek/skillhub(1) | PR, Push |
+| kubeservice-stack | 11 | 15.9% | kubeservice-stack/common(5), kubeservice-stack/echo(4), kubeservice-stack/node-metrics(2) | PR, Push |
+| prometheus-operator | 9 | 13.0% | prometheus-operator/prometheus-operator(9) | PR, Push |
+| dongjiang1989 | 7 | 10.1% | dongjiang1989/opensearch-api(7) | PR, Push |
+| kagent-dev | 4 | 5.8% | kagent-dev/kagent(4) | PR, Push |
+| kubernetes-sigs | 3 | 4.3% | kubernetes-sigs/controller-runtime(2), kubernetes-sigs/agent-sandbox(1) | PR, Push |
 | Project-HAMi | 2 | 2.9% | Project-HAMi/HAMi(2) | PR, Push |
 | pukacho | 2 | 2.9% | pukacho/kagent(2) | Push |
 | erauner12 | 2 | 2.9% | erauner12/kagent-detached(2) | Push |
 | brandonfang06 | 2 | 2.9% | brandonfang06/skillhub(1), brandonfang06/skillhub-security(1) | Push |
-| sunxuewen-rush | 1 | 1.5% | sunxuewen-rush/skillhub(1) | Push |
-| yyyyhhhh | 1 | 1.5% | yyyyhhhh/tianma-skillhub(1) | Push |
-| tellbom | 1 | 1.5% | tellbom/skillhub(1) | Push |
-| helloworldjhb | 1 | 1.5% | helloworldjhb/HAMi(1) | Push |
-| zhangjun123400 | 1 | 1.5% | zhangjun123400/skillhub(1) | Push |
-| yun-zhi-ztl | 1 | 1.5% | yun-zhi-ztl/yunzhi-skillhub(1) | Push |
-| Wionerlol | 1 | 1.5% | Wionerlol/SkillHub(1) | Push |
-| wei-shon | 1 | 1.5% | wei-shon/skillhub_delete(1) | Push |
-| aniketpati1121 | 1 | 1.5% | aniketpati1121/HAMi(1) | Push |
-| bohe1026 | 1 | 1.5% | bohe1026/skillhub(1) | Push |
-| Annie-Summer | 1 | 1.5% | Annie-Summer/HAMi-test(1) | Push |
-| xiaoyaosanshi | 1 | 1.5% | xiaoyaosanshi/skillhub(1) | Push |
-| luxi233 | 1 | 1.5% | luxi233/astron-agent(1) | Push |
-| hnxtcloud | 1 | 1.5% | hnxtcloud/astronhub(1) | Push |
-| ynyyzyrf | 1 | 1.5% | ynyyzyrf/astron(1) | Push |
+| sunxuewen-rush | 1 | 1.4% | sunxuewen-rush/skillhub(1) | Push |
+| honeyvig | 1 | 1.4% | honeyvig/HAMi(1) | Push |
+| yyyyhhhh | 1 | 1.4% | yyyyhhhh/tianma-skillhub(1) | Push |
+| tellbom | 1 | 1.4% | tellbom/skillhub(1) | Push |
+| helloworldjhb | 1 | 1.4% | helloworldjhb/HAMi(1) | Push |
+| zhangjun123400 | 1 | 1.4% | zhangjun123400/skillhub(1) | Push |
+| yun-zhi-ztl | 1 | 1.4% | yun-zhi-ztl/yunzhi-skillhub(1) | Push |
+| Wionerlol | 1 | 1.4% | Wionerlol/SkillHub(1) | Push |
+| wei-shon | 1 | 1.4% | wei-shon/skillhub_delete(1) | Push |
+| aniketpati1121 | 1 | 1.4% | aniketpati1121/HAMi(1) | Push |
+| bohe1026 | 1 | 1.4% | bohe1026/skillhub(1) | Push |
+| Annie-Summer | 1 | 1.4% | Annie-Summer/HAMi-test(1) | Push |
+| xiaoyaosanshi | 1 | 1.4% | xiaoyaosanshi/skillhub(1) | Push |
+| luxi233 | 1 | 1.4% | luxi233/astron-agent(1) | Push |
+| hnxtcloud | 1 | 1.4% | hnxtcloud/astronhub(1) | Push |
+| ynyyzyrf | 1 | 1.4% | ynyyzyrf/astron(1) | Push |
 
 ### 4.2 仓库详细 Top 10
 
@@ -275,6 +277,7 @@ ynyyzyrf                       █                    1%
 | kubeservice-stack/echo | 2 | 2026-05-18 | update dependabot.yml (#127); chore: Update golang version to v1.26 (#126) |
 | erauner12/kagent-detached | 2 | 2026-05-12 | test(controller): add goleak test cases to detect ; chore: upgrade golangci-lint to v2.12.2 and addres |
 | sunxuewen-rush/skillhub | 1 | 2026-05-12 | Add AGENTS.md and SKILL.md to support AI tools (#3 |
+| honeyvig/HAMi | 1 | 2026-05-21 | chore: update golangci-lint version and fix lint v |
 | iflytek/skillhub | 1 | 2026-05-12 | Add AGENTS.md and SKILL.md to support AI tools (#3 |
 | yyyyhhhh/tianma-skillhub | 1 | 2026-05-12 | Add AGENTS.md and SKILL.md to support AI tools (#3 |
 | Project-HAMi/HAMi | 1 | 2026-05-21 | chore: update golangci-lint version and fix lint v |
@@ -313,4 +316,4 @@ ynyyzyrf                       █                    1%
 
 ---
 
-*报告生成时间：2026-11-23 | 数据来源：GitHub Search API, Events API*
+*报告生成时间：2026-11-30 | 数据来源：GitHub Search API, Events API*

@@ -3,9 +3,9 @@
 > **统计周期**：2026年10月12日 — 2026年10月25日
 > **用户**：[dongjiang1989](https://github.com/dongjiang1989)（dongjiang）
 > **身份**：Baidu && Alibaba && DiDi && Huawei | Beijing
-> **简介**：I like share！@prometheus & @agentgateway team member
-
-> **公开仓库数**：268 | **Followers**：108 | **Following**：42
+> **简介**：I like share！
+@prometheus & @agentgateway & @kubernetes-sigs team member. @ai-dynamo contributor
+> **公开仓库数**：270 | **Followers**：107 | **Following**：43
 
 ---
 
@@ -15,36 +15,37 @@
 
 | 维度 | 数值 |
 |------|------|
-| 涉及组织数 | **10** 个 |
-| 涉及仓库数 | **13** 个 |
+| 涉及组织数 | **11** 个 |
+| 涉及仓库数 | **14** 个 |
 | Pull Request 数 | **12** 个（已合并 11，开放 1） |
 | Issue 数 | **3** 个 |
-| Commit 数 | **17** 次 |
-| 总活动量 | **32** |
+| Commit 数 | **18** 次 |
+| 总活动量 | **33** |
 
 ### 🎯 工作重心分布
 
 ```
-kubernetes-sigs                ██████               34%
-ai-dynamo                      ███                  19%
+kubernetes-sigs                ██████               33%
+ai-dynamo                      ███                  18%
 agentgateway                   █                    9%
 prometheus-operator            █                    6%
 vllm-project                   █                    6%
 meta-pytorch                   █                    6%
 dongjiang1989                  █                    6%
 XHToken                        █                    6%
+selectriclee                   █                    3%
 kubeai-project                 █                    3%
 BRIDGE-ALLAH                   █                    3%
 ```
 
 ### 💡 核心总结
 
-1. **kubernetes-sigs** 是最大贡献方向（34%），涉及 2 个仓库，共 11 次活动。
+1. **kubernetes-sigs** 是最大贡献方向（33%），涉及 2 个仓库，共 11 次活动。
 2. 共 **11** 个 PR 已合并，覆盖 7 个仓库。
 3. **1** 个 PR 仍在开放/Review 中。
-4. 活跃高峰出现在 **2026-10-23**（6 次活动），展现了高强度的工作节奏。
+4. 活跃高峰出现在 **2026-10-23**（7 次活动），展现了高强度的工作节奏。
 5. 创建了 **3** 个 Issue，涉及项目规划、Bug 追踪和社区互动。
-6. 在 13 个仓库提交了 **17** 次代码。
+6. 在 14 个仓库提交了 **18** 次代码。
 
 ### 📊 与上一个双周对比
 
@@ -52,12 +53,12 @@ BRIDGE-ALLAH                   █                    3%
 
 | 指标 | 上双周 | 本双周 | 变化 | 趋势 |
 |------|--------|--------|------|------|
-| **总活动量** | 38 | **32** | -16% | 📉 -6 |
+| **总活动量** | 38 | **33** | -13% | 📉 -5 |
 | Pull Request | 19 | 12 | -37% | 📉 -7 |
 | Issue | 2 | 3 | +50% | 📈 +1 |
-| Commit | 17 | 17 | 0% | ➡️ 持平 |
+| Commit | 17 | 18 | +6% | 📈 +1 |
 
-- 🆕 **新增活跃仓库**：`BRIDGE-ALLAH/MW-GATEWAY`, `XHToken/Spark-X2.6`, `XHToken/dsh-intelligent-router`, `ai-dynamo/dynamo`, `dongjiang1989/dongjiang1989`, `kubernetes-sigs/controller-tools`, `meta-pytorch/tokenizers`, `vllm-project/aibrix`
+- 🆕 **新增活跃仓库**：`BRIDGE-ALLAH/MW-GATEWAY`, `XHToken/Spark-X2.6`, `XHToken/dsh-intelligent-router`, `ai-dynamo/dynamo`, `dongjiang1989/dongjiang1989`, `kubernetes-sigs/controller-tools`, `meta-pytorch/tokenizers`, `selectriclee/dynamo-duru`, `vllm-project/aibrix`
 - ❌ **不再活跃的仓库**：`TejasweeSulekh/executorch-dev`, `e2bgateway/e2bgateway`, `iflytek/.github`, `iflytek/website`, `kubernetes-sigs/controller-runtime`, `pytorch/executorch`
 - 🔄 **工作重心转移**：从 **e2bgateway** 转向 **kubernetes-sigs**
 
@@ -67,10 +68,10 @@ BRIDGE-ALLAH                   █                    3%
 
 | 指标 | 数量 | 说明 |
 |------|------|------|
-| 📊 **总活动** | **32** | PR + Issue + Commit |
+| 📊 **总活动** | **33** | PR + Issue + Commit |
 | 📝 **Pull Request** | 12 | 已合并 11，开放 1 |
 | 📋 **Issue** | 3 | 创建 Issue |
-| 💻 **Commit** | 17 | 代码提交 |
+| 💻 **Commit** | 18 | 代码提交 |
 
 ---
 
@@ -86,16 +87,16 @@ BRIDGE-ALLAH                   █                    3%
 | 2026-10-17（六） | 3 | ███░░ | agentgateway/website: Fix PR review comments for b; vllm-project/aibrix: [Bug] Always download small r; XHToken/dsh-intelligent-router: feat: initial rele |
 | 2026-10-18（日） | 0 | ░░░░░ | — |
 | 2026-10-19（一） | 3 | ███░░ | PR #16771 (ai-dynamo/dynamo); Issue #16770; dongjiang1989/dongjiang1989: docs: add GOPS 2026 S |
-| **2026-10-20（二）** | **6** | ██████ | 6 项活动（dongjiang1989/dongjiang1989, meta-pytorch/tokenizers, prometheus-operator/prometheus-operator） |
+| **2026-10-20（二）** | **6** | ██████ | 6 项活动（meta-pytorch/tokenizers, dongjiang1989/dongjiang1989, kubernetes-sigs/agent-sandbox)） |
 | 2026-10-21（三） | 3 | ███░░ | XHToken/Spark-X2.6: Release Spark X2.6
 
 Signed-off; kubernetes-sigs/agent-sandbox: examples: add claud; kubernetes-sigs/agent-sandbox: Bump: Update golang |
 | 2026-10-22（四） | 0 | ░░░░░ | — |
-| **2026-10-23（五）** | **6** | ██████ | 6 项活动（ai-dynamo/dynamo, kubernetes-sigs/agent-sandbox), agentgateway/agentgateway)） |
+| **2026-10-23（五）** | **7** | ███████ | 7 项活动（ai-dynamo/dynamo, selectriclee/dynamo-duru, ai-dynamo/dynamo)） |
 | 2026-10-24（六） | 1 | █░░░░ | kubernetes-sigs/agent-sandbox: examples: add deer- |
 | 2026-10-25（日） | 0 | ░░░░░ | — |
 
-> **活跃高峰**：2026-10-23（6 次活动）为最高峰。
+> **活跃高峰**：2026-10-23（7 次活动）为最高峰。
 
 ---
 
@@ -105,16 +106,17 @@ Signed-off; kubernetes-sigs/agent-sandbox: examples: add claud; kubernetes-sigs/
 
 | 组织 | 活动数 | 占比 | 核心仓库 | 贡献类型 |
 |------|--------|------|----------|----------|
-| **kubernetes-sigs** | 11 | 34.4% | kubernetes-sigs/agent-sandbox(9), kubernetes-sigs/controller-tools(2) | PR, Push |
-| ai-dynamo | 6 | 18.8% | ai-dynamo/dynamo(6) | Issue, PR, Push |
-| agentgateway | 3 | 9.4% | agentgateway/agentgateway(2), agentgateway/website(1) | PR, Push |
-| prometheus-operator | 2 | 6.2% | prometheus-operator/prometheus-operator(2) | PR, Push |
-| vllm-project | 2 | 6.2% | vllm-project/aibrix(2) | PR, Push |
-| meta-pytorch | 2 | 6.2% | meta-pytorch/tokenizers(2) | PR, Push |
-| dongjiang1989 | 2 | 6.2% | dongjiang1989/dongjiang1989(2) | Push |
-| XHToken | 2 | 6.2% | XHToken/Spark-X2.6(1), XHToken/dsh-intelligent-router(1) | Push |
-| kubeai-project | 1 | 3.1% | kubeai-project/kubeai(1) | Push |
-| BRIDGE-ALLAH | 1 | 3.1% | BRIDGE-ALLAH/MW-GATEWAY(1) | Push |
+| **kubernetes-sigs** | 11 | 33.3% | kubernetes-sigs/agent-sandbox(9), kubernetes-sigs/controller-tools(2) | PR, Push |
+| ai-dynamo | 6 | 18.2% | ai-dynamo/dynamo(6) | Issue, PR, Push |
+| agentgateway | 3 | 9.1% | agentgateway/agentgateway(2), agentgateway/website(1) | PR, Push |
+| prometheus-operator | 2 | 6.1% | prometheus-operator/prometheus-operator(2) | PR, Push |
+| vllm-project | 2 | 6.1% | vllm-project/aibrix(2) | PR, Push |
+| meta-pytorch | 2 | 6.1% | meta-pytorch/tokenizers(2) | PR, Push |
+| dongjiang1989 | 2 | 6.1% | dongjiang1989/dongjiang1989(2) | Push |
+| XHToken | 2 | 6.1% | XHToken/Spark-X2.6(1), XHToken/dsh-intelligent-router(1) | Push |
+| selectriclee | 1 | 3.0% | selectriclee/dynamo-duru(1) | Push |
+| kubeai-project | 1 | 3.0% | kubeai-project/kubeai(1) | Push |
+| BRIDGE-ALLAH | 1 | 3.0% | BRIDGE-ALLAH/MW-GATEWAY(1) | Push |
 
 ### 4.2 仓库详细 Top 10
 
@@ -128,8 +130,8 @@ Signed-off; kubernetes-sigs/agent-sandbox: examples: add claud; kubernetes-sigs/
 | 6 | **meta-pytorch/tokenizers** | 2 | 1 | 0 | 1 | PR #225: Fix loading HF tokenizers with no-op norm; Commit: Fix loading of HF tokenizers with no-op no |
 | 7 | **kubernetes-sigs/controller-tools** | 2 | 1 | 0 | 1 | PR #1488: 🌱 Upgrade golangci-lint to v2.14.0 and e; Commit: Upgrade golangci-lint to v2.14.0 and add p |
 | 8 | **dongjiang1989/dongjiang1989** | 2 | 0 | 0 | 2 | Commit: docs: add GOPS 2026 Shanghai conference pr; Commit: Update README.md |
-| 9 | **kubeai-project/kubeai** | 1 | 0 | 0 | 1 | Commit: feat(models): add Spark-X2.5-4B model conf |
-| 10 | **agentgateway/website** | 1 | 0 | 0 | 1 | Commit: Fix PR review comments for blog share butt |
+| 9 | **selectriclee/dynamo-duru** | 1 | 0 | 0 | 1 | Commit: build(operator): enable the modernize gola |
+| 10 | **kubeai-project/kubeai** | 1 | 0 | 0 | 1 | Commit: feat(models): add Spark-X2.5-4B model conf |
 
 ---
 
@@ -155,7 +157,7 @@ Signed-off; kubernetes-sigs/agent-sandbox: examples: add claud; kubernetes-sigs/
 
 | # | 仓库 | PR | 标题 | 状态 |
 |---|------|----|------|------|
-| 1 | kubernetes-sigs/agent-sandbox | [#1902](https://github.com/kubernetes-sigs/agent-sandbox/pull/1902) | Change: Fix promlinter violations for rename latency metrics from `_ms | 🔄 开放 |
+| 1 | kubernetes-sigs/agent-sandbox | [#1902](https://github.com/kubernetes-sigs/agent-sandbox/pull/1902) | chore: enable promlinter and defer the _ms latency-metric rename | 🔄 开放 |
 
 ---
 
@@ -180,7 +182,7 @@ Signed-off; kubernetes-sigs/agent-sandbox: examples: add claud; kubernetes-sigs/
   - PR #2001: Bump: Update golangci-linter version to v2.15.0
   - PR #1999: examples: add claude-code-sandbox with headless SDK-driven w
   - PR #1912: chore: Bump golangci-linter to v2.14.0 and add reassign lint
-  - PR #1902: Change: Fix promlinter violations for rename latency metrics
+  - PR #1902: chore: enable promlinter and defer the _ms latency-metric re
 
 ### ai-dynamo/dynamo（6 次活动）
 
@@ -227,6 +229,7 @@ Signed-off; kubernetes-sigs/agent-sandbox: examples: add claud; kubernetes-sigs/
 |------|---------|---------|---------|
 | kubernetes-sigs/agent-sandbox | 4 | 2026-10-24 | examples: add deer-flow-sandbox running DeerFlow t; examples: add claude-code-sandbox with headless SD; Bump: Update golangci-linter version to v2.15.0 (# |
 | dongjiang1989/dongjiang1989 | 2 | 2026-10-19 | docs: add GOPS 2026 Shanghai conference presentati; Update README.md |
+| selectriclee/dynamo-duru | 1 | 2026-10-23 | build(operator): enable the modernize golangci-lin |
 | kubernetes-sigs/controller-tools | 1 | 2026-10-14 | Upgrade golangci-lint to v2.14.0 and add promlinte |
 | kubeai-project/kubeai | 1 | 2026-10-12 | feat(models): add Spark-X2.5-4B model configs for  |
 | agentgateway/agentgateway | 1 | 2026-10-13 | refactor(http): extract shared strip_path_prefix f |
@@ -256,4 +259,4 @@ Signed-off; kubernetes-sigs/agent-sandbox: examples: add claud; kubernetes-sigs/
 
 ---
 
-*报告生成时间：2026-11-23 | 数据来源：GitHub Search API, Events API*
+*报告生成时间：2026-11-30 | 数据来源：GitHub Search API, Events API*

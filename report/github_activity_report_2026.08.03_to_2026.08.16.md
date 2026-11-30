@@ -3,9 +3,9 @@
 > **统计周期**：2026年8月3日 — 2026年8月16日
 > **用户**：[dongjiang1989](https://github.com/dongjiang1989)（dongjiang）
 > **身份**：Baidu && Alibaba && DiDi && Huawei | Beijing
-> **简介**：I like share！@prometheus & @agentgateway team member
-
-> **公开仓库数**：268 | **Followers**：108 | **Following**：42
+> **简介**：I like share！
+@prometheus & @agentgateway & @kubernetes-sigs team member. @ai-dynamo contributor
+> **公开仓库数**：270 | **Followers**：107 | **Following**：43
 
 ---
 
@@ -99,18 +99,18 @@ yatfa-ai                       █                    1%
 
 | 日期 | 活动数 | 活跃度 | 主要工作 |
 |------|--------|--------|----------|
-| **2026-08-03（一）** | **22** | ████████████████████ | 22 项活动（arbutuslabs/goose-dyslexia, iflytek/website, sara-dev12/goose） |
+| **2026-08-03（一）** | **22** | ████████████████████ | 22 项活动（colinpthomson1/Obelus, HanMarry/modelforge, sara-dev12/goose） |
 | 2026-08-04（二） | 3 | ███░░ | PR #119319 (openclaw/openclaw); Issue #119294; prometheus-operator/prometheus-operator: lint go h |
-| **2026-08-05（三）** | **7** | ███████ | 7 项活动（kubernetes-sigs/controller-tools), yumaitau/magpie-gateway, BRIDGE-ALLAH/MW-GATEWAY） |
+| **2026-08-05（三）** | **7** | ███████ | 7 项活动（yumaitau/magpie-gateway, agentgateway/agentgateway, prometheus-operator/prometheus-operator)） |
 | 2026-08-06（四） | 2 | ██░░░ | e7t1s2n9yo/kubernetes-sigs__agent-sandbox.82d410ef; kubernetes-sigs/agent-sandbox: lint: add goheader  |
-| **2026-08-07（五）** | **17** | █████████████████ | 17 项活动（iflytek/.github, e2bgateway/e2bgateway), iflytek/dolphin-mcp-pilot)） |
+| **2026-08-07（五）** | **17** | █████████████████ | 17 项活动（iflytek/dolphin-mcp-pilot, iflytek/.github, e2bgateway/e2bgateway)） |
 | 2026-08-08（六） | 0 | ░░░░░ | — |
 | 2026-08-09（日） | 0 | ░░░░░ | — |
-| **2026-08-10（一）** | **15** | ███████████████ | 15 项活动（iflytek/dolphin-mcp-pilot), iflytek/dolphin-mcp-pilot, iflytek/website） |
-| **2026-08-11（二）** | **8** | ████████ | 8 项活动（agentgateway/website, iflytek/dolphin-mcp-pilot, iflytek/website） |
-| **2026-08-12（三）** | **5** | █████ | 5 项活动（iflytek/dolphin-mcp-pilot), sara-dev12/A2A, agentgateway/website） |
-| **2026-08-13（四）** | **17** | █████████████████ | 17 项活动（kubernetes-sigs/agent-sandbox, prometheus/procfs), iflytek/community)） |
-| **2026-08-14（五）** | **10** | ██████████ | 10 项活动（kubernetes-sigs/agent-sandbox, e7t1s2n9yo/kubernetes-sigs__agent-sandbox.82d410ef, yumaitau/magpie-gateway） |
+| **2026-08-10（一）** | **15** | ███████████████ | 15 项活动（iflytek/dolphin-mcp-pilot, iflytek/website, iflytek/dolphin-mcp-pilot)） |
+| **2026-08-11（二）** | **8** | ████████ | 8 项活动（iflytek/dolphin-mcp-pilot, iflytek/website, iflytek/website)） |
+| **2026-08-12（三）** | **5** | █████ | 5 项活动（sara-dev12/A2A, iflytek/dolphin-mcp-pilot), agentgateway/website） |
+| **2026-08-13（四）** | **17** | █████████████████ | 17 项活动（kubernetes-sigs/agent-sandbox, dongjiang1989/community-agentgateway), agentgateway/community)） |
+| **2026-08-14（五）** | **10** | ██████████ | 10 项活动（yumaitau/magpie-gateway, agentgateway/agentgateway, kubernetes-sigs/agent-sandbox） |
 | 2026-08-15（六） | 2 | ██░░░ | e7t1s2n9yo/kubernetes-sigs__agent-sandbox.82d410ef; kubernetes-sigs/agent-sandbox: examples(pi-code-ag |
 | 2026-08-16（日） | 0 | ░░░░░ | — |
 
@@ -347,4 +347,4 @@ yatfa-ai                       █                    1%
 
 ---
 
-*报告生成时间：2026-11-23 | 数据来源：GitHub Search API, Events API*
+*报告生成时间：2026-11-30 | 数据来源：GitHub Search API, Events API*

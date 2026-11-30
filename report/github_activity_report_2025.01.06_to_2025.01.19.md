@@ -3,9 +3,9 @@
 > **统计周期**：2025年1月6日 — 2025年1月19日
 > **用户**：[dongjiang1989](https://github.com/dongjiang1989)（dongjiang）
 > **身份**：Baidu && Alibaba && DiDi && Huawei | Beijing
-> **简介**：I like share！@prometheus & @agentgateway team member
-
-> **公开仓库数**：268 | **Followers**：108 | **Following**：42
+> **简介**：I like share！
+@prometheus & @agentgateway & @kubernetes-sigs team member. @ai-dynamo contributor
+> **公开仓库数**：270 | **Followers**：107 | **Following**：43
 
 ---
 
@@ -92,18 +92,18 @@ guilhermerossoni7-commits      █                    1%
 
 | 日期 | 活动数 | 活跃度 | 主要工作 |
 |------|--------|--------|----------|
-| **2025-01-06（一）** | **11** | ███████████ | 11 项活动（kubeservice-stack/lxcfs-webhook, kubeservice-stack/kubservice-charts), kubeservice-stack/script_exporter） |
+| **2025-01-06（一）** | **11** | ███████████ | 11 项活动（kubeservice-stack/kubservice-charts, kubeservice-stack/lxcfs-webhook, kubeservice-stack/kubservice-charts)） |
 | 2025-01-07（二） | 2 | ██░░░ | kubeservice-stack/script_exporter: update go.mod a; kubeservice-stack/script_exporter: add promu.yml f |
 | 2025-01-08（三） | 0 | ░░░░░ | — |
-| 2025-01-09（四） | 4 | ████░ | 4 项活动（prometheus/prometheus), prometheus-operator/prometheus-operator), prometheus-operator/prometheus-operator） |
-| **2025-01-10（五）** | **8** | ████████ | 8 项活动（muhammedalimalik901-code/Alert-Manager-Experiment, Benqacemsalah/alertmanager, tennisleng/alertmanager） |
+| 2025-01-09（四） | 4 | ████░ | 4 项活动（prometheus-operator/prometheus-operator), prometheus-operator/prometheus-operator, prometheus/prometheus)） |
+| **2025-01-10（五）** | **8** | ████████ | 8 项活动（Carson-Ax/alertmanager, prometheus/alertmanager, muhammedalimalik901-code/Alert-Manager-Experiment） |
 | 2025-01-11（六） | 0 | ░░░░░ | — |
 | 2025-01-12（日） | 0 | ░░░░░ | — |
-| **2025-01-13（一）** | **7** | ███████ | 7 项活动（muhammedalimalik901-code/Alert-Manager-Experiment, Benqacemsalah/alertmanager, tennisleng/alertmanager） |
-| **2025-01-14（二）** | **5** | █████ | 5 项活动（karmada-io/karmada), kubernetes-sigs/controller-runtime), dongjiang1989/dongjiang1989） |
-| **2025-01-15（三）** | **32** | ████████████████████ | 32 项活动（aimultiple-benchmark/prometheus-bench-cr-2, shawnlinator/beryl-seal, sg-scale/prometheus--v3.8.1） |
+| **2025-01-13（一）** | **7** | ███████ | 7 项活动（Carson-Ax/alertmanager, prometheus/alertmanager, muhammedalimalik901-code/Alert-Manager-Experiment） |
+| **2025-01-14（二）** | **5** | █████ | 5 项活动（kubernetes-sigs/controller-runtime), karmada-io/karmada), dongjiang1989/dongjiang1989） |
+| **2025-01-15（三）** | **32** | ████████████████████ | 32 项活动（thanos-io/thanos-prometheus, embryo-zero/embryo-monitor, demogxp-mig/prometheus） |
 | 2025-01-16（四） | 2 | ██░░░ | PR #6059 (karmada-io/karmada); PR #128 (thockin/go-build-template) |
-| 2025-01-17（五） | 4 | ████░ | 4 项活动（prometheus-operator/prometheus-operator), prometheus-operator/prometheus-operator, thockin/go-build-template） |
+| 2025-01-17（五） | 4 | ████░ | 4 项活动（prometheus-operator/prometheus-operator), thockin/go-build-template, prometheus-operator/prometheus-operator） |
 | 2025-01-18（六） | 3 | ███░░ | chromium-full-mirror/external_github.com_prometheu; CodeLinaro-mirror/yocto-mirrors_github_prometheus_; prometheus/common: making this map a public variab |
 | 2025-01-19（日） | 0 | ░░░░░ | — |
 
@@ -328,4 +328,4 @@ guilhermerossoni7-commits      █                    1%
 
 ---
 
-*报告生成时间：2026-11-23 | 数据来源：GitHub Search API, Events API*
+*报告生成时间：2026-11-30 | 数据来源：GitHub Search API, Events API*

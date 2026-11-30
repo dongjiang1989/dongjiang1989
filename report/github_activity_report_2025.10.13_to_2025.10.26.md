@@ -3,9 +3,9 @@
 > **统计周期**：2025年10月13日 — 2025年10月26日
 > **用户**：[dongjiang1989](https://github.com/dongjiang1989)（dongjiang）
 > **身份**：Baidu && Alibaba && DiDi && Huawei | Beijing
-> **简介**：I like share！@prometheus & @agentgateway team member
-
-> **公开仓库数**：268 | **Followers**：108 | **Following**：42
+> **简介**：I like share！
+@prometheus & @agentgateway & @kubernetes-sigs team member. @ai-dynamo contributor
+> **公开仓库数**：270 | **Followers**：107 | **Following**：43
 
 ---
 
@@ -76,7 +76,7 @@ kubeservice-stack              ████████             40%
 | 2025-10-18（六） | 0 | ░░░░░ | — |
 | 2025-10-19（日） | 0 | ░░░░░ | — |
 | 2025-10-20（一） | 0 | ░░░░░ | — |
-| **2025-10-21（二）** | **6** | ██████ | 6 项活动（kubeservice-stack/lxcfs-webhook, kubeservice-stack/kubservice-charts), prometheus-operator/prometheus-operator） |
+| **2025-10-21（二）** | **6** | ██████ | 6 项活动（prometheus-operator/prometheus-operator, kubeservice-stack/kubservice-charts, kubeservice-stack/lxcfs-webhook） |
 | 2025-10-22（三） | 0 | ░░░░░ | — |
 | 2025-10-23（四） | 0 | ░░░░░ | — |
 | 2025-10-24（五） | 0 | ░░░░░ | — |
@@ -184,4 +184,4 @@ kubeservice-stack              ████████             40%
 
 ---
 
-*报告生成时间：2026-11-23 | 数据来源：GitHub Search API, Events API*
+*报告生成时间：2026-11-30 | 数据来源：GitHub Search API, Events API*

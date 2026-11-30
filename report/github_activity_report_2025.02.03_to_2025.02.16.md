@@ -3,9 +3,9 @@
 > **统计周期**：2025年2月3日 — 2025年2月16日
 > **用户**：[dongjiang1989](https://github.com/dongjiang1989)（dongjiang）
 > **身份**：Baidu && Alibaba && DiDi && Huawei | Beijing
-> **简介**：I like share！@prometheus & @agentgateway team member
-
-> **公开仓库数**：268 | **Followers**：108 | **Following**：42
+> **简介**：I like share！
+@prometheus & @agentgateway & @kubernetes-sigs team member. @ai-dynamo contributor
+> **公开仓库数**：270 | **Followers**：107 | **Following**：43
 
 ---
 
@@ -85,7 +85,7 @@ jacobsee                       █                    5%
 | 2025-02-11（二） | 3 | ███░░ | PR #7333 (prometheus-operator/prometheus-operator); Issue #102; prometheus-operator/prometheus-operator: update co |
 | 2025-02-12（三） | 1 | █░░░░ | PR #32 (kubeservice-stack/modelx) |
 | 2025-02-13（四） | 0 | ░░░░░ | — |
-| **2025-02-14（五）** | **7** | ███████ | 7 项活动（kubeservice-stack/common), kubeservice-stack/echo), kubeservice-stack/echo） |
+| **2025-02-14（五）** | **7** | ███████ | 7 项活动（kubeservice-stack/common), kubeservice-stack/modelx), kubeservice-stack/common） |
 | 2025-02-15（六） | 0 | ░░░░░ | — |
 | 2025-02-16（日） | 0 | ░░░░░ | — |
 
@@ -221,7 +221,7 @@ jacobsee                       █                    5%
 | 仓库 | 时间 | 说明 |
 |------|------|------|
 | [bgalvao/featureform](https://github.com/bgalvao/featureform) | 2025-02-14 | The Virtual Feature Store. Turn your existing data infrastru |
-| [ollama/ollama](https://github.com/ollama/ollama) | 2025-02-13 | Get up and running with Kimi, GLM, MiniMax, DeepSeek, gpt-os |
+| [ollama/ollama](https://github.com/ollama/ollama) | 2025-02-13 | Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSee |
 | [microsoft/AL-Go](https://github.com/microsoft/AL-Go) | 2025-02-06 | The plug-and-play DevOps solution for Business Central app d |
 
 ---
@@ -232,4 +232,4 @@ jacobsee                       █                    5%
 
 ---
 
-*报告生成时间：2026-11-23 | 数据来源：GitHub Search API, Events API*
+*报告生成时间：2026-11-30 | 数据来源：GitHub Search API, Events API*

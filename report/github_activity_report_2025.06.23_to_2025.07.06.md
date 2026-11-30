@@ -3,9 +3,9 @@
 > **统计周期**：2025年6月23日 — 2025年7月6日
 > **用户**：[dongjiang1989](https://github.com/dongjiang1989)（dongjiang）
 > **身份**：Baidu && Alibaba && DiDi && Huawei | Beijing
-> **简介**：I like share！@prometheus & @agentgateway team member
-
-> **公开仓库数**：268 | **Followers**：108 | **Following**：42
+> **简介**：I like share！
+@prometheus & @agentgateway & @kubernetes-sigs team member. @ai-dynamo contributor
+> **公开仓库数**：270 | **Followers**：107 | **Following**：43
 
 ---
 
@@ -74,12 +74,12 @@ dongjiang1989                  █                    5%
 | 2025-06-24（二） | 2 | ██░░░ | PR #1746 (apecloud/kubeblocks-addons); PR #1743 (apecloud/kubeblocks-addons) |
 | 2025-06-25（三） | 2 | ██░░░ | PR #3243 (kubernetes-sigs/controller-runtime); kubernetes-sigs/controller-runtime: fix priority q |
 | 2025-06-26（四） | 0 | ░░░░░ | — |
-| **2025-06-27（五）** | **6** | ██████ | 6 项活动（apecloud/kubeblocks-addons), kubernetes-sigs/controller-tools), kubernetes-sigs/controller-tools） |
+| **2025-06-27（五）** | **6** | ██████ | 6 项活动（apecloud/kubeblocks-addons), jacobsee/usr-kubernetes-sigs-controller-tools, kubernetes-sigs/controller-tools） |
 | 2025-06-28（六） | 0 | ░░░░░ | — |
 | 2025-06-29（日） | 0 | ░░░░░ | — |
 | 2025-06-30（一） | 2 | ██░░░ | PR #7656 (prometheus-operator/prometheus-operator); prometheus-operator/prometheus-operator: update pr |
 | 2025-07-01（二） | 2 | ██░░░ | PR #7659 (prometheus-operator/prometheus-operator); prometheus-operator/prometheus-operator: feat: add |
-| 2025-07-02（三） | 4 | ████░ | 4 项活动（apecloud/kubeblocks-addons, apecloud/kubeblocks-addons)） |
+| 2025-07-02（三） | 4 | ████░ | 4 项活动（apecloud/kubeblocks-addons), apecloud/kubeblocks-addons） |
 | 2025-07-03（四） | 2 | ██░░░ | PR #7672 (prometheus-operator/prometheus-operator); prometheus-operator/prometheus-operator: feat: add |
 | 2025-07-04（五） | 0 | ░░░░░ | — |
 | 2025-07-05（六） | 0 | ░░░░░ | — |
@@ -217,4 +217,4 @@ dongjiang1989                  █                    5%
 
 ---
 
-*报告生成时间：2026-11-23 | 数据来源：GitHub Search API, Events API*
+*报告生成时间：2026-11-30 | 数据来源：GitHub Search API, Events API*

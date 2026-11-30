@@ -3,9 +3,9 @@
 > **统计周期**：2026年11月9日 — 2026年11月22日
 > **用户**：[dongjiang1989](https://github.com/dongjiang1989)（dongjiang）
 > **身份**：Baidu && Alibaba && DiDi && Huawei | Beijing
-> **简介**：I like share！@prometheus & @agentgateway team member
-
-> **公开仓库数**：268 | **Followers**：108 | **Following**：42
+> **简介**：I like share！
+@prometheus & @agentgateway & @kubernetes-sigs team member. @ai-dynamo contributor
+> **公开仓库数**：270 | **Followers**：107 | **Following**：43
 
 ---
 
@@ -15,13 +15,13 @@
 
 | 维度 | 数值 |
 |------|------|
-| 涉及组织数 | **8** 个 |
-| 涉及仓库数 | **12** 个 |
-| Pull Request 数 | **35** 个（已合并 25，开放 10） |
+| 涉及组织数 | **9** 个 |
+| 涉及仓库数 | **13** 个 |
+| Pull Request 数 | **35** 个（已合并 26，开放 9） |
 | Issue 数 | **31** 个 |
-| Commit 数 | **43** 次 |
-| 活动事件数 | **193** 次 |
-| 总活动量 | **109** |
+| Commit 数 | **44** 次 |
+| 活动事件数 | **13** 次 |
+| 总活动量 | **110** |
 
 ### 🎯 工作重心分布
 
@@ -30,8 +30,9 @@ e2bgateway                     ████████████         62%
 kubernetes-sigs                ██                   13%
 iflytek                        █                    8%
 agentgateway                   █                    6%
-prometheus-operator            █                    6%
+prometheus-operator            █                    5%
 agent-substrate                █                    3%
+selectriclee                   █                    1%
 ai-dynamo                      █                    1%
 dongjiang1989                  █                    1%
 ```
@@ -39,11 +40,11 @@ dongjiang1989                  █                    1%
 ### 💡 核心总结
 
 1. **e2bgateway** 是最大贡献方向（62%），涉及 2 个仓库，共 68 次活动。
-2. 共 **25** 个 PR 已合并，覆盖 6 个仓库。
-3. **10** 个 PR 仍在开放/Review 中。
+2. 共 **26** 个 PR 已合并，覆盖 6 个仓库。
+3. **9** 个 PR 仍在开放/Review 中。
 4. 活跃高峰出现在 **2026-11-18**（27 次活动），展现了高强度的工作节奏。
 5. 创建了 **31** 个 Issue，涉及项目规划、Bug 追踪和社区互动。
-6. 在 10 个仓库提交了 **43** 次代码。
+6. 在 11 个仓库提交了 **44** 次代码。
 
 ### 📊 与上一个双周对比
 
@@ -51,10 +52,10 @@ dongjiang1989                  █                    1%
 
 | 指标 | 上双周 | 本双周 | 变化 | 趋势 |
 |------|--------|--------|------|------|
-| **总活动量** | 83 | **109** | +31% | 📈 +26 |
+| **总活动量** | 84 | **110** | +31% | 📈 +26 |
 | Pull Request | 41 | 35 | -15% | 📉 -6 |
 | Issue | 7 | 31 | +343% | 📈 +24 |
-| Commit | 35 | 43 | +23% | 📈 +8 |
+| Commit | 36 | 44 | +22% | 📈 +8 |
 
 - 🆕 **新增活跃仓库**：`agent-substrate/claude-managed-agents`, `e2bgateway/community`, `e2bgateway/e2bgateway`, `iflytek/Kernel_OpenSource`, `iflytek/website`, `prometheus-operator/website`
 - ❌ **不再活跃的仓库**：`BRIDGE-ALLAH/MW-GATEWAY`, `NVIDIA/TensorRT-LLM`, `XHToken/Spark-X2.6`, `a-ghorbani/pocketpal-ai`, `a-ghorbani/pocketpal-device-rules`, `a2aproject/a2a-go`, `agent-substrate/substrate`, `ai-dynamo/grove`, `kubernetes-sigs/controller-runtime`, `kubernetes-sigs/kubebuilder`, `mybigday/llama.rn`, `openenv/OpenEnv`, `prometheus-community/prom-label-proxy`, `prometheus/prometheus`, `pytorch/executorch`
@@ -66,19 +67,16 @@ dongjiang1989                  █                    1%
 
 | 指标 | 数量 | 说明 |
 |------|------|------|
-| 📊 **总活动** | **109** | PR + Issue + Commit |
-| 📝 **Pull Request** | 35 | 已合并 25，开放 10 |
+| 📊 **总活动** | **110** | PR + Issue + Commit |
+| 📝 **Pull Request** | 35 | 已合并 26，开放 9 |
 | 📋 **Issue** | 31 | 创建 Issue |
-| 💻 **Commit** | 43 | 代码提交 |
-| 💭 **PullRequestReviewCommentEvent** | 65 | PR Review 评论 |
-| 👀 **PullRequestReviewEvent** | 61 | PR Review |
-| 📝 **PushEvent** | 25 | 代码推送 |
-| 💬 **IssueCommentEvent** | 18 | Issue 评论 |
-| 📋 **IssuesEvent** | 9 | Issue 操作 |
-| 🔀 **PullRequestEvent** | 8 | PR 操作 |
-| 🗑️ **DeleteEvent** | 3 | 删除分支 |
-| 🌿 **CreateEvent** | 3 | 创建分支/标签 |
-| ⭐ **WatchEvent** | 1 | Star 收藏 |
+| 💻 **Commit** | 44 | 代码提交 |
+| 📝 **PushEvent** | 6 | 代码推送 |
+| 💬 **IssueCommentEvent** | 3 | Issue 评论 |
+| 🗑️ **DeleteEvent** | 1 | 删除分支 |
+| 📋 **IssuesEvent** | 1 | Issue 操作 |
+| 🔀 **PullRequestEvent** | 1 | PR 操作 |
+| 👀 **PullRequestReviewEvent** | 1 | PR Review |
 
 ---
 
@@ -86,17 +84,17 @@ dongjiang1989                  █                    1%
 
 | 日期 | 活动数 | 活跃度 | 主要工作 |
 |------|--------|--------|----------|
-| 2026-11-09（一） | 4 | ████░ | 4 项活动（agentgateway/agentgateway), prometheus-operator/prometheus-operator） |
+| 2026-11-09（一） | 4 | ████░ | 4 项活动（prometheus-operator/prometheus-operator, agentgateway/agentgateway)） |
 | 2026-11-10（二） | 1 | █░░░░ | PR #2241 (kubernetes-sigs/agent-sandbox) |
-| **2026-11-11（三）** | **9** | █████████ | 9 项活动（prometheus-operator/website), kubernetes-sigs/agent-sandbox, prometheus-operator/prometheus-operator） |
-| **2026-11-12（四）** | **10** | ██████████ | 10 项活动（e2bgateway/e2bgateway), e2bgateway/community, e2bgateway/e2bgateway） |
-| **2026-11-13（五）** | **15** | ███████████████ | 15 项活动（e2bgateway/e2bgateway), kubernetes-sigs/agent-sandbox), e2bgateway/e2bgateway） |
-| 2026-11-14（六） | 4 | ████░ | 4 项活动（e2bgateway/e2bgateway), e2bgateway/e2bgateway, kubernetes-sigs/controller-tools)） |
+| **2026-11-11（三）** | **10** | ██████████ | 10 项活动（ai-dynamo/dynamo, selectriclee/dynamo-duru, kubernetes-sigs/agent-sandbox） |
+| **2026-11-12（四）** | **10** | ██████████ | 10 项活动（e2bgateway/e2bgateway), e2bgateway/community, iflytek/Kernel_OpenSource） |
+| **2026-11-13（五）** | **15** | ███████████████ | 15 项活动（e2bgateway/e2bgateway), kubernetes-sigs/agent-sandbox), kubernetes-sigs/agent-sandbox） |
+| 2026-11-14（六） | 4 | ████░ | 4 项活动（e2bgateway/e2bgateway), kubernetes-sigs/controller-tools), agentgateway/agentgateway） |
 | 2026-11-15（日） | 0 | ░░░░░ | — |
-| **2026-11-16（一）** | **19** | ███████████████████ | 19 项活动（e2bgateway/e2bgateway), iflytek/website, dongjiang1989/dongjiang1989） |
-| **2026-11-17（二）** | **8** | ████████ | 8 项活动（e2bgateway/e2bgateway), e2bgateway/community, iflytek/website） |
-| **2026-11-18（三）** | **27** | ████████████████████ | 27 项活动（kubernetes-sigs/agent-sandbox, e2bgateway/e2bgateway), agent-substrate/claude-managed-agents)） |
-| 2026-11-19（四） | 4 | ████░ | 4 项活动（e2bgateway/e2bgateway), e2bgateway/e2bgateway, kubernetes-sigs/controller-tools） |
+| **2026-11-16（一）** | **19** | ███████████████████ | 19 项活动（agent-substrate/claude-managed-agents), e2bgateway/e2bgateway), iflytek/website） |
+| **2026-11-17（二）** | **8** | ████████ | 8 项活动（e2bgateway/e2bgateway), iflytek/website, iflytek/website)） |
+| **2026-11-18（三）** | **27** | ████████████████████ | 27 项活动（agent-substrate/claude-managed-agents), e2bgateway/e2bgateway), kubernetes-sigs/agent-sandbox） |
+| 2026-11-19（四） | 4 | ████░ | 4 项活动（e2bgateway/e2bgateway), kubernetes-sigs/controller-tools, e2bgateway/e2bgateway） |
 | **2026-11-20（五）** | **5** | █████ | 5 项活动（kubernetes-sigs/agent-sandbox), agentgateway/agentgateway, kubernetes-sigs/agent-sandbox） |
 | 2026-11-21（六） | 1 | █░░░░ | prometheus-operator/prometheus-operator: feat: add |
 | 2026-11-22（日） | 2 | ██░░░ | PR #4512 (agentgateway/agentgateway); e2bgateway/e2bgateway: fix(api): persist template  |
@@ -111,12 +109,13 @@ dongjiang1989                  █                    1%
 
 | 组织 | 活动数 | 占比 | 核心仓库 | 贡献类型 |
 |------|--------|------|----------|----------|
-| **e2bgateway** | 68 | 62.4% | e2bgateway/e2bgateway(62), e2bgateway/community(6) | Issue, PR, Push |
-| kubernetes-sigs | 14 | 12.8% | kubernetes-sigs/agent-sandbox(12), kubernetes-sigs/controller-tools(2) | Issue, PR, Push |
-| iflytek | 9 | 8.3% | iflytek/website(6), iflytek/Kernel_OpenSource(3) | PR, Push |
+| **e2bgateway** | 68 | 61.8% | e2bgateway/e2bgateway(62), e2bgateway/community(6) | Issue, PR, Push |
+| kubernetes-sigs | 14 | 12.7% | kubernetes-sigs/agent-sandbox(12), kubernetes-sigs/controller-tools(2) | Issue, PR, Push |
+| iflytek | 9 | 8.2% | iflytek/website(6), iflytek/Kernel_OpenSource(3) | PR, Push |
 | agentgateway | 7 | 6.4% | agentgateway/agentgateway(7) | Issue, PR, Push |
 | prometheus-operator | 6 | 5.5% | prometheus-operator/prometheus-operator(5), prometheus-operator/website(1) | PR, Push |
-| agent-substrate | 3 | 2.8% | agent-substrate/claude-managed-agents(3) | PR |
+| agent-substrate | 3 | 2.7% | agent-substrate/claude-managed-agents(3) | PR |
+| selectriclee | 1 | 0.9% | selectriclee/dynamo-duru(1) | Push |
 | ai-dynamo | 1 | 0.9% | ai-dynamo/dynamo(1) | Push |
 | dongjiang1989 | 1 | 0.9% | dongjiang1989/dongjiang1989(1) | Push |
 
@@ -128,8 +127,8 @@ dongjiang1989                  █                    1%
 | 2 | **kubernetes-sigs/agent-sandbox** | 12 | 7 | 1 | 4 | PR #2357: feat(examples): add openai-managed-agent; PR #2333: feat(ts-sdk): record discovery, suspend,; PR #2314: feat(examples): add managed-agents examp |
 | 3 | **agentgateway/agentgateway** | 7 | 4 | 1 | 2 | PR #4512: telemetry: add databaseRetention to prun; PR #4421: feat(transformation): expose CEL replace; PR #4354: feat: report status.parents on parentles |
 | 4 | **iflytek/website** | 6 | 3 | 0 | 3 | PR #146: release: v0.8.0; PR #144: feat(events): add AICon Beijing 2026 talk; PR #143: security(deps): resolve Dependabot alerts |
-| 5 | **e2bgateway/community** | 6 | 0 | 0 | 6 | Commit: feat: add initial community content; Commit: ci: add markdown toc and spelling verifica; Commit: docs: add tables of contents and fix spell |
-| 6 | **prometheus-operator/prometheus-operator** | 5 | 2 | 0 | 3 | PR #8978: feat: add autoGomemlimit field to the Al; PR #8977: chore: bump alertmanager to v0.35.0; Commit: chore: bump prom-label-proxy to v0.16.2 an |
+| 5 | **e2bgateway/community** | 6 | 0 | 0 | 6 | Commit: Add contributor acknowledgment section to ; Commit: feat: add initial community content; Commit: ci: add markdown toc and spelling verifica |
+| 6 | **prometheus-operator/prometheus-operator** | 5 | 2 | 0 | 3 | PR #8978: feat: add autoGomemlimit field to the Al; PR #8977: chore: bump alertmanager to v0.35.0; Commit: feat: add autoGomemlimit field to the Aler |
 | 7 | **agent-substrate/claude-managed-agents** | 3 | 3 | 0 | 0 | PR #46: Let the example and loadgen agents take a ; PR #45: Re-queue capacity-starved resumes with a b; PR #44: Defer busy-actor suspends and delete ackno |
 | 8 | **iflytek/Kernel_OpenSource** | 3 | 0 | 0 | 3 | Commit: docs: complete README with project overvie; Commit: Update README.md; Commit: Create .gitignore |
 | 9 | **kubernetes-sigs/controller-tools** | 2 | 1 | 0 | 1 | PR #1521: 🌱 Bump k8s.io/* to v0.38.0-beta.0; Commit: 🌱 Bump k8s.io/* to v0.38.0-beta.0 (#1521) |
@@ -143,46 +142,46 @@ dongjiang1989                  █                    1%
 
 | # | 仓库 | PR | 标题 | 状态 |
 |---|------|----|------|------|
-| 1 | e2bgateway/e2bgateway | [#124](https://github.com/e2bgateway/e2bgateway/pull/124) | fix(adapter): persist template updates via new UpdateTemplate method | ✅ 已合并 |
-| 2 | e2bgateway/e2bgateway | [#122](https://github.com/e2bgateway/e2bgateway/pull/122) | fix(e2bcloud): rebuild existing template in TriggerBuild instead of cr | ✅ 已合并 |
-| 3 | e2bgateway/e2bgateway | [#121](https://github.com/e2bgateway/e2bgateway/pull/121) | chore(release): prepare v0.1.0 | ✅ 已合并 |
-| 4 | e2bgateway/e2bgateway | [#99](https://github.com/e2bgateway/e2bgateway/pull/99) | chore(release): prepare v0.1.0-rc.1 | ✅ 已合并 |
-| 5 | iflytek/website | [#146](https://github.com/iflytek/website/pull/146) | release: v0.8.0 | ✅ 已合并 |
-| 6 | kubernetes-sigs/agent-sandbox | [#2314](https://github.com/kubernetes-sigs/agent-sandbox/pull/2314) | feat(examples): add managed-agents example with a Claude Managed Agent | ✅ 已合并 |
-| 7 | e2bgateway/e2bgateway | [#98](https://github.com/e2bgateway/e2bgateway/pull/98) | feat(sessionstore): shared session store for horizontal scaling (envd  | ✅ 已合并 |
-| 8 | e2bgateway/e2bgateway | [#95](https://github.com/e2bgateway/e2bgateway/pull/95) | fix(auth): load apikey secretRef from mounted JSON file, remove hardco | ✅ 已合并 |
-| 9 | e2bgateway/e2bgateway | [#94](https://github.com/e2bgateway/e2bgateway/pull/94) | feat(metrics): serve gateway Prometheus metrics on the main HTTP port  | ✅ 已合并 |
-| 10 | iflytek/website | [#144](https://github.com/iflytek/website/pull/144) | feat(events): add AICon Beijing 2026 talk on AI-native agent infrastru | ✅ 已合并 |
-| 11 | e2bgateway/e2bgateway | [#91](https://github.com/e2bgateway/e2bgateway/pull/91) | fix(deploy): align kustomize/helm with current config surface; rewrite | ✅ 已合并 |
-| 12 | iflytek/website | [#143](https://github.com/iflytek/website/pull/143) | security(deps): resolve Dependabot alerts for glob, minimatch, fast-xm | ✅ 已合并 |
-| 13 | e2bgateway/e2bgateway | [#89](https://github.com/e2bgateway/e2bgateway/pull/89) | refactor(agentsandbox): align with v1.0.11 — remove legacy data plane, | ✅ 已合并 |
-| 14 | kubernetes-sigs/controller-tools | [#1521](https://github.com/kubernetes-sigs/controller-tools/pull/1521) | 🌱 Bump k8s.io/* to v0.38.0-beta.0 | ✅ 已合并 |
-| 15 | e2bgateway/e2bgateway | [#88](https://github.com/e2bgateway/e2bgateway/pull/88) | feat(opensandbox): adopt SDK PoolManager destroy, lifecycle retry, dro | ✅ 已合并 |
-| 16 | kubernetes-sigs/agent-sandbox | [#2280](https://github.com/kubernetes-sigs/agent-sandbox/pull/2280) | examples: add CI runner sandbox example | ✅ 已合并 |
-| 17 | e2bgateway/e2bgateway | [#87](https://github.com/e2bgateway/e2bgateway/pull/87) | chore(opensandbox): adopt SDK v1.2.1 and run E2E against the real in-c | ✅ 已合并 |
-| 18 | e2bgateway/e2bgateway | [#84](https://github.com/e2bgateway/e2bgateway/pull/84) | feat(adapter): warm pool force delete and PR #82 review follow-ups (#8 | ✅ 已合并 |
-| 19 | e2bgateway/e2bgateway | [#83](https://github.com/e2bgateway/e2bgateway/pull/83) | docs(readme): add badge header, community sections, and Agent Substrat | ✅ 已合并 |
-| 20 | e2bgateway/e2bgateway | [#82](https://github.com/e2bgateway/e2bgateway/pull/82) | feat(adapter): implement warm pool CRUD for agent-sandbox and opensand | ✅ 已合并 |
-| 21 | kubernetes-sigs/agent-sandbox | [#2256](https://github.com/kubernetes-sigs/agent-sandbox/pull/2256) | feat(go-sdk): add Suspend, Resume, and IsSuspended | ✅ 已合并 |
-| 22 | prometheus-operator/prometheus-operator | [#8978](https://github.com/prometheus-operator/prometheus-operator/pull/8978) | feat: add autoGomemlimit field to the Alertmanager CRD | ✅ 已合并 |
-| 23 | prometheus-operator/prometheus-operator | [#8977](https://github.com/prometheus-operator/prometheus-operator/pull/8977) | chore: bump alertmanager to v0.35.0 | ✅ 已合并 |
-| 24 | kubernetes-sigs/agent-sandbox | [#2241](https://github.com/kubernetes-sigs/agent-sandbox/pull/2241) | fix(clients/ts): reject append combined with createOnly on write | ✅ 已合并 |
-| 25 | agentgateway/agentgateway | [#4353](https://github.com/agentgateway/agentgateway/pull/4353) | fix: report real ResolvedRefs on delegated child routes | ✅ 已合并 |
+| 1 | kubernetes-sigs/agent-sandbox | [#2357](https://github.com/kubernetes-sigs/agent-sandbox/pull/2357) | feat(examples): add openai-managed-agents bridge for the OpenAI Agents | ✅ 已合并 |
+| 2 | e2bgateway/e2bgateway | [#124](https://github.com/e2bgateway/e2bgateway/pull/124) | fix(adapter): persist template updates via new UpdateTemplate method | ✅ 已合并 |
+| 3 | e2bgateway/e2bgateway | [#122](https://github.com/e2bgateway/e2bgateway/pull/122) | fix(e2bcloud): rebuild existing template in TriggerBuild instead of cr | ✅ 已合并 |
+| 4 | e2bgateway/e2bgateway | [#121](https://github.com/e2bgateway/e2bgateway/pull/121) | chore(release): prepare v0.1.0 | ✅ 已合并 |
+| 5 | e2bgateway/e2bgateway | [#99](https://github.com/e2bgateway/e2bgateway/pull/99) | chore(release): prepare v0.1.0-rc.1 | ✅ 已合并 |
+| 6 | iflytek/website | [#146](https://github.com/iflytek/website/pull/146) | release: v0.8.0 | ✅ 已合并 |
+| 7 | kubernetes-sigs/agent-sandbox | [#2314](https://github.com/kubernetes-sigs/agent-sandbox/pull/2314) | feat(examples): add managed-agents example with a Claude Managed Agent | ✅ 已合并 |
+| 8 | e2bgateway/e2bgateway | [#98](https://github.com/e2bgateway/e2bgateway/pull/98) | feat(sessionstore): shared session store for horizontal scaling (envd  | ✅ 已合并 |
+| 9 | e2bgateway/e2bgateway | [#95](https://github.com/e2bgateway/e2bgateway/pull/95) | fix(auth): load apikey secretRef from mounted JSON file, remove hardco | ✅ 已合并 |
+| 10 | e2bgateway/e2bgateway | [#94](https://github.com/e2bgateway/e2bgateway/pull/94) | feat(metrics): serve gateway Prometheus metrics on the main HTTP port  | ✅ 已合并 |
+| 11 | iflytek/website | [#144](https://github.com/iflytek/website/pull/144) | feat(events): add AICon Beijing 2026 talk on AI-native agent infrastru | ✅ 已合并 |
+| 12 | e2bgateway/e2bgateway | [#91](https://github.com/e2bgateway/e2bgateway/pull/91) | fix(deploy): align kustomize/helm with current config surface; rewrite | ✅ 已合并 |
+| 13 | iflytek/website | [#143](https://github.com/iflytek/website/pull/143) | security(deps): resolve Dependabot alerts for glob, minimatch, fast-xm | ✅ 已合并 |
+| 14 | e2bgateway/e2bgateway | [#89](https://github.com/e2bgateway/e2bgateway/pull/89) | refactor(agentsandbox): align with v1.0.11 — remove legacy data plane, | ✅ 已合并 |
+| 15 | kubernetes-sigs/controller-tools | [#1521](https://github.com/kubernetes-sigs/controller-tools/pull/1521) | 🌱 Bump k8s.io/* to v0.38.0-beta.0 | ✅ 已合并 |
+| 16 | e2bgateway/e2bgateway | [#88](https://github.com/e2bgateway/e2bgateway/pull/88) | feat(opensandbox): adopt SDK PoolManager destroy, lifecycle retry, dro | ✅ 已合并 |
+| 17 | kubernetes-sigs/agent-sandbox | [#2280](https://github.com/kubernetes-sigs/agent-sandbox/pull/2280) | examples: add CI runner sandbox example | ✅ 已合并 |
+| 18 | e2bgateway/e2bgateway | [#87](https://github.com/e2bgateway/e2bgateway/pull/87) | chore(opensandbox): adopt SDK v1.2.1 and run E2E against the real in-c | ✅ 已合并 |
+| 19 | e2bgateway/e2bgateway | [#84](https://github.com/e2bgateway/e2bgateway/pull/84) | feat(adapter): warm pool force delete and PR #82 review follow-ups (#8 | ✅ 已合并 |
+| 20 | e2bgateway/e2bgateway | [#83](https://github.com/e2bgateway/e2bgateway/pull/83) | docs(readme): add badge header, community sections, and Agent Substrat | ✅ 已合并 |
+| 21 | e2bgateway/e2bgateway | [#82](https://github.com/e2bgateway/e2bgateway/pull/82) | feat(adapter): implement warm pool CRUD for agent-sandbox and opensand | ✅ 已合并 |
+| 22 | kubernetes-sigs/agent-sandbox | [#2256](https://github.com/kubernetes-sigs/agent-sandbox/pull/2256) | feat(go-sdk): add Suspend, Resume, and IsSuspended | ✅ 已合并 |
+| 23 | prometheus-operator/prometheus-operator | [#8978](https://github.com/prometheus-operator/prometheus-operator/pull/8978) | feat: add autoGomemlimit field to the Alertmanager CRD | ✅ 已合并 |
+| 24 | prometheus-operator/prometheus-operator | [#8977](https://github.com/prometheus-operator/prometheus-operator/pull/8977) | chore: bump alertmanager to v0.35.0 | ✅ 已合并 |
+| 25 | kubernetes-sigs/agent-sandbox | [#2241](https://github.com/kubernetes-sigs/agent-sandbox/pull/2241) | fix(clients/ts): reject append combined with createOnly on write | ✅ 已合并 |
+| 26 | agentgateway/agentgateway | [#4353](https://github.com/agentgateway/agentgateway/pull/4353) | fix: report real ResolvedRefs on delegated child routes | ✅ 已合并 |
 
 ### 5.2 进行中 / 开放的 PR 🔄
 
 | # | 仓库 | PR | 标题 | 状态 |
 |---|------|----|------|------|
 | 1 | agentgateway/agentgateway | [#4512](https://github.com/agentgateway/agentgateway/pull/4512) | telemetry: add databaseRetention to prune expired request logs | 🔄 开放 |
-| 2 | kubernetes-sigs/agent-sandbox | [#2357](https://github.com/kubernetes-sigs/agent-sandbox/pull/2357) | feat(examples): add openai-managed-agents bridge for the OpenAI Agents | 🔄 开放 |
-| 3 | kubernetes-sigs/agent-sandbox | [#2333](https://github.com/kubernetes-sigs/agent-sandbox/pull/2333) | feat(ts-sdk): record discovery, suspend, and resume latency as OTel me | 🔄 开放 |
-| 4 | agent-substrate/claude-managed-agents | [#46](https://github.com/agent-substrate/claude-managed-agents/pull/46) | Let the example and loadgen agents take a system prompt and skills | 🔄 开放 |
-| 5 | agent-substrate/claude-managed-agents | [#45](https://github.com/agent-substrate/claude-managed-agents/pull/45) | Re-queue capacity-starved resumes with a backoff instead of retrying i | 🔄 开放 |
-| 6 | agent-substrate/claude-managed-agents | [#44](https://github.com/agent-substrate/claude-managed-agents/pull/44) | Defer busy-actor suspends and delete acknowledged stream entries | 🔄 开放 |
-| 7 | agentgateway/agentgateway | [#4421](https://github.com/agentgateway/agentgateway/pull/4421) | feat(transformation): expose CEL replace mode in xDS proto and Agentga | 🔄 开放 |
-| 8 | kubernetes-sigs/agent-sandbox | [#2255](https://github.com/kubernetes-sigs/agent-sandbox/pull/2255) | feat(go-sdk): record discovery, suspend, and resume latency as OTel me | 🔄 开放 |
-| 9 | prometheus-operator/website | [#161](https://github.com/prometheus-operator/website/pull/161) | Update prometheusOperator version to v0.95.1 | 🔄 开放 |
-| 10 | agentgateway/agentgateway | [#4354](https://github.com/agentgateway/agentgateway/pull/4354) | feat: report status.parents on parentless delegated child routes | 🔄 开放 |
+| 2 | kubernetes-sigs/agent-sandbox | [#2333](https://github.com/kubernetes-sigs/agent-sandbox/pull/2333) | feat(ts-sdk): record discovery, suspend, and resume latency as OTel me | 🔄 开放 |
+| 3 | agent-substrate/claude-managed-agents | [#46](https://github.com/agent-substrate/claude-managed-agents/pull/46) | Let the example and loadgen agents take a system prompt and skills | 🔄 开放 |
+| 4 | agent-substrate/claude-managed-agents | [#45](https://github.com/agent-substrate/claude-managed-agents/pull/45) | Re-queue capacity-starved resumes with a backoff instead of retrying i | 🔄 开放 |
+| 5 | agent-substrate/claude-managed-agents | [#44](https://github.com/agent-substrate/claude-managed-agents/pull/44) | Defer busy-actor suspends and delete acknowledged stream entries | 🔄 开放 |
+| 6 | agentgateway/agentgateway | [#4421](https://github.com/agentgateway/agentgateway/pull/4421) | feat(transformation): expose CEL replace mode in xDS proto and Agentga | 🔄 开放 |
+| 7 | kubernetes-sigs/agent-sandbox | [#2255](https://github.com/kubernetes-sigs/agent-sandbox/pull/2255) | feat(go-sdk): record discovery, suspend, and resume latency as OTel me | 🔄 开放 |
+| 8 | prometheus-operator/website | [#161](https://github.com/prometheus-operator/website/pull/161) | Update prometheusOperator version to v0.95.1 | 🔄 开放 |
+| 9 | agentgateway/agentgateway | [#4354](https://github.com/agentgateway/agentgateway/pull/4354) | feat: report status.parents on parentless delegated child routes | 🔄 开放 |
 
 ---
 
@@ -191,16 +190,16 @@ dongjiang1989                  █                    1%
 | # | 仓库 | Issue | 标题 | 状态 |
 |---|------|-------|------|------|
 | 1 | e2bgateway/e2bgateway | [#128](https://github.com/e2bgateway/e2bgateway/issues/128) | No panic for gw | ✅ 已关闭 |
-| 2 | e2bgateway/e2bgateway | [#125](https://github.com/e2bgateway/e2bgateway/issues/125) | GET /templates/{id} can return opensandbox's synthetic template over t | 🟢 开放 |
+| 2 | e2bgateway/e2bgateway | [#125](https://github.com/e2bgateway/e2bgateway/issues/125) | GET /templates/{id} can return opensandbox's synthetic template over t | ✅ 已关闭 |
 | 3 | kubernetes-sigs/agent-sandbox | [#2340](https://github.com/kubernetes-sigs/agent-sandbox/issues/2340) | Deprecation path for renaming latency metrics from _ms to _seconds (pr | 🟢 开放 |
-| 4 | e2bgateway/e2bgateway | [#120](https://github.com/e2bgateway/e2bgateway/issues/120) | [v0.2.0][change] 发布工程化：多架构镜像、SBOM、cosign 签名与版本注入 | 🟢 开放 |
-| 5 | e2bgateway/e2bgateway | [#119](https://github.com/e2bgateway/e2bgateway/issues/119) | [v0.2.0][change] examples 补齐：Go 示例拉平至 14 个 + CI 冒烟防腐化 | 🟢 开放 |
-| 6 | e2bgateway/e2bgateway | [#118](https://github.com/e2bgateway/e2bgateway/issues/118) | [v0.2.0][change] OpenAPI spec 与路由漂移校验及补全 | 🟢 开放 |
+| 4 | e2bgateway/e2bgateway | [#120](https://github.com/e2bgateway/e2bgateway/issues/120) | [v0.2.0][change] 发布工程化：多架构镜像、SBOM、cosign 签名与版本注入 | ✅ 已关闭 |
+| 5 | e2bgateway/e2bgateway | [#119](https://github.com/e2bgateway/e2bgateway/issues/119) | [v0.2.0][change] examples 补齐：Go 示例拉平至 14 个 + CI 冒烟防腐化 | ✅ 已关闭 |
+| 6 | e2bgateway/e2bgateway | [#118](https://github.com/e2bgateway/e2bgateway/issues/118) | [v0.2.0][change] OpenAPI spec 与路由漂移校验及补全 | ✅ 已关闭 |
 | 7 | e2bgateway/e2bgateway | [#117](https://github.com/e2bgateway/e2bgateway/issues/117) | [v0.2.0][change] E2B SDK 兼容性矩阵自动化验证（Python/JS 双版本 CI） | 🟢 开放 |
 | 8 | e2bgateway/e2bgateway | [#116](https://github.com/e2bgateway/e2bgateway/issues/116) | [v0.2.0][fix] E2B Cloud TriggerBuild 语义错误：调用 CreateTemplate 导致 rebuild | ✅ 已关闭 |
 | 9 | e2bgateway/e2bgateway | [#115](https://github.com/e2bgateway/e2bgateway/issues/115) | [v0.2.0][feat] 用量计量管道：per-tenant UsageEvent 采集、存储与查询 API（计费基础） | 🟢 开放 |
 | 10 | e2bgateway/e2bgateway | [#114](https://github.com/e2bgateway/e2bgateway/issues/114) | [v0.2.0][feat] WebSocket 通道补全：terminal/PTY 通道（README 宣称但未实现） | 🟢 开放 |
-| 11 | e2bgateway/e2bgateway | [#113](https://github.com/e2bgateway/e2bgateway/issues/113) | [v0.2.0][feat] 两级缓存组合：L1 内存 + L2 Redis 与跨副本失效（设计 §15.2） | 🟢 开放 |
+| 11 | e2bgateway/e2bgateway | [#113](https://github.com/e2bgateway/e2bgateway/issues/113) | [v0.2.0][feat] 两级缓存组合：L1 内存 + L2 Redis 与跨副本失效（设计 §15.2） | ✅ 已关闭 |
 | 12 | e2bgateway/e2bgateway | [#112](https://github.com/e2bgateway/e2bgateway/issues/112) | [v0.2.0][feat] 路由策略补全：Least-Connections 与 Latency-based（设计 §10.1 缺失项） | 🟢 开放 |
 | 13 | e2bgateway/e2bgateway | [#111](https://github.com/e2bgateway/e2bgateway/issues/111) | [v0.2.0][change] 审计日志增强：标准事件 schema、可插拔 sink 与异步批量写入 | 🟢 开放 |
 | 14 | e2bgateway/e2bgateway | [#110](https://github.com/e2bgateway/e2bgateway/issues/110) | [v0.2.0][feat] 配置热更新：SIGHUP/fsnotify + admin reload API | 🟢 开放 |
@@ -277,11 +276,11 @@ dongjiang1989                  █                    1%
 
 - **Commit**: 6 次
 - **主要工作**:
+  - Commit: Add contributor acknowledgment section to README
   - Commit: feat: add initial community content
   - Commit: ci: add markdown toc and spelling verification workflow
   - Commit: docs: add tables of contents and fix spelling via make toc-u
   - Commit: build: add Makefile with toc/spelling update and verify targ
-  - Commit: build: add scripts Go tools module (misspell, mdtoc) and .gi
 
 
 ---
@@ -290,13 +289,14 @@ dongjiang1989                  █                    1%
 
 | 仓库 | Commit数 | 最新提交 | 主要变更 |
 |------|---------|---------|---------|
-| e2bgateway/e2bgateway | 19 | 2026-11-12 | feat(adapter): implement warm pool CRUD for agent-; Update README.md; Update README.md |
-| e2bgateway/community | 6 | 2026-11-12 | feat: add initial community content; ci: add markdown toc and spelling verification wor; docs: add tables of contents and fix spelling via  |
+| e2bgateway/e2bgateway | 19 | 2026-11-17 | feat(sessionstore): shared session store for horiz; chore(release): prepare v0.1.0-rc.1 (#99); fix(e2bcloud): rebuild existing template in Trigge |
+| e2bgateway/community | 6 | 2026-11-17 | Add contributor acknowledgment section to README; feat: add initial community content; ci: add markdown toc and spelling verification wor |
 | kubernetes-sigs/agent-sandbox | 4 | 2026-11-11 | fix(clients/ts): reject append combined with creat; feat(go-sdk): add Suspend, Resume, and IsSuspended; examples: add CI runner sandbox example (#2280) |
 | iflytek/website | 3 | 2026-11-16 | security(deps): resolve Dependabot alerts for glob; feat(events): add AICon Beijing 2026 talk on AI-na; release: v0.8.0 (#146) |
 | iflytek/Kernel_OpenSource | 3 | 2026-11-12 | docs: complete README with project overview, downl; Update README.md; Create .gitignore |
-| prometheus-operator/prometheus-operator | 3 | 2026-11-09 | chore: bump prom-label-proxy to v0.16.2 and promet; chore: bump alertmanager to v0.35.0; feat: add autoGomemlimit field to the Alertmanager |
+| prometheus-operator/prometheus-operator | 3 | 2026-11-21 | feat: add autoGomemlimit field to the Alertmanager; chore: bump prom-label-proxy to v0.16.2 and promet; chore: bump alertmanager to v0.35.0 |
 | agentgateway/agentgateway | 2 | 2026-11-14 | fix: report real ResolvedRefs on delegated child r; llm: send structured-output schemas to Gemini via  |
+| selectriclee/dynamo-duru | 1 | 2026-11-11 | build(operator): expand kube-api-linter to full AP |
 | kubernetes-sigs/controller-tools | 1 | 2026-11-19 | 🌱 Bump k8s.io/* to v0.38.0-beta.0 (#1521) |
 | ai-dynamo/dynamo | 1 | 2026-11-11 | build(operator): expand kube-api-linter to full AP |
 | dongjiang1989/dongjiang1989 | 1 | 2026-11-16 | docs: add AICon Beijing 2026 talk to README |
@@ -320,4 +320,4 @@ dongjiang1989                  █                    1%
 
 ---
 
-*报告生成时间：2026-11-23 | 数据来源：GitHub Search API, Events API*
+*报告生成时间：2026-11-30 | 数据来源：GitHub Search API, Events API*
