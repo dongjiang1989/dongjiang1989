@@ -15,12 +15,12 @@
 
 | 维度 | 数值 |
 |------|------|
-| 涉及组织数 | **26** 个 |
-| 涉及仓库数 | **32** 个 |
+| 涉及组织数 | **27** 个 |
+| 涉及仓库数 | **33** 个 |
 | Pull Request 数 | **23** 个（已合并 21，开放 2） |
 | Issue 数 | **0** 个 |
-| Commit 数 | **46** 次 |
-| 总活动量 | **69** |
+| Commit 数 | **47** 次 |
+| 总活动量 | **70** |
 
 ### 🎯 工作重心分布
 
@@ -38,6 +38,7 @@ brandonfang06                  █                    3%
 sunxuewen-rush                 █                    1%
 honeyvig                       █                    1%
 yyyyhhhh                       █                    1%
+Remedios123                    █                    1%
 tellbom                        █                    1%
 helloworldjhb                  █                    1%
 zhangjun123400                 █                    1%
@@ -58,8 +59,8 @@ ynyyzyrf                       █                    1%
 1. **iflytek** 是最大贡献方向（16%），涉及 3 个仓库，共 11 次活动。
 2. 共 **21** 个 PR 已合并，覆盖 11 个仓库。
 3. **2** 个 PR 仍在开放/Review 中。
-4. 活跃高峰出现在 **2026-05-12**（21 次活动），展现了高强度的工作节奏。
-5. 在 31 个仓库提交了 **46** 次代码。
+4. 活跃高峰出现在 **2026-05-12**（22 次活动），展现了高强度的工作节奏。
+5. 在 32 个仓库提交了 **47** 次代码。
 
 ### 📊 与上一个双周对比
 
@@ -67,10 +68,10 @@ ynyyzyrf                       █                    1%
 
 | 指标 | 上双周 | 本双周 | 变化 | 趋势 |
 |------|--------|--------|------|------|
-| **总活动量** | 70 | **69** | -1% | 📉 -1 |
+| **总活动量** | 71 | **70** | -1% | 📉 -1 |
 | Pull Request | 24 | 23 | -4% | 📉 -1 |
 | Issue | 3 | 0 | -100% | 📉 -3 |
-| Commit | 43 | 46 | +7% | 📈 +3 |
+| Commit | 44 | 47 | +7% | 📈 +3 |
 
 - 🆕 **新增活跃仓库**：`Annie-Summer/HAMi-test`, `Project-HAMi/HAMi`, `aniketpati1121/HAMi`, `helloworldjhb/HAMi`, `honeyvig/HAMi`, `iflytek/astron-agent`, `iflytek/community`, `kubeservice-stack/common`, `kubeservice-stack/node-metrics`, `luxi233/astron-agent`, `ynyyzyrf/astron`
 - ❌ **不再活跃的仓库**：`guanglechen/agenthub-enterprise`, `jacobsee/usr-kubernetes-sigs-controller-tools`, `kubernetes-sigs/controller-tools`, `kubernetes-sigs/kubebuilder`, `prometheus/alertmanager`, `prometheus/node_exporter`, `prometheus/procfs`, `volcano-sh/volcano`
@@ -82,10 +83,10 @@ ynyyzyrf                       █                    1%
 
 | 指标 | 数量 | 说明 |
 |------|------|------|
-| 📊 **总活动** | **69** | PR + Issue + Commit |
+| 📊 **总活动** | **70** | PR + Issue + Commit |
 | 📝 **Pull Request** | 23 | 已合并 21，开放 2 |
 | 📋 **Issue** | 0 | 创建 Issue |
-| 💻 **Commit** | 46 | 代码提交 |
+| 💻 **Commit** | 47 | 代码提交 |
 
 ---
 
@@ -93,22 +94,22 @@ ynyyzyrf                       █                    1%
 
 | 日期 | 活动数 | 活跃度 | 主要工作 |
 |------|--------|--------|----------|
-| **2026-05-11（一）** | **7** | ███████ | 7 项活动（prometheus-operator/prometheus-operator), kagent-dev/kagent, kubernetes-sigs/agent-sandbox)） |
-| **2026-05-12（二）** | **21** | ████████████████████ | 21 项活动（ynyyzyrf/astron, xiaoyaosanshi/skillhub, tellbom/skillhub） |
+| **2026-05-11（一）** | **7** | ███████ | 7 项活动（pukacho/kagent, kubernetes-sigs/agent-sandbox), erauner12/kagent-detached） |
+| **2026-05-12（二）** | **22** | ████████████████████ | 22 项活动（sunxuewen-rush/skillhub, iflytek/skillhub, Wionerlol/SkillHub） |
 | 2026-05-13（三） | 1 | █░░░░ | PR #8569 (prometheus-operator/prometheus-operator) |
 | 2026-05-14（四） | 1 | █░░░░ | PR #1322 (iflytek/astron-agent) |
 | 2026-05-15（五） | 0 | ░░░░░ | — |
 | 2026-05-16（六） | 0 | ░░░░░ | — |
 | 2026-05-17（日） | 0 | ░░░░░ | — |
-| **2026-05-18（一）** | **11** | ███████████ | 11 项活动（prometheus-operator/prometheus-operator, kubeservice-stack/node-metrics), kubeservice-stack/common)） |
+| **2026-05-18（一）** | **11** | ███████████ | 11 项活动（kubeservice-stack/node-metrics, kagent-dev/kagent), kubeservice-stack/echo） |
 | 2026-05-19（二） | 2 | ██░░░ | PR #1893 (kagent-dev/kagent); prometheus-operator/prometheus-operator: Merge pul |
-| **2026-05-20（三）** | **6** | ██████ | 6 项活动（prometheus-operator/prometheus-operator), Project-HAMi/HAMi), iflytek/community)） |
-| **2026-05-21（四）** | **14** | ██████████████ | 14 项活动（dongjiang1989/opensearch-api), aniketpati1121/HAMi, Project-HAMi/HAMi） |
-| **2026-05-22（五）** | **6** | ██████ | 6 项活动（kubeservice-stack/common), iflytek/community, kubeservice-stack/common） |
+| **2026-05-20（三）** | **6** | ██████ | 6 项活动（dongjiang1989/opensearch-api, prometheus-operator/prometheus-operator), Project-HAMi/HAMi)） |
+| **2026-05-21（四）** | **14** | ██████████████ | 14 项活动（dongjiang1989/opensearch-api, iflytek/community, aniketpati1121/HAMi） |
+| **2026-05-22（五）** | **6** | ██████ | 6 项活动（iflytek/community, kubeservice-stack/common, kubeservice-stack/common)） |
 | 2026-05-23（六） | 0 | ░░░░░ | — |
 | 2026-05-24（日） | 0 | ░░░░░ | — |
 
-> **活跃高峰**：2026-05-12（21 次活动）为最高峰。
+> **活跃高峰**：2026-05-12（22 次活动）为最高峰。
 
 ---
 
@@ -118,11 +119,11 @@ ynyyzyrf                       █                    1%
 
 | 组织 | 活动数 | 占比 | 核心仓库 | 贡献类型 |
 |------|--------|------|----------|----------|
-| iflytek | 11 | 15.9% | iflytek/community(6), iflytek/astron-agent(4), iflytek/skillhub(1) | PR, Push |
-| kubeservice-stack | 11 | 15.9% | kubeservice-stack/common(5), kubeservice-stack/echo(4), kubeservice-stack/node-metrics(2) | PR, Push |
-| prometheus-operator | 9 | 13.0% | prometheus-operator/prometheus-operator(9) | PR, Push |
-| dongjiang1989 | 7 | 10.1% | dongjiang1989/opensearch-api(7) | PR, Push |
-| kagent-dev | 4 | 5.8% | kagent-dev/kagent(4) | PR, Push |
+| iflytek | 11 | 15.7% | iflytek/community(6), iflytek/astron-agent(4), iflytek/skillhub(1) | PR, Push |
+| kubeservice-stack | 11 | 15.7% | kubeservice-stack/common(5), kubeservice-stack/echo(4), kubeservice-stack/node-metrics(2) | PR, Push |
+| prometheus-operator | 9 | 12.9% | prometheus-operator/prometheus-operator(9) | PR, Push |
+| dongjiang1989 | 7 | 10.0% | dongjiang1989/opensearch-api(7) | PR, Push |
+| kagent-dev | 4 | 5.7% | kagent-dev/kagent(4) | PR, Push |
 | kubernetes-sigs | 3 | 4.3% | kubernetes-sigs/controller-runtime(2), kubernetes-sigs/agent-sandbox(1) | PR, Push |
 | Project-HAMi | 2 | 2.9% | Project-HAMi/HAMi(2) | PR, Push |
 | pukacho | 2 | 2.9% | pukacho/kagent(2) | Push |
@@ -131,6 +132,7 @@ ynyyzyrf                       █                    1%
 | sunxuewen-rush | 1 | 1.4% | sunxuewen-rush/skillhub(1) | Push |
 | honeyvig | 1 | 1.4% | honeyvig/HAMi(1) | Push |
 | yyyyhhhh | 1 | 1.4% | yyyyhhhh/tianma-skillhub(1) | Push |
+| Remedios123 | 1 | 1.4% | Remedios123/skillhub(1) | Push |
 | tellbom | 1 | 1.4% | tellbom/skillhub(1) | Push |
 | helloworldjhb | 1 | 1.4% | helloworldjhb/HAMi(1) | Push |
 | zhangjun123400 | 1 | 1.4% | zhangjun123400/skillhub(1) | Push |
@@ -280,6 +282,7 @@ ynyyzyrf                       █                    1%
 | honeyvig/HAMi | 1 | 2026-05-21 | chore: update golangci-lint version and fix lint v |
 | iflytek/skillhub | 1 | 2026-05-12 | Add AGENTS.md and SKILL.md to support AI tools (#3 |
 | yyyyhhhh/tianma-skillhub | 1 | 2026-05-12 | Add AGENTS.md and SKILL.md to support AI tools (#3 |
+| Remedios123/skillhub | 1 | 2026-05-12 | Add AGENTS.md and SKILL.md to support AI tools (#3 |
 | Project-HAMi/HAMi | 1 | 2026-05-21 | chore: update golangci-lint version and fix lint v |
 | tellbom/skillhub | 1 | 2026-05-12 | Add AGENTS.md and SKILL.md to support AI tools (#3 |
 | kubernetes-sigs/controller-runtime | 1 | 2026-05-22 | update k8s lib to v1.36.1 |
@@ -316,4 +319,4 @@ ynyyzyrf                       █                    1%
 
 ---
 
-*报告生成时间：2026-11-30 | 数据来源：GitHub Search API, Events API*
+*报告生成时间：2026-12-07 | 数据来源：GitHub Search API, Events API*

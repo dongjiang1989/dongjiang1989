@@ -15,29 +15,30 @@
 
 | 维度 | 数值 |
 |------|------|
-| 涉及组织数 | **5** 个 |
-| 涉及仓库数 | **6** 个 |
+| 涉及组织数 | **6** 个 |
+| 涉及仓库数 | **7** 个 |
 | Pull Request 数 | **10** 个（已合并 10，开放 0） |
 | Issue 数 | **0** 个 |
-| Commit 数 | **10** 次 |
-| 总活动量 | **20** |
+| Commit 数 | **13** 次 |
+| 总活动量 | **23** |
 
 ### 🎯 工作重心分布
 
 ```
-apecloud                       ████████             40%
-prometheus-operator            ██████               30%
-kubernetes-sigs                ████                 20%
-jacobsee                       █                    5%
-dongjiang1989                  █                    5%
+apecloud                       ██████               35%
+prometheus-operator            █████                26%
+kubernetes-sigs                ███                  17%
+solution156                    ██                   13%
+jacobsee                       █                    4%
+dongjiang1989                  █                    4%
 ```
 
 ### 💡 核心总结
 
-1. **apecloud** 是最大贡献方向（40%），涉及 1 个仓库，共 8 次活动。
+1. **apecloud** 是最大贡献方向（35%），涉及 1 个仓库，共 8 次活动。
 2. 共 **10** 个 PR 已合并，覆盖 4 个仓库。
-3. 活跃高峰出现在 **2025-06-27**（6 次活动），展现了高强度的工作节奏。
-4. 在 6 个仓库提交了 **10** 次代码。
+3. 活跃高峰出现在 **2025-07-02**（7 次活动），展现了高强度的工作节奏。
+4. 在 7 个仓库提交了 **13** 次代码。
 
 ### 📊 与上一个双周对比
 
@@ -45,12 +46,12 @@ dongjiang1989                  █                    5%
 
 | 指标 | 上双周 | 本双周 | 变化 | 趋势 |
 |------|--------|--------|------|------|
-| **总活动量** | 16 | **20** | +25% | 📈 +4 |
+| **总活动量** | 16 | **23** | +44% | 📈 +7 |
 | Pull Request | 3 | 10 | +233% | 📈 +7 |
 | Issue | 1 | 0 | -100% | 📉 -1 |
-| Commit | 12 | 10 | -17% | 📉 -2 |
+| Commit | 12 | 13 | +8% | 📈 +1 |
 
-- 🆕 **新增活跃仓库**：`kubernetes-sigs/controller-runtime`
+- 🆕 **新增活跃仓库**：`kubernetes-sigs/controller-runtime`, `solution156/kubeblocks-addons`
 - 🔄 **工作重心转移**：从 **prometheus-operator** 转向 **apecloud**
 
 ---
@@ -59,10 +60,10 @@ dongjiang1989                  █                    5%
 
 | 指标 | 数量 | 说明 |
 |------|------|------|
-| 📊 **总活动** | **20** | PR + Issue + Commit |
+| 📊 **总活动** | **23** | PR + Issue + Commit |
 | 📝 **Pull Request** | 10 | 已合并 10，开放 0 |
 | 📋 **Issue** | 0 | 创建 Issue |
-| 💻 **Commit** | 10 | 代码提交 |
+| 💻 **Commit** | 13 | 代码提交 |
 
 ---
 
@@ -74,18 +75,18 @@ dongjiang1989                  █                    5%
 | 2025-06-24（二） | 2 | ██░░░ | PR #1746 (apecloud/kubeblocks-addons); PR #1743 (apecloud/kubeblocks-addons) |
 | 2025-06-25（三） | 2 | ██░░░ | PR #3243 (kubernetes-sigs/controller-runtime); kubernetes-sigs/controller-runtime: fix priority q |
 | 2025-06-26（四） | 0 | ░░░░░ | — |
-| **2025-06-27（五）** | **6** | ██████ | 6 项活动（apecloud/kubeblocks-addons), jacobsee/usr-kubernetes-sigs-controller-tools, kubernetes-sigs/controller-tools） |
+| **2025-06-27（五）** | **6** | ██████ | 6 项活动（dongjiang1989/dongjiang1989, kubernetes-sigs/controller-tools, kubernetes-sigs/controller-tools)） |
 | 2025-06-28（六） | 0 | ░░░░░ | — |
 | 2025-06-29（日） | 0 | ░░░░░ | — |
 | 2025-06-30（一） | 2 | ██░░░ | PR #7656 (prometheus-operator/prometheus-operator); prometheus-operator/prometheus-operator: update pr |
 | 2025-07-01（二） | 2 | ██░░░ | PR #7659 (prometheus-operator/prometheus-operator); prometheus-operator/prometheus-operator: feat: add |
-| 2025-07-02（三） | 4 | ████░ | 4 项活动（apecloud/kubeblocks-addons), apecloud/kubeblocks-addons） |
+| **2025-07-02（三）** | **7** | ███████ | 7 项活动（apecloud/kubeblocks-addons, apecloud/kubeblocks-addons), solution156/kubeblocks-addons） |
 | 2025-07-03（四） | 2 | ██░░░ | PR #7672 (prometheus-operator/prometheus-operator); prometheus-operator/prometheus-operator: feat: add |
 | 2025-07-04（五） | 0 | ░░░░░ | — |
 | 2025-07-05（六） | 0 | ░░░░░ | — |
 | 2025-07-06（日） | 0 | ░░░░░ | — |
 
-> **活跃高峰**：2025-06-27（6 次活动）为最高峰。
+> **活跃高峰**：2025-07-02（7 次活动）为最高峰。
 
 ---
 
@@ -95,11 +96,12 @@ dongjiang1989                  █                    5%
 
 | 组织 | 活动数 | 占比 | 核心仓库 | 贡献类型 |
 |------|--------|------|----------|----------|
-| **apecloud** | 8 | 40.0% | apecloud/kubeblocks-addons(8) | PR, Push |
-| **prometheus-operator** | 6 | 30.0% | prometheus-operator/prometheus-operator(6) | PR, Push |
-| kubernetes-sigs | 4 | 20.0% | kubernetes-sigs/controller-tools(2), kubernetes-sigs/controller-runtime(2) | PR, Push |
-| jacobsee | 1 | 5.0% | jacobsee/usr-kubernetes-sigs-controller-tools(1) | Push |
-| dongjiang1989 | 1 | 5.0% | dongjiang1989/dongjiang1989(1) | Push |
+| **apecloud** | 8 | 34.8% | apecloud/kubeblocks-addons(8) | PR, Push |
+| **prometheus-operator** | 6 | 26.1% | prometheus-operator/prometheus-operator(6) | PR, Push |
+| kubernetes-sigs | 4 | 17.4% | kubernetes-sigs/controller-tools(2), kubernetes-sigs/controller-runtime(2) | PR, Push |
+| solution156 | 3 | 13.0% | solution156/kubeblocks-addons(3) | Push |
+| jacobsee | 1 | 4.3% | jacobsee/usr-kubernetes-sigs-controller-tools(1) | Push |
+| dongjiang1989 | 1 | 4.3% | dongjiang1989/dongjiang1989(1) | Push |
 
 ### 4.2 仓库详细 Top 10
 
@@ -107,10 +109,11 @@ dongjiang1989                  █                    5%
 |------|------|--------|------|---------|---------|----------|
 | 1 | **apecloud/kubeblocks-addons** | 8 | 5 | 0 | 3 | PR #1765: Fix: add redis sharding cluster podAntiA; PR #1755: Fix monitor namespace; PR #1754: feat: add redis metric server monitor |
 | 2 | **prometheus-operator/prometheus-operator** | 6 | 3 | 0 | 3 | PR #7672: feat: add `ruleOutageTolerance` option f; PR #7659: feat: add thanos rule concurrent evaluat; PR #7656: chore: bump default prometheus version t |
-| 3 | **kubernetes-sigs/controller-tools** | 2 | 1 | 0 | 1 | PR #1225: 🌱Bump to k8s.io/* v0.34.0-alpha.2; Commit: update to v0.34.0-alpha.2 |
-| 4 | **kubernetes-sigs/controller-runtime** | 2 | 1 | 0 | 1 | PR #3243: 🐛 Priorityqueue: Don't block on Get when; Commit: fix priority queue |
-| 5 | **jacobsee/usr-kubernetes-sigs-controller-tools** | 1 | 0 | 0 | 1 | Commit: update to v0.34.0-alpha.2 |
-| 6 | **dongjiang1989/dongjiang1989** | 1 | 0 | 0 | 1 | Commit: Update README.md |
+| 3 | **solution156/kubeblocks-addons** | 3 | 0 | 0 | 3 | Commit: chore: add redis podAntiAffinity (#1746); Commit: feat: add redis metric server monitor (#17; Commit: Fix monitor namespace (#1755) |
+| 4 | **kubernetes-sigs/controller-tools** | 2 | 1 | 0 | 1 | PR #1225: 🌱Bump to k8s.io/* v0.34.0-alpha.2; Commit: update to v0.34.0-alpha.2 |
+| 5 | **kubernetes-sigs/controller-runtime** | 2 | 1 | 0 | 1 | PR #3243: 🐛 Priorityqueue: Don't block on Get when; Commit: fix priority queue |
+| 6 | **jacobsee/usr-kubernetes-sigs-controller-tools** | 1 | 0 | 0 | 1 | Commit: update to v0.34.0-alpha.2 |
+| 7 | **dongjiang1989/dongjiang1989** | 1 | 0 | 0 | 1 | Commit: Update README.md |
 
 ---
 
@@ -167,6 +170,14 @@ dongjiang1989                  █                    5%
   - Commit: feat: add `ruleOutageTolerance` option for thanos (#7672)
   - Commit: feat: add thanos rule concurrent evaluation options (#7659)
 
+### solution156/kubeblocks-addons（3 次活动）
+
+- **Commit**: 3 次
+- **主要工作**:
+  - Commit: chore: add redis podAntiAffinity (#1746)
+  - Commit: feat: add redis metric server monitor (#1754)
+  - Commit: Fix monitor namespace (#1755)
+
 ### kubernetes-sigs/controller-tools（2 次活动）
 
 - **PR**: 1 个
@@ -183,12 +194,6 @@ dongjiang1989                  █                    5%
   - PR #3243: 🐛 Priorityqueue: Don't block on Get when queue is shutdown
   - Commit: fix priority queue
 
-### jacobsee/usr-kubernetes-sigs-controller-tools（1 次活动）
-
-- **Commit**: 1 次
-- **主要工作**:
-  - Commit: update to v0.34.0-alpha.2
-
 
 ---
 
@@ -196,6 +201,7 @@ dongjiang1989                  █                    5%
 
 | 仓库 | Commit数 | 最新提交 | 主要变更 |
 |------|---------|---------|---------|
+| solution156/kubeblocks-addons | 3 | 2025-07-02 | chore: add redis podAntiAffinity (#1746); feat: add redis metric server monitor (#1754); Fix monitor namespace (#1755) |
 | apecloud/kubeblocks-addons | 3 | 2025-07-02 | chore: add redis podAntiAffinity (#1746); feat: add redis metric server monitor (#1754); Fix monitor namespace (#1755) |
 | prometheus-operator/prometheus-operator | 3 | 2025-07-03 | feat: add `ruleOutageTolerance` option for thanos ; feat: add thanos rule concurrent evaluation option; update prometheus version |
 | kubernetes-sigs/controller-tools | 1 | 2025-06-27 | update to v0.34.0-alpha.2 |
@@ -217,4 +223,4 @@ dongjiang1989                  █                    5%
 
 ---
 
-*报告生成时间：2026-11-30 | 数据来源：GitHub Search API, Events API*
+*报告生成时间：2026-12-07 | 数据来源：GitHub Search API, Events API*

@@ -48,13 +48,13 @@ jacobsee                       █                    1%
 
 | 指标 | 上双周 | 本双周 | 变化 | 趋势 |
 |------|--------|--------|------|------|
-| **总活动量** | 69 | **71** | +3% | 📈 +2 |
+| **总活动量** | 70 | **71** | +1% | 📈 +1 |
 | Pull Request | 23 | 15 | -35% | 📉 -8 |
 | Issue | 0 | 2 | 🆕 新增 | 📈 +2 |
-| Commit | 46 | 54 | +17% | 📈 +8 |
+| Commit | 47 | 54 | +15% | 📈 +7 |
 
 - 🆕 **新增活跃仓库**：`actions-marketplace-validations/kubeservice-stack_hf-sync-action`, `dongjiang1989/abc`, `dongjiang1989/mirror-action`, `jacobsee/usr-kubernetes-sigs-controller-tools`, `kubernetes-sigs/controller-tools`, `kubernetes-sigs/kueue`, `kubernetes-sigs/prow`, `kubeservice-stack/hf-sync-action`, `kubeservice-stack/repos-mirror-action`
-- ❌ **不再活跃的仓库**：`Annie-Summer/HAMi-test`, `Project-HAMi/HAMi`, `Wionerlol/SkillHub`, `aniketpati1121/HAMi`, `bohe1026/skillhub`, `brandonfang06/skillhub`, `brandonfang06/skillhub-security`, `dongjiang1989/opensearch-api`, `erauner12/kagent-detached`, `helloworldjhb/HAMi`, `hnxtcloud/astronhub`, `honeyvig/HAMi`, `iflytek/astron-agent`, `iflytek/skillhub`, `kagent-dev/kagent`, `kubernetes-sigs/agent-sandbox`, `kubernetes-sigs/controller-runtime`, `kubeservice-stack/common`, `kubeservice-stack/echo`, `kubeservice-stack/node-metrics`, `luxi233/astron-agent`, `pukacho/kagent`, `sunxuewen-rush/skillhub`, `tellbom/skillhub`, `wei-shon/skillhub_delete`, `xiaoyaosanshi/skillhub`, `ynyyzyrf/astron`, `yun-zhi-ztl/yunzhi-skillhub`, `yyyyhhhh/tianma-skillhub`, `zhangjun123400/skillhub`
+- ❌ **不再活跃的仓库**：`Annie-Summer/HAMi-test`, `Project-HAMi/HAMi`, `Remedios123/skillhub`, `Wionerlol/SkillHub`, `aniketpati1121/HAMi`, `bohe1026/skillhub`, `brandonfang06/skillhub`, `brandonfang06/skillhub-security`, `dongjiang1989/opensearch-api`, `erauner12/kagent-detached`, `helloworldjhb/HAMi`, `hnxtcloud/astronhub`, `honeyvig/HAMi`, `iflytek/astron-agent`, `iflytek/skillhub`, `kagent-dev/kagent`, `kubernetes-sigs/agent-sandbox`, `kubernetes-sigs/controller-runtime`, `kubeservice-stack/common`, `kubeservice-stack/echo`, `kubeservice-stack/node-metrics`, `luxi233/astron-agent`, `pukacho/kagent`, `sunxuewen-rush/skillhub`, `tellbom/skillhub`, `wei-shon/skillhub_delete`, `xiaoyaosanshi/skillhub`, `ynyyzyrf/astron`, `yun-zhi-ztl/yunzhi-skillhub`, `yyyyhhhh/tianma-skillhub`, `zhangjun123400/skillhub`
 - 🔄 **工作重心转移**：从 **iflytek** 转向 **kubeservice-stack**
 
 ---
@@ -76,9 +76,9 @@ jacobsee                       █                    1%
 |------|--------|--------|----------|
 | 2026-05-25（一） | 3 | ███░░ | PR #1418 (kubernetes-sigs/controller-tools); kubernetes-sigs/controller-tools: update k8s libs ; jacobsee/usr-kubernetes-sigs-controller-tools: upd |
 | 2026-05-26（二） | 4 | ████░ | 4 项活动（kubernetes-sigs/kueue), prometheus-operator/prometheus-operator） |
-| **2026-05-27（三）** | **10** | ██████████ | 10 项活动（kubernetes-sigs/prow), prometheus-operator/prometheus-operator, dongjiang1989/mirror-action） |
-| **2026-05-28（四）** | **7** | ███████ | 7 项活动（dongjiang1989/abc, iflytek/community, prometheus-operator/prometheus-operator)） |
-| **2026-05-29（五）** | **46** | ████████████████████ | 46 项活动（kubeservice-stack/hf-sync-action, kubeservice-stack/repos-mirror-action), dongjiang1989/mirror-action） |
+| **2026-05-27（三）** | **10** | ██████████ | 10 项活动（dongjiang1989/mirror-action, kubernetes-sigs/prow, kubeservice-stack/repos-mirror-action） |
+| **2026-05-28（四）** | **7** | ███████ | 7 项活动（iflytek/community, dongjiang1989/abc, iflytek/community)） |
+| **2026-05-29（五）** | **46** | ████████████████████ | 46 项活动（dongjiang1989/mirror-action, kubeservice-stack/repos-mirror-action, actions-marketplace-validations/kubeservice-stack_hf-sync-action） |
 | 2026-05-30（六） | 0 | ░░░░░ | — |
 | 2026-05-31（日） | 0 | ░░░░░ | — |
 | 2026-06-01（一） | 0 | ░░░░░ | — |
@@ -260,4 +260,4 @@ jacobsee                       █                    1%
 
 ---
 
-*报告生成时间：2026-11-30 | 数据来源：GitHub Search API, Events API*
+*报告生成时间：2026-12-07 | 数据来源：GitHub Search API, Events API*

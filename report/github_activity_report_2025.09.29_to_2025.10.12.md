@@ -42,12 +42,12 @@ kubernetes-sigs                ████                 20%
 
 | 指标 | 上双周 | 本双周 | 变化 | 趋势 |
 |------|--------|--------|------|------|
-| **总活动量** | 35 | **5** | -86% | 📉 -30 |
+| **总活动量** | 36 | **5** | -86% | 📉 -31 |
 | Pull Request | 12 | 2 | -83% | 📉 -10 |
 | Issue | 1 | 0 | -100% | 📉 -1 |
-| Commit | 22 | 3 | -86% | 📉 -19 |
+| Commit | 23 | 3 | -87% | 📉 -20 |
 
-- ❌ **不再活跃的仓库**：`CN-ComplianceCow/etcd`, `Prasanth595/etcd`, `SoujanyaPonnapalli/Metronome`, `alihassam-01/etcd`, `ambaxter/etcd`, `apecloud/kubeblocks-addons`, `chromium-full-mirror/external_github.com_coreos_etcd`, `etcd-io/etcd`, `jacobsee/usr-kubernetes-sigs-controller-tools`, `kubernetes-sigs/controller-tools`, `kubeservice-stack/kubservice-charts`, `kubeservice-stack/lxcfs-webhook`, `prabhawti/etcd`, `sg-evals/etcd--d89978e8`, `sunyaojing/etcd`
+- ❌ **不再活跃的仓库**：`CN-ComplianceCow/etcd`, `Prasanth595/etcd`, `SoujanyaPonnapalli/Metronome`, `alihassam-01/etcd`, `ambaxter/etcd`, `apecloud/kubeblocks-addons`, `chromium-full-mirror/external_github.com_coreos_etcd`, `etcd-io/etcd`, `jacobsee/usr-kubernetes-sigs-controller-tools`, `kubernetes-sigs/controller-tools`, `kubeservice-stack/kubservice-charts`, `kubeservice-stack/lxcfs-webhook`, `prabhawti/etcd`, `sg-evals/etcd--d89978e8`, `solution156/kubeblocks-addons`, `sunyaojing/etcd`
 - ✅ **工作重心稳定**：继续聚焦 **prometheus-operator**
 
 ---
@@ -167,4 +167,4 @@ kubernetes-sigs                ████                 20%
 
 ---
 
-*报告生成时间：2026-11-30 | 数据来源：GitHub Search API, Events API*
+*报告生成时间：2026-12-07 | 数据来源：GitHub Search API, Events API*

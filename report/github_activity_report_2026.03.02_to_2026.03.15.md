@@ -75,7 +75,7 @@ shrutiyam-glitch               █                    6%
 | 2026-03-03（二） | 2 | ██░░░ | PR #364 (kubernetes-sigs/agent-sandbox); prometheus-operator/prometheus-operator: feat: Add |
 | 2026-03-04（三） | 0 | ░░░░░ | — |
 | 2026-03-05（四） | 2 | ██░░░ | PR #8430 (prometheus-operator/prometheus-operator); prometheus-operator/prometheus-operator: add stand |
-| **2026-03-06（五）** | **9** | █████████ | 9 项活动（jacobsee/usr-kubernetes-sigs-controller-tools, kubernetes-sigs/agent-sandbox, kubernetes-sigs/controller-tools)） |
+| **2026-03-06（五）** | **9** | █████████ | 9 项活动（e7t1s2n9yo/kubernetes-sigs__agent-sandbox.82d410ef, jacobsee/usr-kubernetes-sigs-controller-tools, shrutiyam-glitch/agent-sandbox-trial） |
 | 2026-03-07（六） | 0 | ░░░░░ | — |
 | 2026-03-08（日） | 0 | ░░░░░ | — |
 | 2026-03-09（一） | 2 | ██░░░ | kubernetes-sigs/controller-runtime: update fix lin; kubernetes-sigs/controller-runtime: fix by coderev |
@@ -216,4 +216,4 @@ shrutiyam-glitch               █                    6%
 
 ---
 
-*报告生成时间：2026-11-30 | 数据来源：GitHub Search API, Events API*
+*报告生成时间：2026-12-07 | 数据来源：GitHub Search API, Events API*

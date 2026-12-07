@@ -74,13 +74,13 @@ guilhermerossoni7-commits      █                    1%
 
 | 指标 | 上双周 | 本双周 | 变化 | 趋势 |
 |------|--------|--------|------|------|
-| **总活动量** | 73 | **72** | -1% | 📉 -1 |
+| **总活动量** | 75 | **72** | -4% | 📉 -3 |
 | Pull Request | 23 | 16 | -30% | 📉 -7 |
 | Issue | 0 | 1 | 🆕 新增 | 📈 +1 |
-| Commit | 50 | 55 | +10% | 📈 +5 |
+| Commit | 52 | 55 | +6% | 📈 +3 |
 
 - 🆕 **新增活跃仓库**：`0xkato/prometheus-fork`, `Project-HAMi/HAMi-core`, `SINDEKARHAS/Prometheus`, `Sanjaykumar2-creator/aispm-test-33`, `aimultiple-benchmark/prometheus-bench-cp-2`, `aimultiple-benchmark/prometheus-bench-cr-2`, `aimultiple-benchmark/prometheus-bench-cur-2`, `aimultiple-benchmark/prometheus-bench-gre-2`, `aperturerobotics/prometheus-lite`, `bwplotka/mdox`, `demogxp-mig/prometheus`, `demogxp-mig2/prometheus`, `elouafi-abderrahmane-2002/prometheus`, `embryo-zero/embryo-monitor`, `grafana/mimir-prometheus`, `guilhermerossoni7-commits/finding-dory-prometheus-typed-label-sorting`, `jacobsee/usr-kubernetes-sigs-controller-tools`, `kubernetes-sigs/controller-tools`, `kubernetes-sigs/descheduler`, `kubeservice-stack/echo`, `mayhemheroes/prometheus`, `mlops143681/prometheus`, `niksingla/finding-dory-prometheus-typed-label-sorting`, `priyapaanchoco-boop/vcode-prometheus-typed-label-sorting`, `prometheus-community/helm-charts`, `prometheus/prometheus`, `punith1006/LaaS-Hami`, `pvlltvk/proxeus-prometheus`, `raihanakbr/descheduler-custom`, `rajendra-k10200/prometheus`, `rhobs/obo-prometheus`, `sg-scale/prometheus--v3.8.1`, `shawnlinator/beryl-seal`, `web38444/descheduler`
-- ❌ **不再活跃的仓库**：`ACRT-EVAL/helm-431-cr1`, `ACRT-EVAL/helm-431-cr10`, `ACRT-EVAL/helm-431-cr11`, `ACRT-EVAL/helm-431-cr5`, `ACRT-EVAL/helm-431-cr7`, `ACRT-EVAL/helm-431-cr9`, `AhmaadKaleeem/volcano`, `Apexmail/helm`, `Govardhan988/helm-repo`, `GsonZhao/volcano`, `NVIDIA/k8s-device-plugin`, `Sanjaykumar2-creator/aispm-test-28`, `apache/dubbo-go`, `bhcoder23/volcano`, `ckyuto/volcano-upstream`, `dongjiang1989/api-server`, `handan-yxh/volcano-old-test`, `helloworldjhb/volcano`, `helm/helm`, `hoppipolla-dev/helm`, `iv57yf034b/helm__helm.bec5b06e`, `karmada-io/karmada`, `kev1N916/volcano`, `kubegems/modelx`, `kubeservice-stack/custom-limit-range`, `kubeservice-stack/kubservice-charts`, `kubeservice-stack/modelx`, `kubeservice-stack/node-metrics`, `manisha5986/HELM1`, `oliver006/redis_exporter`, `sg-scale/helm--v4.0.4`, `volcano-sh/volcano`, `yankeguo-deprecated/helm-enhanced`
+- ❌ **不再活跃的仓库**：`ACRT-EVAL/helm-431-cr1`, `ACRT-EVAL/helm-431-cr10`, `ACRT-EVAL/helm-431-cr11`, `ACRT-EVAL/helm-431-cr4`, `ACRT-EVAL/helm-431-cr5`, `ACRT-EVAL/helm-431-cr7`, `ACRT-EVAL/helm-431-cr9`, `AhmaadKaleeem/volcano`, `Apexmail/helm`, `Govardhan988/helm-repo`, `GsonZhao/volcano`, `NVIDIA/k8s-device-plugin`, `Sanjaykumar2-creator/aispm-test-28`, `apache/dubbo-go`, `bhcoder23/volcano`, `ckyuto/volcano-upstream`, `dongjiang1989/api-server`, `handan-yxh/volcano-old-test`, `helloworldjhb/volcano`, `helm/helm`, `hoppipolla-dev/helm`, `iv57yf034b/helm__helm.bec5b06e`, `karmada-io/karmada`, `kev1N916/volcano`, `kubegems/modelx`, `kubeservice-stack/custom-limit-range`, `kubeservice-stack/kubservice-charts`, `kubeservice-stack/modelx`, `kubeservice-stack/node-metrics`, `manisha5986/HELM1`, `oliver006/redis_exporter`, `sg-scale/helm--v4.0.4`, `volcano-sh/volcano`, `yankeguo-deprecated/helm-enhanced`
 - 🔄 **工作重心转移**：从 **kubeservice-stack** 转向 **kubernetes-sigs**
 
 ---
@@ -100,18 +100,18 @@ guilhermerossoni7-commits      █                    1%
 
 | 日期 | 活动数 | 活跃度 | 主要工作 |
 |------|--------|--------|----------|
-| **2025-04-28（一）** | **15** | ███████████████ | 15 项活动（punith1006/LaaS-Hami, kubernetes-sigs/descheduler), web38444/descheduler） |
+| **2025-04-28（一）** | **15** | ███████████████ | 15 项活动（kubernetes-sigs/descheduler), Project-HAMi/HAMi-core), punith1006/LaaS-Hami） |
 | 2025-04-29（二） | 0 | ░░░░░ | — |
-| **2025-04-30（三）** | **8** | ████████ | 8 项活动（web38444/descheduler, raihanakbr/descheduler-custom, thanos-io/thanos)） |
+| **2025-04-30（三）** | **8** | ████████ | 8 项活动（raihanakbr/descheduler-custom, prometheus-operator/prometheus-operator), kubernetes-sigs/controller-tools)） |
 | 2025-05-01（四） | 0 | ░░░░░ | — |
 | 2025-05-02（五） | 0 | ░░░░░ | — |
 | 2025-05-03（六） | 0 | ░░░░░ | — |
 | 2025-05-04（日） | 0 | ░░░░░ | — |
 | 2025-05-05（一） | 0 | ░░░░░ | — |
-| **2025-05-06（二）** | **34** | ████████████████████ | 34 项活动（raihanakbr/descheduler-custom, embryo-zero/embryo-monitor, prometheus-community/helm-charts)） |
-| 2025-05-07（三） | 4 | ████░ | 4 项活动（prometheus-operator/prometheus-operator, bwplotka/mdox)） |
-| **2025-05-08（四）** | **5** | █████ | 5 项活动（jacobsee/usr-kubernetes-sigs-controller-tools, kubernetes-sigs/controller-tools, prometheus-operator/prometheus-operator)） |
-| **2025-05-09（五）** | **6** | ██████ | 6 项活动（kubeservice-stack/common, kubeservice-stack/common), kubeservice-stack/echo） |
+| **2025-05-06（二）** | **34** | ████████████████████ | 34 项活动（pvlltvk/proxeus-prometheus, mayhemheroes/prometheus, demogxp-mig/prometheus） |
+| 2025-05-07（三） | 4 | ████░ | 4 项活动（bwplotka/mdox), prometheus-operator/prometheus-operator） |
+| **2025-05-08（四）** | **5** | █████ | 5 项活动（kubeservice-stack/common, prometheus-operator/prometheus-operator), kubernetes-sigs/controller-tools） |
+| **2025-05-09（五）** | **6** | ██████ | 6 项活动（kubeservice-stack/common), kubeservice-stack/common, kubeservice-stack/echo） |
 | 2025-05-10（六） | 0 | ░░░░░ | — |
 | 2025-05-11（日） | 0 | ░░░░░ | — |
 
@@ -324,4 +324,4 @@ guilhermerossoni7-commits      █                    1%
 
 ---
 
-*报告生成时间：2026-11-30 | 数据来源：GitHub Search API, Events API*
+*报告生成时间：2026-12-07 | 数据来源：GitHub Search API, Events API*

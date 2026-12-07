@@ -99,18 +99,18 @@ yatfa-ai                       █                    1%
 
 | 日期 | 活动数 | 活跃度 | 主要工作 |
 |------|--------|--------|----------|
-| **2026-08-03（一）** | **22** | ████████████████████ | 22 项活动（colinpthomson1/Obelus, HanMarry/modelforge, sara-dev12/goose） |
+| **2026-08-03（一）** | **22** | ████████████████████ | 22 项活动（agentgateway/agentgateway), farijarifriyanto-debug/BotConnector-Core, kubernetes-sigs/controller-runtime)） |
 | 2026-08-04（二） | 3 | ███░░ | PR #119319 (openclaw/openclaw); Issue #119294; prometheus-operator/prometheus-operator: lint go h |
-| **2026-08-05（三）** | **7** | ███████ | 7 项活动（yumaitau/magpie-gateway, agentgateway/agentgateway, prometheus-operator/prometheus-operator)） |
+| **2026-08-05（三）** | **7** | ███████ | 7 项活动（johan-sellstrom/agentgateway, agentgateway/agentgateway, BRIDGE-ALLAH/MW-GATEWAY） |
 | 2026-08-06（四） | 2 | ██░░░ | e7t1s2n9yo/kubernetes-sigs__agent-sandbox.82d410ef; kubernetes-sigs/agent-sandbox: lint: add goheader  |
-| **2026-08-07（五）** | **17** | █████████████████ | 17 项活动（iflytek/dolphin-mcp-pilot, iflytek/.github, e2bgateway/e2bgateway)） |
+| **2026-08-07（五）** | **17** | █████████████████ | 17 项活动（e2bgateway/e2bgateway), 2033276091/dolphin-mcp-pilot, iflytek/dolphin-mcp-pilot)） |
 | 2026-08-08（六） | 0 | ░░░░░ | — |
 | 2026-08-09（日） | 0 | ░░░░░ | — |
-| **2026-08-10（一）** | **15** | ███████████████ | 15 项活动（iflytek/dolphin-mcp-pilot, iflytek/website, iflytek/dolphin-mcp-pilot)） |
-| **2026-08-11（二）** | **8** | ████████ | 8 项活动（iflytek/dolphin-mcp-pilot, iflytek/website, iflytek/website)） |
-| **2026-08-12（三）** | **5** | █████ | 5 项活动（sara-dev12/A2A, iflytek/dolphin-mcp-pilot), agentgateway/website） |
-| **2026-08-13（四）** | **17** | █████████████████ | 17 项活动（kubernetes-sigs/agent-sandbox, dongjiang1989/community-agentgateway), agentgateway/community)） |
-| **2026-08-14（五）** | **10** | ██████████ | 10 项活动（yumaitau/magpie-gateway, agentgateway/agentgateway, kubernetes-sigs/agent-sandbox） |
+| **2026-08-10（一）** | **15** | ███████████████ | 15 项活动（iflytek/website, 2033276091/dolphin-mcp-pilot, iflytek/dolphin-mcp-pilot)） |
+| **2026-08-11（二）** | **8** | ████████ | 8 项活动（NousResearch/hermes-agent), iflytek/website, agentgateway/website） |
+| **2026-08-12（三）** | **5** | █████ | 5 项活动（agentgateway/website, sara-dev12/A2A, iflytek/dolphin-mcp-pilot)） |
+| **2026-08-13（四）** | **17** | █████████████████ | 17 项活动（dongjiang1989/community-agentgateway), agentgateway/community), iflytek/community） |
+| **2026-08-14（五）** | **10** | ██████████ | 10 项活动（johan-sellstrom/agentgateway, agentgateway/agentgateway, e7t1s2n9yo/kubernetes-sigs__agent-sandbox.82d410ef） |
 | 2026-08-15（六） | 2 | ██░░░ | e7t1s2n9yo/kubernetes-sigs__agent-sandbox.82d410ef; kubernetes-sigs/agent-sandbox: examples(pi-code-ag |
 | 2026-08-16（日） | 0 | ░░░░░ | — |
 
@@ -347,4 +347,4 @@ yatfa-ai                       █                    1%
 
 ---
 
-*报告生成时间：2026-11-30 | 数据来源：GitHub Search API, Events API*
+*报告生成时间：2026-12-07 | 数据来源：GitHub Search API, Events API*

@@ -75,7 +75,7 @@ ahmetb                         █                    5%
 | 2025-10-27（一） | 0 | ░░░░░ | — |
 | 2025-10-28（二） | 0 | ░░░░░ | — |
 | 2025-10-29（三） | 2 | ██░░░ | PR #3370 (kubernetes-sigs/controller-runtime); ahmetb/gen-crd-api-reference-docs: fix unsupported |
-| **2025-10-30（四）** | **5** | █████ | 5 项活动（kubernetes-sigs/controller-tools), kubernetes-sigs/controller-tools, kubernetes-sigs/controller-runtime） |
+| **2025-10-30（四）** | **5** | █████ | 5 项活动（kubernetes-sigs/controller-tools), jacobsee/usr-kubernetes-sigs-controller-tools, kubernetes-sigs/controller-tools） |
 | 2025-10-31（五） | 4 | ████░ | 4 项活动（kubernetes-sigs/controller-runtime), prometheus-operator/prometheus-operator), kubernetes-sigs/controller-runtime） |
 | 2025-11-01（六） | 0 | ░░░░░ | — |
 | 2025-11-02（日） | 2 | ██░░░ | kubernetes-sigs/controller-tools: Merge branch 'ma; jacobsee/usr-kubernetes-sigs-controller-tools: Mer |
@@ -219,4 +219,4 @@ ahmetb                         █                    5%
 
 ---
 
-*报告生成时间：2026-11-30 | 数据来源：GitHub Search API, Events API*
+*报告生成时间：2026-12-07 | 数据来源：GitHub Search API, Events API*

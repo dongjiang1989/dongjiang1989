@@ -85,12 +85,12 @@ Signed-of; kubernetes-sigs/external-dns: fix typo (#6011)
 Si; anil7000/external-dns: fix typo (#6011)
 
 Signed-of |
-| 2025-12-12（五） | 4 | ████░ | 4 项活动（prometheus-operator/prometheus-operator), kubeservice-stack/kubservice-charts, prometheus-operator/prometheus-operator） |
+| 2025-12-12（五） | 4 | ████░ | 4 项活动（kubernetes-sigs/kueue), prometheus-operator/prometheus-operator), kubeservice-stack/kubservice-charts） |
 | 2025-12-13（六） | 0 | ░░░░░ | — |
 | 2025-12-14（日） | 0 | ░░░░░ | — |
-| **2025-12-15（一）** | **12** | ████████████ | 12 项活动（jacobsee/usr-kubernetes-sigs-controller-tools, kubernetes-sigs/controller-tools, kubernetes-sigs/controller-runtime)） |
+| **2025-12-15（一）** | **12** | ████████████ | 12 项活动（kubeservice-stack/lxcfs-webhook, jacobsee/usr-kubernetes-sigs-controller-tools, kubeservice-stack/lua-resty-zookeeper） |
 | 2025-12-16（二） | 3 | ███░░ | PR #8182 (prometheus-operator/prometheus-operator); PR #8181 (prometheus-operator/prometheus-operator); prometheus-operator/prometheus-operator: update ki |
-| **2025-12-17（三）** | **5** | █████ | 5 项活动（prometheus-operator/prometheus-operator), kubeservice-stack/lua-resty-zookeeper, dongjiang1989/zookeeper-registry） |
+| **2025-12-17（三）** | **5** | █████ | 5 项活动（dongjiang1989/zookeeper-registry, prometheus-operator/prometheus-operator), kubeservice-stack/lua-resty-zookeeper） |
 | 2025-12-18（四） | 1 | █░░░░ | PR #8192 (prometheus-operator/prometheus-operator) |
 | 2025-12-19（五） | 3 | ███░░ | PR #1 (kubeservice-stack/lua-resty-zookeeper); kubeservice-stack/lua-resty-zookeeper: Merge pull ; kubeservice-stack/lua-resty-zookeeper: add lua lin |
 | 2025-12-20（六） | 0 | ░░░░░ | — |
@@ -259,4 +259,4 @@ Signed-of |
 
 ---
 
-*报告生成时间：2026-11-30 | 数据来源：GitHub Search API, Events API*
+*报告生成时间：2026-12-07 | 数据来源：GitHub Search API, Events API*

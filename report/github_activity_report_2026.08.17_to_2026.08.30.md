@@ -91,15 +91,15 @@ johan-sellstrom                █                    1%
 | **2026-08-17（一）** | **5** | █████ | 5 项活动（iflytek/website, iflytek/website), agentgateway/agentgateway)） |
 | 2026-08-18（二） | 4 | ████░ | 4 项活动（a2aproject/a2a-go, prometheus-operator/prometheus-operator)） |
 | 2026-08-19（三） | 2 | ██░░░ | PR #8762 (prometheus-operator/prometheus-operator); prometheus-operator/prometheus-operator: update pr |
-| **2026-08-20（四）** | **6** | ██████ | 6 项活动（XHToken/community, e7t1s2n9yo/kubernetes-sigs__agent-sandbox.82d410ef, kubernetes-sigs/agent-sandbox） |
+| **2026-08-20（四）** | **6** | ██████ | 6 项活动（e7t1s2n9yo/kubernetes-sigs__agent-sandbox.82d410ef, kubernetes-sigs/agent-sandbox, XHToken/community） |
 | 2026-08-21（五） | 0 | ░░░░░ | — |
 | 2026-08-22（六） | 0 | ░░░░░ | — |
 | 2026-08-23（日） | 0 | ░░░░░ | — |
-| **2026-08-24（一）** | **9** | █████████ | 9 项活动（iflytek/website, iflytek/website), XHToken/Spark-X2.6） |
-| **2026-08-25（二）** | **14** | ██████████████ | 14 项活动（Project-HAMi/HAMi, jacobsee/usr-kubernetes-sigs-controller-tools, kubernetes-sigs/controller-tools)） |
-| **2026-08-26（三）** | **6** | ██████ | 6 项活动（modelcontextprotocol/modelcontextprotocol), zhcndoc/mcp, modelcontextprotocol/modelcontextprotocol） |
-| **2026-08-27（四）** | **9** | █████████ | 9 项活动（yumaitau/magpie-gateway, agentgateway/agentgateway, jacobsee/usr-kubernetes-sigs-controller-tools） |
-| **2026-08-28（五）** | **10** | ██████████ | 10 项活动（XHToken/Spark-plugin, CodeLinaro-mirror/yocto-mirrors_github_prometheus_procfs, XHToken/Spark-plugin)） |
+| **2026-08-24（一）** | **9** | █████████ | 9 项活动（iflytek/website, XHToken/Spark-X2.6, kubernetes-sigs/agent-sandbox)） |
+| **2026-08-25（二）** | **14** | ██████████████ | 14 项活动（helloworldjhb/HAMi, kubernetes-sigs/kubebuilder), honeyvig/HAMi） |
+| **2026-08-26（三）** | **6** | ██████ | 6 项活动（enclawed/omcp, iflytek/website, modelcontextprotocol/modelcontextprotocol)） |
+| **2026-08-27（四）** | **9** | █████████ | 9 项活动（johan-sellstrom/agentgateway, agentgateway/agentgateway, BRIDGE-ALLAH/MW-GATEWAY） |
+| **2026-08-28（五）** | **10** | ██████████ | 10 项活动（prometheus/procfs, XHToken/Spark-plugin, chromium-full-mirror/external_github.com_prometheus_procfs） |
 | 2026-08-29（六） | 2 | ██░░░ | e7t1s2n9yo/kubernetes-sigs__agent-sandbox.82d410ef; kubernetes-sigs/agent-sandbox: Bump: Update golang |
 | 2026-08-30（日） | 0 | ░░░░░ | — |
 
@@ -300,4 +300,4 @@ johan-sellstrom                █                    1%
 
 ---
 
-*报告生成时间：2026-11-30 | 数据来源：GitHub Search API, Events API*
+*报告生成时间：2026-12-07 | 数据来源：GitHub Search API, Events API*

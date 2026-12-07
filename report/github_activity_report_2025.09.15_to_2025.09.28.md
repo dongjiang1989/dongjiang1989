@@ -15,21 +15,22 @@
 
 | 维度 | 数值 |
 |------|------|
-| 涉及组织数 | **15** 个 |
-| 涉及仓库数 | **17** 个 |
+| 涉及组织数 | **16** 个 |
+| 涉及仓库数 | **18** 个 |
 | Pull Request 数 | **12** 个（已合并 12，开放 0） |
 | Issue 数 | **1** 个 |
-| Commit 数 | **22** 次 |
-| 总活动量 | **35** |
+| Commit 数 | **23** 次 |
+| 总活动量 | **36** |
 
 ### 🎯 工作重心分布
 
 ```
-prometheus-operator            █████                29%
-kubeservice-stack              ████                 23%
-kubernetes-sigs                █                    9%
+prometheus-operator            █████                28%
+kubeservice-stack              ████                 22%
+kubernetes-sigs                █                    8%
 etcd-io                        █                    6%
 apecloud                       █                    6%
+solution156                    █                    3%
 ambaxter                       █                    3%
 SoujanyaPonnapalli             █                    3%
 chromium-full-mirror           █                    3%
@@ -44,11 +45,11 @@ sunyaojing                     █                    3%
 
 ### 💡 核心总结
 
-1. **prometheus-operator** 是最大贡献方向（29%），涉及 1 个仓库，共 10 次活动。
+1. **prometheus-operator** 是最大贡献方向（28%），涉及 1 个仓库，共 10 次活动。
 2. 共 **12** 个 PR 已合并，覆盖 7 个仓库。
 3. 活跃高峰出现在 **2025-09-18**（14 次活动），展现了高强度的工作节奏。
 4. 创建了 **1** 个 Issue，涉及项目规划、Bug 追踪和社区互动。
-5. 在 16 个仓库提交了 **22** 次代码。
+5. 在 17 个仓库提交了 **23** 次代码。
 
 ### 📊 与上一个双周对比
 
@@ -56,12 +57,12 @@ sunyaojing                     █                    3%
 
 | 指标 | 上双周 | 本双周 | 变化 | 趋势 |
 |------|--------|--------|------|------|
-| **总活动量** | 25 | **35** | +40% | 📈 +10 |
+| **总活动量** | 25 | **36** | +44% | 📈 +11 |
 | Pull Request | 10 | 12 | +20% | 📈 +2 |
 | Issue | 0 | 1 | 🆕 新增 | 📈 +1 |
-| Commit | 15 | 22 | +47% | 📈 +7 |
+| Commit | 15 | 23 | +53% | 📈 +8 |
 
-- 🆕 **新增活跃仓库**：`CN-ComplianceCow/etcd`, `Prasanth595/etcd`, `SoujanyaPonnapalli/Metronome`, `alihassam-01/etcd`, `ambaxter/etcd`, `apecloud/kubeblocks-addons`, `chromium-full-mirror/external_github.com_coreos_etcd`, `etcd-io/etcd`, `kubeservice-stack/kubservice-charts`, `kubeservice-stack/lxcfs-webhook`, `prabhawti/etcd`, `sg-evals/etcd--d89978e8`, `sunyaojing/etcd`
+- 🆕 **新增活跃仓库**：`CN-ComplianceCow/etcd`, `Prasanth595/etcd`, `SoujanyaPonnapalli/Metronome`, `alihassam-01/etcd`, `ambaxter/etcd`, `apecloud/kubeblocks-addons`, `chromium-full-mirror/external_github.com_coreos_etcd`, `etcd-io/etcd`, `kubeservice-stack/kubservice-charts`, `kubeservice-stack/lxcfs-webhook`, `prabhawti/etcd`, `sg-evals/etcd--d89978e8`, `solution156/kubeblocks-addons`, `sunyaojing/etcd`
 - ❌ **不再活跃的仓库**：`brianlallen/bytebase`, `bwplotka/mdox`, `bytebase/bytebase`, `kagent-dev/kagent`, `weedgit/bytebase`
 - 🔄 **工作重心转移**：从 **kubernetes-sigs** 转向 **prometheus-operator**
 
@@ -71,10 +72,10 @@ sunyaojing                     █                    3%
 
 | 指标 | 数量 | 说明 |
 |------|------|------|
-| 📊 **总活动** | **35** | PR + Issue + Commit |
+| 📊 **总活动** | **36** | PR + Issue + Commit |
 | 📝 **Pull Request** | 12 | 已合并 12，开放 0 |
 | 📋 **Issue** | 1 | 创建 Issue |
-| 💻 **Commit** | 22 | 代码提交 |
+| 💻 **Commit** | 23 | 代码提交 |
 
 ---
 
@@ -84,14 +85,14 @@ sunyaojing                     █                    3%
 |------|--------|--------|----------|
 | 2025-09-15（一） | 1 | █░░░░ | PR #2024 (apecloud/kubeblocks-addons) |
 | 2025-09-16（二） | 0 | ░░░░░ | — |
-| 2025-09-17（三） | 1 | █░░░░ | apecloud/kubeblocks-addons: feat: Add support etcd |
-| **2025-09-18（四）** | **14** | ██████████████ | 14 项活动（SoujanyaPonnapalli/Metronome, sg-evals/etcd--d89978e8, etcd-io/etcd） |
+| 2025-09-17（三） | 2 | ██░░░ | solution156/kubeblocks-addons: feat: Add support e; apecloud/kubeblocks-addons: feat: Add support etcd |
+| **2025-09-18（四）** | **14** | ██████████████ | 14 项活动（etcd-io/etcd), sg-evals/etcd--d89978e8, prabhawti/etcd） |
 | 2025-09-19（五） | 0 | ░░░░░ | — |
 | 2025-09-20（六） | 0 | ░░░░░ | — |
 | 2025-09-21（日） | 0 | ░░░░░ | — |
 | 2025-09-22（一） | 0 | ░░░░░ | — |
-| **2025-09-23（二）** | **10** | ██████████ | 10 项活动（prometheus-operator/prometheus-operator, kubeservice-stack/kubservice-charts, kubeservice-stack/lxcfs-webhook） |
-| **2025-09-24（三）** | **7** | ███████ | 7 项活动（jacobsee/usr-kubernetes-sigs-controller-tools, kubernetes-sigs/controller-tools, kubernetes-sigs/controller-tools)） |
+| **2025-09-23（二）** | **10** | ██████████ | 10 项活动（kubeservice-stack/kubservice-charts, kubeservice-stack/lxcfs-webhook, kubeservice-stack/kubservice-charts)） |
+| **2025-09-24（三）** | **7** | ███████ | 7 项活动（prometheus-operator/prometheus-operator, prometheus-operator/prometheus-operator), kubernetes-sigs/controller-tools） |
 | 2025-09-25（四） | 1 | █░░░░ | prometheus-operator/prometheus-operator: chore: Up |
 | 2025-09-26（五） | 1 | █░░░░ | prometheus-operator/prometheus-operator: chore: ch |
 | 2025-09-27（六） | 0 | ░░░░░ | — |
@@ -107,21 +108,22 @@ sunyaojing                     █                    3%
 
 | 组织 | 活动数 | 占比 | 核心仓库 | 贡献类型 |
 |------|--------|------|----------|----------|
-| **prometheus-operator** | 10 | 28.6% | prometheus-operator/prometheus-operator(10) | PR, Push |
-| **kubeservice-stack** | 8 | 22.9% | kubeservice-stack/kubservice-charts(4), kubeservice-stack/lxcfs-webhook(4) | Issue, PR, Push |
-| kubernetes-sigs | 3 | 8.6% | kubernetes-sigs/controller-tools(2), kubernetes-sigs/controller-runtime(1) | PR, Push |
-| etcd-io | 2 | 5.7% | etcd-io/etcd(2) | PR, Push |
-| apecloud | 2 | 5.7% | apecloud/kubeblocks-addons(2) | PR, Push |
-| ambaxter | 1 | 2.9% | ambaxter/etcd(1) | Push |
-| SoujanyaPonnapalli | 1 | 2.9% | SoujanyaPonnapalli/Metronome(1) | Push |
-| chromium-full-mirror | 1 | 2.9% | chromium-full-mirror/external_github.com_coreos_etcd(1) | Push |
-| jacobsee | 1 | 2.9% | jacobsee/usr-kubernetes-sigs-controller-tools(1) | Push |
-| Prasanth595 | 1 | 2.9% | Prasanth595/etcd(1) | Push |
-| sg-evals | 1 | 2.9% | sg-evals/etcd--d89978e8(1) | Push |
-| alihassam-01 | 1 | 2.9% | alihassam-01/etcd(1) | Push |
-| CN-ComplianceCow | 1 | 2.9% | CN-ComplianceCow/etcd(1) | Push |
-| prabhawti | 1 | 2.9% | prabhawti/etcd(1) | Push |
-| sunyaojing | 1 | 2.9% | sunyaojing/etcd(1) | Push |
+| **prometheus-operator** | 10 | 27.8% | prometheus-operator/prometheus-operator(10) | PR, Push |
+| **kubeservice-stack** | 8 | 22.2% | kubeservice-stack/kubservice-charts(4), kubeservice-stack/lxcfs-webhook(4) | Issue, PR, Push |
+| kubernetes-sigs | 3 | 8.3% | kubernetes-sigs/controller-tools(2), kubernetes-sigs/controller-runtime(1) | PR, Push |
+| etcd-io | 2 | 5.6% | etcd-io/etcd(2) | PR, Push |
+| apecloud | 2 | 5.6% | apecloud/kubeblocks-addons(2) | PR, Push |
+| solution156 | 1 | 2.8% | solution156/kubeblocks-addons(1) | Push |
+| ambaxter | 1 | 2.8% | ambaxter/etcd(1) | Push |
+| SoujanyaPonnapalli | 1 | 2.8% | SoujanyaPonnapalli/Metronome(1) | Push |
+| chromium-full-mirror | 1 | 2.8% | chromium-full-mirror/external_github.com_coreos_etcd(1) | Push |
+| jacobsee | 1 | 2.8% | jacobsee/usr-kubernetes-sigs-controller-tools(1) | Push |
+| Prasanth595 | 1 | 2.8% | Prasanth595/etcd(1) | Push |
+| sg-evals | 1 | 2.8% | sg-evals/etcd--d89978e8(1) | Push |
+| alihassam-01 | 1 | 2.8% | alihassam-01/etcd(1) | Push |
+| CN-ComplianceCow | 1 | 2.8% | CN-ComplianceCow/etcd(1) | Push |
+| prabhawti | 1 | 2.8% | prabhawti/etcd(1) | Push |
+| sunyaojing | 1 | 2.8% | sunyaojing/etcd(1) | Push |
 
 ### 4.2 仓库详细 Top 10
 
@@ -134,9 +136,9 @@ sunyaojing                     █                    3%
 | 5 | **etcd-io/etcd** | 2 | 1 | 0 | 1 | PR #20686: chore: Add CA csr expiry; Commit: Update ca-csr.json |
 | 6 | **apecloud/kubeblocks-addons** | 2 | 1 | 0 | 1 | PR #2024: feat: Add support etcd podAntiAffinity; Commit: feat: Add support etcd podAntiAffinity (#2 |
 | 7 | **kubernetes-sigs/controller-runtime** | 1 | 1 | 0 | 0 | PR #3323: 🌱chore: Update golangci-lint version to  |
-| 8 | **ambaxter/etcd** | 1 | 0 | 0 | 1 | Commit: Update ca-csr.json |
-| 9 | **SoujanyaPonnapalli/Metronome** | 1 | 0 | 0 | 1 | Commit: Update ca-csr.json |
-| 10 | **chromium-full-mirror/external_github.com_coreos_etcd** | 1 | 0 | 0 | 1 | Commit: Update ca-csr.json |
+| 8 | **solution156/kubeblocks-addons** | 1 | 0 | 0 | 1 | Commit: feat: Add support etcd podAntiAffinity (#2 |
+| 9 | **ambaxter/etcd** | 1 | 0 | 0 | 1 | Commit: Update ca-csr.json |
+| 10 | **SoujanyaPonnapalli/Metronome** | 1 | 0 | 0 | 1 | Commit: Update ca-csr.json |
 
 ---
 
@@ -233,6 +235,7 @@ sunyaojing                     █                    3%
 | prometheus-operator/prometheus-operator | 5 | 2025-09-26 | chore: change the `record` api to the new `events`; chore: Update golangci-lint version to v2.5.0 (#79; feat: update probe status subresource on Prometheu |
 | kubeservice-stack/lxcfs-webhook | 2 | 2025-09-23 | update (#43); Update README.md |
 | kubeservice-stack/kubservice-charts | 2 | 2025-09-23 | [kubeservice-lxcfs-webhook] update code by gemini ; [kubeservice-lxcfs-webhook] fix script mount -o bi |
+| solution156/kubeblocks-addons | 1 | 2025-09-17 | feat: Add support etcd podAntiAffinity (#2024) |
 | ambaxter/etcd | 1 | 2025-09-18 | Update ca-csr.json |
 | SoujanyaPonnapalli/Metronome | 1 | 2025-09-18 | Update ca-csr.json |
 | kubernetes-sigs/controller-tools | 1 | 2025-09-24 | update golangci-lint to v2.5.0 |
@@ -265,4 +268,4 @@ sunyaojing                     █                    3%
 
 ---
 
-*报告生成时间：2026-11-30 | 数据来源：GitHub Search API, Events API*
+*报告生成时间：2026-12-07 | 数据来源：GitHub Search API, Events API*

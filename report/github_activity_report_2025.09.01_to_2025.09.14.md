@@ -48,13 +48,13 @@ brianlallen                    █                    4%
 
 | 指标 | 上双周 | 本双周 | 变化 | 趋势 |
 |------|--------|--------|------|------|
-| **总活动量** | 24 | **25** | +4% | 📈 +1 |
+| **总活动量** | 26 | **25** | -4% | 📉 -1 |
 | Pull Request | 6 | 10 | +67% | 📈 +4 |
 | Issue | 2 | 0 | -100% | 📉 -2 |
-| Commit | 16 | 15 | -6% | 📉 -1 |
+| Commit | 18 | 15 | -17% | 📉 -3 |
 
 - 🆕 **新增活跃仓库**：`bwplotka/mdox`, `jacobsee/usr-kubernetes-sigs-controller-tools`, `kagent-dev/kagent`, `kubernetes-sigs/controller-runtime`, `kubernetes-sigs/controller-tools`
-- ❌ **不再活跃的仓库**：`apache/dubbo-go`, `bytebase/clabot-config`, `dongjiang1989/dubbo-go-server`, `jimmidyson/kcp-cluster-api`, `kagent-dev/community`, `kaicontext/replay-cluster-api-1`, `kubernetes-sigs/cluster-api`
+- ❌ **不再活跃的仓库**：`Caiovsk10/testeclone`, `apache/dubbo-go`, `bytebase/clabot-config`, `dongjiang1989/dubbo-go-server`, `jimmidyson/kcp-cluster-api`, `kagent-dev/community`, `kaicontext/replay-cluster-api-690s9t`, `kaicontext/replay-cluster-api-oyyhgh`, `kubernetes-sigs/cluster-api`
 - 🔄 **工作重心转移**：从 **dongjiang1989** 转向 **kubernetes-sigs**
 
 ---
@@ -76,7 +76,7 @@ brianlallen                    █                    4%
 |------|--------|--------|----------|
 | 2025-09-01（一） | 0 | ░░░░░ | — |
 | 2025-09-02（二） | 0 | ░░░░░ | — |
-| **2025-09-03（三）** | **5** | █████ | 5 项活动（prometheus-operator/prometheus-operator), kagent-dev/kagent), prometheus-operator/prometheus-operator） |
+| **2025-09-03（三）** | **5** | █████ | 5 项活动（kagent-dev/kagent), prometheus-operator/prometheus-operator), prometheus-operator/prometheus-operator） |
 | 2025-09-04（四） | 0 | ░░░░░ | — |
 | 2025-09-05（五） | 0 | ░░░░░ | — |
 | 2025-09-06（六） | 0 | ░░░░░ | — |
@@ -84,8 +84,8 @@ brianlallen                    █                    4%
 | 2025-09-08（一） | 0 | ░░░░░ | — |
 | 2025-09-09（二） | 3 | ███░░ | PR #7892 (prometheus-operator/prometheus-operator); bwplotka/mdox: fix http2: timeout awaiting respons; prometheus-operator/prometheus-operator: update co |
 | 2025-09-10（三） | 0 | ░░░░░ | — |
-| **2025-09-11（四）** | **9** | █████████ | 9 项活动（jacobsee/usr-kubernetes-sigs-controller-tools, kubernetes-sigs/controller-tools), bytebase/bytebase)） |
-| **2025-09-12（五）** | **8** | ████████ | 8 项活动（weedgit/bytebase, jacobsee/usr-kubernetes-sigs-controller-tools, brianlallen/bytebase） |
+| **2025-09-11（四）** | **9** | █████████ | 9 项活动（bytebase/bytebase), jacobsee/usr-kubernetes-sigs-controller-tools, kubernetes-sigs/controller-tools） |
+| **2025-09-12（五）** | **8** | ████████ | 8 项活动（weedgit/bytebase, brianlallen/bytebase, kubernetes-sigs/controller-runtime） |
 | 2025-09-13（六） | 0 | ░░░░░ | — |
 | 2025-09-14（日） | 0 | ░░░░░ | — |
 
@@ -235,4 +235,4 @@ brianlallen                    █                    4%
 
 ---
 
-*报告生成时间：2026-11-30 | 数据来源：GitHub Search API, Events API*
+*报告生成时间：2026-12-07 | 数据来源：GitHub Search API, Events API*

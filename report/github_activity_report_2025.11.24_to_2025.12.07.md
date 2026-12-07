@@ -101,11 +101,11 @@ guilhermerossoni7-commits      █                    2%
 | 2025-11-28（五） | 0 | ░░░░░ | — |
 | 2025-11-29（六） | 0 | ░░░░░ | — |
 | 2025-11-30（日） | 0 | ░░░░░ | — |
-| **2025-12-01（一）** | **5** | █████ | 5 项活动（kubernetes-sigs/controller-tools), kubernetes-sigs/controller-tools, dongjiang1989/dongjiang1989） |
+| **2025-12-01（一）** | **5** | █████ | 5 项活动（kubernetes-sigs/controller-tools), dongjiang1989/dongjiang1989, kubernetes-sigs/controller-tools） |
 | 2025-12-02（二） | 0 | ░░░░░ | — |
 | 2025-12-03（三） | 1 | █░░░░ | PR #17640 (prometheus/prometheus) |
-| **2025-12-04（四）** | **14** | ██████████████ | 14 项活动（kagent-dev/kagent), kagent-dev/kagent, dongjiang1989/dongjiang1989） |
-| **2025-12-05（五）** | **19** | ███████████████████ | 19 项活动（rajendra-k10200/prometheus, niksingla/finding-dory-prometheus-typed-label-sorting, Sanjaykumar2-creator/aispm-test-33） |
+| **2025-12-04（四）** | **14** | ██████████████ | 14 项活动（pukacho/kagent, kagent-dev/kagent), dongjiang1989/dongjiang1989） |
+| **2025-12-05（五）** | **19** | ███████████████████ | 19 项活动（rajendra-k10200/prometheus, shawnlinator/beryl-seal, demogxp-mig/prometheus） |
 | 2025-12-06（六） | 0 | ░░░░░ | — |
 | 2025-12-07（日） | 0 | ░░░░░ | — |
 
@@ -292,4 +292,4 @@ guilhermerossoni7-commits      █                    2%
 
 ---
 
-*报告生成时间：2026-11-30 | 数据来源：GitHub Search API, Events API*
+*报告生成时间：2026-12-07 | 数据来源：GitHub Search API, Events API*

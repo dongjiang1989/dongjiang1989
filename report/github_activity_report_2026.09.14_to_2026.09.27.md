@@ -66,13 +66,13 @@ prabhawti                      █                    2%
 
 | 指标 | 上双周 | 本双周 | 变化 | 趋势 |
 |------|--------|--------|------|------|
-| **总活动量** | 126 | **59** | -53% | 📉 -67 |
+| **总活动量** | 127 | **59** | -54% | 📉 -68 |
 | Pull Request | 34 | 29 | -15% | 📉 -5 |
 | Issue | 19 | 3 | -84% | 📉 -16 |
-| Commit | 73 | 27 | -63% | 📉 -46 |
+| Commit | 74 | 27 | -64% | 📉 -47 |
 
 - 🆕 **新增活跃仓库**：`Aikido-pentest-benchmarks/istio`, `NVIDIA/pyxis`, `SlinkyProject/slurm-operator`, `a-ghorbani/pocketpal-device-rules`, `a2aproject/A2A`, `a2aproject/a2a-go`, `anomalyco/models.dev`, `dongjiang1989/ospolandscape`, `iflytek/.github`, `istio/istio`, `kubernetes-sigs/kube-api-linter`, `openshift-service-mesh/istio`, `prabhawti/istio`, `prometheus-operator/website`, `prometheus/exporter-toolkit`, `pytorch/executorch`, `theagentrouter/agent-router`, `todogroup/ospolandscape`
-- ❌ **不再活跃的仓库**：`BRIDGE-ALLAH/MW-GATEWAY`, `BallParkBanter/pocketpal-bray`, `CodeLinaro-mirror/yocto-mirrors_github_prometheus_common`, `FeAlias/IAMathTutor`, `Kanhaiyamisra/PocketPal`, `PC267/pocketpal-ai`, `XHToken/Spark-plugin`, `a-ghorbani/pocketpal-ai`, `chromium-full-mirror/external_github.com_prometheus_common`, `danylomaiberov-max/pocket-pal-fork`, `jacobsee/usr-kubernetes-sigs-controller-tools`, `johan-sellstrom/agentgateway`, `joshuajimenezw-spec/UCVAG`, `joshuajimenezw-spec/UCVAG-IA`, `kubernetes-sigs/controller-runtime`, `kubernetes-sigs/controller-tools`, `kubernetes-sigs/external-dns`, `kubernetes-sigs/kubebuilder`, `linarezwilyer2-boop/UCVAG-1.1`, `mybigday/llama.rn`, `niewan2012-eng/pocketpal-ai-mod`, `ollama/ollama`, `prometheus-operator/community`, `prometheus/alertmanager`, `prometheus/common`, `prometheus/node_exporter`, `prometheus/sigv4`, `rdatguacharo-hue/UCVAG`, `realizer-1966/pocketpal-ai`, `reehazshrestha/PoketPals-AI`, `sciancimedia/mi-ia-voz`, `shawnlinator/indigo-zebu`, `skullrex0987-ctrl/pocketpal-ai-mali`, `srecloud20/nodeexporter`, `techphonever/Agentfreshia`, `velmurugan61682-ai/ai-brain`, `vllm-project/aibrix`, `yumaitau/magpie-gateway`
+- ❌ **不再活跃的仓库**：`BRIDGE-ALLAH/MW-GATEWAY`, `BallParkBanter/pocketpal-bray`, `CodeLinaro-mirror/yocto-mirrors_github_prometheus_common`, `FeAlias/IAMathTutor`, `Kanhaiyamisra/PocketPal`, `PC267/pocketpal-ai`, `XHToken/Spark-plugin`, `a-ghorbani/pocketpal-ai`, `chromium-full-mirror/external_github.com_prometheus_common`, `danylomaiberov-max/pocket-pal-fork`, `jacobsee/usr-kubernetes-sigs-controller-tools`, `johan-sellstrom/agentgateway`, `joshuajimenezw-spec/UCVAG`, `joshuajimenezw-spec/UCVAG-IA`, `kubernetes-sigs/controller-runtime`, `kubernetes-sigs/controller-tools`, `kubernetes-sigs/external-dns`, `kubernetes-sigs/kubebuilder`, `linarezwilyer2-boop/UCVAG-1.1`, `longtime04/pocketpal-ai`, `mybigday/llama.rn`, `niewan2012-eng/pocketpal-ai-mod`, `ollama/ollama`, `prometheus-operator/community`, `prometheus/alertmanager`, `prometheus/common`, `prometheus/node_exporter`, `prometheus/sigv4`, `rdatguacharo-hue/UCVAG`, `realizer-1966/pocketpal-ai`, `reehazshrestha/PoketPals-AI`, `sciancimedia/mi-ia-voz`, `shawnlinator/indigo-zebu`, `skullrex0987-ctrl/pocketpal-ai-mali`, `srecloud20/nodeexporter`, `techphonever/Agentfreshia`, `velmurugan61682-ai/ai-brain`, `vllm-project/aibrix`, `yumaitau/magpie-gateway`
 - 🔄 **工作重心转移**：从 **e2bgateway** 转向 **iflytek**
 
 ---
@@ -92,20 +92,20 @@ prabhawti                      █                    2%
 
 | 日期 | 活动数 | 活跃度 | 主要工作 |
 |------|--------|--------|----------|
-| **2026-09-14（一）** | **7** | ███████ | 7 项活动（iflytek/.github, dongjiang1989/ospolandscape), iflytek/website） |
+| **2026-09-14（一）** | **7** | ███████ | 7 项活动（dongjiang1989/ospolandscape), iflytek/website, todogroup/ospolandscape)） |
 | 2026-09-15（二） | 4 | ████░ | 4 项活动（iflytek/website, iflytek/website)） |
 | 2026-09-16（三） | 3 | ███░░ | PR #1661 (kubernetes-sigs/agent-sandbox); PR #22865 (pytorch/executorch); XHToken/Spark-X2.6: Add release notes for Spark-X2 |
 | 2026-09-17（四） | 2 | ██░░░ | PR #262 (kubernetes-sigs/kube-api-linter); Issue #261 |
-| **2026-09-18（五）** | **11** | ███████████ | 11 项活动（theagentrouter/agent-router), prometheus-operator/prometheus-operator, kubernetes-sigs/agent-sandbox） |
+| **2026-09-18（五）** | **11** | ███████████ | 11 项活动（prometheus-operator/website, XHToken/Spark-X2.6, e7t1s2n9yo/kubernetes-sigs__agent-sandbox.82d410ef） |
 | 2026-09-19（六） | 2 | ██░░░ | e7t1s2n9yo/kubernetes-sigs__agent-sandbox.82d410ef; kubernetes-sigs/agent-sandbox: fix(go-sdk): remove |
-| **2026-09-20（日）** | **5** | █████ | 5 项活动（prometheus-operator/prometheus-operator), a2aproject/a2a-go), theagentrouter/agent-router)） |
+| **2026-09-20（日）** | **5** | █████ | 5 项活动（a2aproject/a2a-go), prometheus-operator/prometheus-operator), XHToken/Spark-X2.6） |
 | 2026-09-21（一） | 0 | ░░░░░ | — |
 | 2026-09-22（二） | 3 | ███░░ | PR #7 (a-ghorbani/pocketpal-device-rules); Issue #54; e2bgateway/e2bgateway: feat: envd data plane refac |
-| **2026-09-23（三）** | **5** | █████ | 5 项活动（dongjiang1989/dongjiang1989, istio/istio), a2aproject/a2a-go） |
-| **2026-09-24（四）** | **8** | ████████ | 8 项活动（iflytek/website, iflytek/website), Aikido-pentest-benchmarks/istio） |
+| **2026-09-23（三）** | **5** | █████ | 5 项活动（dongjiang1989/dongjiang1989, istio/istio), prometheus-operator/prometheus-operator)） |
+| **2026-09-24（四）** | **8** | ████████ | 8 项活动（todogroup/ospolandscape, openshift-service-mesh/istio, iflytek/website） |
 | 2026-09-25（五） | 0 | ░░░░░ | — |
 | 2026-09-26（六） | 0 | ░░░░░ | — |
-| **2026-09-27（日）** | **9** | █████████ | 9 项活动（prometheus/exporter-toolkit), prometheus/prometheus), prometheus/prometheus） |
+| **2026-09-27（日）** | **9** | █████████ | 9 项活动（shawnlinator/beryl-seal, SlinkyProject/slurm-operator), prometheus/prometheus)） |
 
 > **活跃高峰**：2026-09-18（11 次活动）为最高峰。
 
@@ -313,4 +313,4 @@ prabhawti                      █                    2%
 
 ---
 
-*报告生成时间：2026-11-30 | 数据来源：GitHub Search API, Events API*
+*报告生成时间：2026-12-07 | 数据来源：GitHub Search API, Events API*
