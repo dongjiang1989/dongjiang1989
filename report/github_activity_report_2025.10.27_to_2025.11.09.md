@@ -5,7 +5,7 @@
 > **身份**：Baidu && Alibaba && DiDi && Huawei | Beijing
 > **简介**：I like share！
 @prometheus & @agentgateway & @kubernetes-sigs team member. @ai-dynamo contributor
-> **公开仓库数**：270 | **Followers**：107 | **Following**：43
+> **公开仓库数**：270 | **Followers**：108 | **Following**：33
 
 ---
 
@@ -15,30 +15,31 @@
 
 | 维度 | 数值 |
 |------|------|
-| 涉及组织数 | **5** 个 |
-| 涉及仓库数 | **6** 个 |
+| 涉及组织数 | **6** 个 |
+| 涉及仓库数 | **8** 个 |
 | Pull Request 数 | **8** 个（已合并 7，开放 1） |
 | Issue 数 | **0** 个 |
-| Commit 数 | **11** 次 |
-| 总活动量 | **19** |
+| Commit 数 | **17** 次 |
+| 总活动量 | **25** |
 
 ### 🎯 工作重心分布
 
 ```
-prometheus-operator            ███████              37%
-kubernetes-sigs                ███████              37%
-jacobsee                       ███                  16%
-loggie-io                      █                    5%
-ahmetb                         █                    5%
+prometheus-operator            █████                28%
+kubernetes-sigs                █████                28%
+kaicontext-lab                 ████                 24%
+jacobsee                       ██                   12%
+loggie-io                      █                    4%
+ahmetb                         █                    4%
 ```
 
 ### 💡 核心总结
 
-1. **prometheus-operator** 是最大贡献方向（37%），涉及 1 个仓库，共 7 次活动。
+1. **prometheus-operator** 是最大贡献方向（28%），涉及 1 个仓库，共 7 次活动。
 2. 共 **7** 个 PR 已合并，覆盖 3 个仓库。
 3. **1** 个 PR 仍在开放/Review 中。
-4. 活跃高峰出现在 **2025-10-30**（5 次活动），展现了高强度的工作节奏。
-5. 在 5 个仓库提交了 **11** 次代码。
+4. 活跃高峰出现在 **2025-11-03**（7 次活动），展现了高强度的工作节奏。
+5. 在 7 个仓库提交了 **17** 次代码。
 
 ### 📊 与上一个双周对比
 
@@ -46,10 +47,10 @@ ahmetb                         █                    5%
 
 | 指标 | 上双周 | 本双周 | 变化 | 趋势 |
 |------|--------|--------|------|------|
-| **总活动量** | 10 | **19** | +90% | 📈 +9 |
+| **总活动量** | 16 | **25** | +56% | 📈 +9 |
 | Pull Request | 5 | 8 | +60% | 📈 +3 |
 | Issue | 0 | 0 | N/A | ➡️ 持平 |
-| Commit | 5 | 11 | +120% | 📈 +6 |
+| Commit | 11 | 17 | +55% | 📈 +6 |
 
 - 🆕 **新增活跃仓库**：`ahmetb/gen-crd-api-reference-docs`, `jacobsee/usr-kubernetes-sigs-controller-tools`, `kubernetes-sigs/controller-runtime`, `kubernetes-sigs/controller-tools`, `loggie-io/loggie`
 - ❌ **不再活跃的仓库**：`kubeservice-stack/kubservice-charts`, `kubeservice-stack/lxcfs-webhook`
@@ -61,10 +62,10 @@ ahmetb                         █                    5%
 
 | 指标 | 数量 | 说明 |
 |------|------|------|
-| 📊 **总活动** | **19** | PR + Issue + Commit |
+| 📊 **总活动** | **25** | PR + Issue + Commit |
 | 📝 **Pull Request** | 8 | 已合并 7，开放 1 |
 | 📋 **Issue** | 0 | 创建 Issue |
-| 💻 **Commit** | 11 | 代码提交 |
+| 💻 **Commit** | 17 | 代码提交 |
 
 ---
 
@@ -79,15 +80,15 @@ ahmetb                         █                    5%
 | 2025-10-31（五） | 4 | ████░ | 4 项活动（kubernetes-sigs/controller-runtime), prometheus-operator/prometheus-operator), kubernetes-sigs/controller-runtime） |
 | 2025-11-01（六） | 0 | ░░░░░ | — |
 | 2025-11-02（日） | 2 | ██░░░ | kubernetes-sigs/controller-tools: Merge branch 'ma; jacobsee/usr-kubernetes-sigs-controller-tools: Mer |
-| 2025-11-03（一） | 3 | ███░░ | PR #8065 (prometheus-operator/prometheus-operator); prometheus-operator/prometheus-operator: Merge pul; prometheus-operator/prometheus-operator: update pr |
-| 2025-11-04（二） | 2 | ██░░░ | PR #8070 (prometheus-operator/prometheus-operator); prometheus-operator/prometheus-operator: change so |
+| **2025-11-03（一）** | **7** | ███████ | 7 项活动（kaicontext-lab/replay-prometheus-operator-0y1j6b, prometheus-operator/prometheus-operator), prometheus-operator/prometheus-operator） |
+| 2025-11-04（二） | 4 | ████░ | 4 项活动（kaicontext-lab/replay-prometheus-operator-0y1j6b, prometheus-operator/prometheus-operator), prometheus-operator/prometheus-operator） |
 | 2025-11-05（三） | 0 | ░░░░░ | — |
 | 2025-11-06（四） | 0 | ░░░░░ | — |
 | 2025-11-07（五） | 0 | ░░░░░ | — |
 | 2025-11-08（六） | 1 | █░░░░ | PR #703 (loggie-io/loggie) |
 | 2025-11-09（日） | 0 | ░░░░░ | — |
 
-> **活跃高峰**：2025-10-30（5 次活动）为最高峰。
+> **活跃高峰**：2025-11-03（7 次活动）为最高峰。
 
 ---
 
@@ -97,11 +98,12 @@ ahmetb                         █                    5%
 
 | 组织 | 活动数 | 占比 | 核心仓库 | 贡献类型 |
 |------|--------|------|----------|----------|
-| **prometheus-operator** | 7 | 36.8% | prometheus-operator/prometheus-operator(7) | PR, Push |
-| **kubernetes-sigs** | 7 | 36.8% | kubernetes-sigs/controller-runtime(4), kubernetes-sigs/controller-tools(3) | PR, Push |
-| jacobsee | 3 | 15.8% | jacobsee/usr-kubernetes-sigs-controller-tools(3) | Push |
-| loggie-io | 1 | 5.3% | loggie-io/loggie(1) | PR |
-| ahmetb | 1 | 5.3% | ahmetb/gen-crd-api-reference-docs(1) | Push |
+| **prometheus-operator** | 7 | 28.0% | prometheus-operator/prometheus-operator(7) | PR, Push |
+| **kubernetes-sigs** | 7 | 28.0% | kubernetes-sigs/controller-runtime(4), kubernetes-sigs/controller-tools(3) | PR, Push |
+| **kaicontext-lab** | 6 | 24.0% | kaicontext-lab/replay-prometheus-operator-0y1j6b(3), kaicontext-lab/replay-prometheus-operator-dwi1in(3) | Push |
+| jacobsee | 3 | 12.0% | jacobsee/usr-kubernetes-sigs-controller-tools(3) | Push |
+| loggie-io | 1 | 4.0% | loggie-io/loggie(1) | PR |
+| ahmetb | 1 | 4.0% | ahmetb/gen-crd-api-reference-docs(1) | Push |
 
 ### 4.2 仓库详细 Top 10
 
@@ -110,9 +112,11 @@ ahmetb                         █                    5%
 | 1 | **prometheus-operator/prometheus-operator** | 7 | 4 | 0 | 3 | PR #8070: chore: Change sort to slices package; PR #8065: chore: Update prometheus version to v3.7; PR #8063: chore: Update golangci-lint version to v |
 | 2 | **kubernetes-sigs/controller-runtime** | 4 | 2 | 0 | 2 | PR #3374: 🌱 Add depguard golangci-linter for forbi; PR #3370: 🌱chore: Change `sort` to `slices` packag; Commit: add golangci lint rule |
 | 3 | **kubernetes-sigs/controller-tools** | 3 | 1 | 0 | 2 | PR #1299: 🌱Change sort to slices package; Commit: Merge branch 'main' into slices-pkg; Commit: Change sort to slices package |
-| 4 | **jacobsee/usr-kubernetes-sigs-controller-tools** | 3 | 0 | 0 | 3 | Commit: UPSTREAM: 1299: Change sort to slices pack; Commit: Merge branch 'main' into slices-pkg; Commit: Change sort to slices package |
-| 5 | **loggie-io/loggie** | 1 | 1 | 0 | 0 | PR #703: Fix: concurrent map iteration and map wri |
-| 6 | **ahmetb/gen-crd-api-reference-docs** | 1 | 0 | 0 | 1 | Commit: fix unsupported type (#109) |
+| 4 | **kaicontext-lab/replay-prometheus-operator-0y1j6b** | 3 | 0 | 0 | 3 | Commit: change sort to slices package; Commit: Merge pull request #8063 from kubeservice-; Commit: update promtheus version |
+| 5 | **jacobsee/usr-kubernetes-sigs-controller-tools** | 3 | 0 | 0 | 3 | Commit: UPSTREAM: 1299: Change sort to slices pack; Commit: Merge branch 'main' into slices-pkg; Commit: Change sort to slices package |
+| 6 | **kaicontext-lab/replay-prometheus-operator-dwi1in** | 3 | 0 | 0 | 3 | Commit: change sort to slices package; Commit: Merge pull request #8063 from kubeservice-; Commit: update promtheus version |
+| 7 | **loggie-io/loggie** | 1 | 1 | 0 | 0 | PR #703: Fix: concurrent map iteration and map wri |
+| 8 | **ahmetb/gen-crd-api-reference-docs** | 1 | 0 | 0 | 1 | Commit: fix unsupported type (#109) |
 
 ---
 
@@ -176,6 +180,14 @@ ahmetb                         █                    5%
   - Commit: Merge branch 'main' into slices-pkg
   - Commit: Change sort to slices package
 
+### kaicontext-lab/replay-prometheus-operator-0y1j6b（3 次活动）
+
+- **Commit**: 3 次
+- **主要工作**:
+  - Commit: change sort to slices package
+  - Commit: Merge pull request #8063 from kubeservice-stack/add-golangci
+  - Commit: update promtheus version
+
 ### jacobsee/usr-kubernetes-sigs-controller-tools（3 次活动）
 
 - **Commit**: 3 次
@@ -184,12 +196,6 @@ ahmetb                         █                    5%
   - Commit: Merge branch 'main' into slices-pkg
   - Commit: Change sort to slices package
 
-### loggie-io/loggie（1 次活动）
-
-- **PR**: 1 个
-- **主要工作**:
-  - PR #703: Fix: concurrent map iteration and map write in runtime packa
-
 
 ---
 
@@ -197,8 +203,10 @@ ahmetb                         █                    5%
 
 | 仓库 | Commit数 | 最新提交 | 主要变更 |
 |------|---------|---------|---------|
+| kaicontext-lab/replay-prometheus-operator-0y1j6b | 3 | 2025-11-04 | change sort to slices package; Merge pull request #8063 from kubeservice-stack/ad; update promtheus version |
 | jacobsee/usr-kubernetes-sigs-controller-tools | 3 | 2025-10-30 | UPSTREAM: 1299: Change sort to slices package; Merge branch 'main' into slices-pkg; Change sort to slices package |
 | prometheus-operator/prometheus-operator | 3 | 2025-11-04 | change sort to slices package; Merge pull request #8063 from kubeservice-stack/ad; update promtheus version |
+| kaicontext-lab/replay-prometheus-operator-dwi1in | 3 | 2025-11-04 | change sort to slices package; Merge pull request #8063 from kubeservice-stack/ad; update promtheus version |
 | kubernetes-sigs/controller-tools | 2 | 2025-11-02 | Merge branch 'main' into slices-pkg; Change sort to slices package |
 | kubernetes-sigs/controller-runtime | 2 | 2025-10-31 | add golangci lint rule; change sort to slices package (#3370) |
 | ahmetb/gen-crd-api-reference-docs | 1 | 2025-10-29 | fix unsupported type (#109) |
@@ -219,4 +227,4 @@ ahmetb                         █                    5%
 
 ---
 
-*报告生成时间：2026-12-07 | 数据来源：GitHub Search API, Events API*
+*报告生成时间：2026-12-14 | 数据来源：GitHub Search API, Events API*

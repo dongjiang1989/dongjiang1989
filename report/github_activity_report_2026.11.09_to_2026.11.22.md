@@ -5,7 +5,7 @@
 > **身份**：Baidu && Alibaba && DiDi && Huawei | Beijing
 > **简介**：I like share！
 @prometheus & @agentgateway & @kubernetes-sigs team member. @ai-dynamo contributor
-> **公开仓库数**：270 | **Followers**：107 | **Following**：43
+> **公开仓库数**：270 | **Followers**：108 | **Following**：33
 
 ---
 
@@ -80,16 +80,16 @@ dongjiang1989                  █                    1%
 |------|--------|--------|----------|
 | 2026-11-09（一） | 4 | ████░ | 4 项活动（agentgateway/agentgateway), prometheus-operator/prometheus-operator） |
 | 2026-11-10（二） | 1 | █░░░░ | PR #2241 (kubernetes-sigs/agent-sandbox) |
-| **2026-11-11（三）** | **11** | ███████████ | 11 项活动（iflytek/Kernel_OpenSource, ai-dynamo/dynamo, kubernetes-sigs/agent-sandbox)） |
-| **2026-11-12（四）** | **10** | ██████████ | 10 项活动（iflytek/Kernel_OpenSource, e2bgateway/community, e2bgateway/e2bgateway)） |
-| **2026-11-13（五）** | **15** | ███████████████ | 15 项活动（e2bgateway/e2bgateway, kubernetes-sigs/agent-sandbox, e2bgateway/e2bgateway)） |
-| 2026-11-14（六） | 4 | ████░ | 4 项活动（kubernetes-sigs/controller-tools), agentgateway/agentgateway, e2bgateway/e2bgateway)） |
+| **2026-11-11（三）** | **11** | ███████████ | 11 项活动（prometheus-operator/prometheus-operator), goodfire-ai/dynamo-goodfire, prometheus-operator/website)） |
+| **2026-11-12（四）** | **10** | ██████████ | 10 项活动（iflytek/Kernel_OpenSource, e2bgateway/e2bgateway), e2bgateway/community） |
+| **2026-11-13（五）** | **15** | ███████████████ | 15 项活动（kubernetes-sigs/agent-sandbox, e2bgateway/e2bgateway, e2bgateway/e2bgateway)） |
+| 2026-11-14（六） | 4 | ████░ | 4 项活动（kubernetes-sigs/controller-tools), e2bgateway/e2bgateway, e2bgateway/e2bgateway)） |
 | 2026-11-15（日） | 0 | ░░░░░ | — |
-| **2026-11-16（一）** | **19** | ███████████████████ | 19 项活动（iflytek/website, dongjiang1989/dongjiang1989, e2bgateway/e2bgateway)） |
-| **2026-11-17（二）** | **8** | ████████ | 8 项活动（iflytek/website, e2bgateway/e2bgateway), kubernetes-sigs/agent-sandbox)） |
-| **2026-11-18（三）** | **27** | ████████████████████ | 27 项活动（e2bgateway/e2bgateway), kubernetes-sigs/agent-sandbox), agent-substrate/claude-managed-agents)） |
-| 2026-11-19（四） | 4 | ████░ | 4 项活动（e2bgateway/e2bgateway), e2bgateway/e2bgateway, kubernetes-sigs/controller-tools） |
-| **2026-11-20（五）** | **5** | █████ | 5 项活动（agentgateway/agentgateway, kubernetes-sigs/agent-sandbox, kubernetes-sigs/agent-sandbox)） |
+| **2026-11-16（一）** | **19** | ███████████████████ | 19 项活动（e2bgateway/e2bgateway, iflytek/website), agentgateway/agentgateway)） |
+| **2026-11-17（二）** | **8** | ████████ | 8 项活动（e2bgateway/e2bgateway, iflytek/website), e2bgateway/community） |
+| **2026-11-18（三）** | **27** | ████████████████████ | 27 项活动（e2bgateway/e2bgateway, kubernetes-sigs/agent-sandbox, e2bgateway/e2bgateway)） |
+| 2026-11-19（四） | 4 | ████░ | 4 项活动（e2bgateway/e2bgateway, e2bgateway/e2bgateway), kubernetes-sigs/controller-tools） |
+| **2026-11-20（五）** | **5** | █████ | 5 项活动（kubernetes-sigs/agent-sandbox, agentgateway/agentgateway, kubernetes-sigs/agent-sandbox)） |
 | 2026-11-21（六） | 1 | █░░░░ | prometheus-operator/prometheus-operator: feat: add |
 | 2026-11-22（日） | 2 | ██░░░ | PR #4512 (agentgateway/agentgateway); e2bgateway/e2bgateway: fix(api): persist template  |
 
@@ -264,8 +264,8 @@ dongjiang1989                  █                    1%
   - PR #146: release: v0.8.0
   - PR #144: feat(events): add AICon Beijing 2026 talk on AI-native agent
   - PR #143: security(deps): resolve Dependabot alerts for glob, minimatc
+  - Commit: release: v0.8.0 (#146)
   - Commit: security(deps): resolve Dependabot alerts for glob, minimatc
-  - Commit: feat(events): add AICon Beijing 2026 talk on AI-native agent
 
 ### e2bgateway/community（6 次活动）
 
@@ -287,7 +287,7 @@ dongjiang1989                  █                    1%
 | e2bgateway/e2bgateway | 19 | 2026-11-17 | feat(sessionstore): shared session store for horiz; chore(release): prepare v0.1.0-rc.1 (#99); fix(e2bcloud): rebuild existing template in Trigge |
 | e2bgateway/community | 6 | 2026-11-17 | Add contributor acknowledgment section to README; feat: add initial community content; ci: add markdown toc and spelling verification wor |
 | kubernetes-sigs/agent-sandbox | 4 | 2026-11-11 | fix(clients/ts): reject append combined with creat; feat(go-sdk): add Suspend, Resume, and IsSuspended; examples: add CI runner sandbox example (#2280) |
-| iflytek/website | 3 | 2026-11-16 | security(deps): resolve Dependabot alerts for glob; feat(events): add AICon Beijing 2026 talk on AI-na; release: v0.8.0 (#146) |
+| iflytek/website | 3 | 2026-11-17 | release: v0.8.0 (#146); security(deps): resolve Dependabot alerts for glob; feat(events): add AICon Beijing 2026 talk on AI-na |
 | iflytek/Kernel_OpenSource | 3 | 2026-11-12 | docs: complete README with project overview, downl; Update README.md; Create .gitignore |
 | prometheus-operator/prometheus-operator | 3 | 2026-11-21 | feat: add autoGomemlimit field to the Alertmanager; chore: bump prom-label-proxy to v0.16.2 and promet; chore: bump alertmanager to v0.35.0 |
 | agentgateway/agentgateway | 2 | 2026-11-14 | fix: report real ResolvedRefs on delegated child r; llm: send structured-output schemas to Gemini via  |
@@ -316,4 +316,4 @@ dongjiang1989                  █                    1%
 
 ---
 
-*报告生成时间：2026-12-07 | 数据来源：GitHub Search API, Events API*
+*报告生成时间：2026-12-14 | 数据来源：GitHub Search API, Events API*

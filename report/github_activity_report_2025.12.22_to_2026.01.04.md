@@ -5,7 +5,7 @@
 > **身份**：Baidu && Alibaba && DiDi && Huawei | Beijing
 > **简介**：I like share！
 @prometheus & @agentgateway & @kubernetes-sigs team member. @ai-dynamo contributor
-> **公开仓库数**：270 | **Followers**：107 | **Following**：43
+> **公开仓库数**：270 | **Followers**：108 | **Following**：33
 
 ---
 
@@ -15,31 +15,32 @@
 
 | 维度 | 数值 |
 |------|------|
-| 涉及组织数 | **6** 个 |
-| 涉及仓库数 | **6** 个 |
+| 涉及组织数 | **7** 个 |
+| 涉及仓库数 | **8** 个 |
 | Pull Request 数 | **5** 个（已合并 5，开放 0） |
 | Issue 数 | **1** 个 |
-| Commit 数 | **11** 次 |
-| 总活动量 | **17** |
+| Commit 数 | **13** 次 |
+| 总活动量 | **19** |
 
 ### 🎯 工作重心分布
 
 ```
-kubeservice-stack              █████                29%
-prometheus-operator            ███                  18%
-kubernetes-sigs                ███                  18%
-dongjiang1989                  ███                  18%
-apecloud                       ██                   12%
-grafana                        █                    6%
+kubeservice-stack              █████                26%
+prometheus-operator            ███                  16%
+kubernetes-sigs                ███                  16%
+dongjiang1989                  ███                  16%
+apecloud                       ██                   11%
+kaicontext-lab                 ██                   11%
+grafana                        █                    5%
 ```
 
 ### 💡 核心总结
 
-1. **kubeservice-stack** 是最大贡献方向（29%），涉及 1 个仓库，共 5 次活动。
+1. **kubeservice-stack** 是最大贡献方向（26%），涉及 1 个仓库，共 5 次活动。
 2. 共 **5** 个 PR 已合并，覆盖 4 个仓库。
 3. 活跃高峰出现在 **2025-12-25**（8 次活动），展现了高强度的工作节奏。
 4. 创建了 **1** 个 Issue，涉及项目规划、Bug 追踪和社区互动。
-5. 在 5 个仓库提交了 **11** 次代码。
+5. 在 7 个仓库提交了 **13** 次代码。
 
 ### 📊 与上一个双周对比
 
@@ -47,10 +48,10 @@ grafana                        █                    6%
 
 | 指标 | 上双周 | 本双周 | 变化 | 趋势 |
 |------|--------|--------|------|------|
-| **总活动量** | 39 | **17** | -56% | 📉 -22 |
+| **总活动量** | 45 | **19** | -58% | 📉 -26 |
 | Pull Request | 15 | 5 | -67% | 📉 -10 |
 | Issue | 1 | 1 | 0% | ➡️ 持平 |
-| Commit | 23 | 11 | -52% | 📉 -12 |
+| Commit | 29 | 13 | -55% | 📉 -16 |
 
 - 🆕 **新增活跃仓库**：`apecloud/kubeblocks-addons`, `dongjiang1989/dongjiang1989`, `grafana/grafana`
 - ❌ **不再活跃的仓库**：`anil7000/external-dns`, `dongjiang1989/zookeeper-registry`, `iflytek/astron-agent`, `jacobsee/usr-kubernetes-sigs-controller-tools`, `kubernetes-sigs/controller-tools`, `kubernetes-sigs/external-dns`, `kubernetes-sigs/kubebuilder`, `kubernetes-sigs/kueue`, `kubeservice-stack/echo`, `kubeservice-stack/kubservice-charts`, `kubeservice-stack/lxcfs-webhook`, `kumorion/external-dns`
@@ -62,10 +63,10 @@ grafana                        █                    6%
 
 | 指标 | 数量 | 说明 |
 |------|------|------|
-| 📊 **总活动** | **17** | PR + Issue + Commit |
+| 📊 **总活动** | **19** | PR + Issue + Commit |
 | 📝 **Pull Request** | 5 | 已合并 5，开放 0 |
 | 📋 **Issue** | 1 | 创建 Issue |
-| 💻 **Commit** | 11 | 代码提交 |
+| 💻 **Commit** | 13 | 代码提交 |
 
 ---
 
@@ -73,10 +74,10 @@ grafana                        █                    6%
 
 | 日期 | 活动数 | 活跃度 | 主要工作 |
 |------|--------|--------|----------|
-| **2025-12-22（一）** | **5** | █████ | 5 项活动（kubernetes-sigs/controller-runtime), prometheus-operator/prometheus-operator, kubernetes-sigs/controller-runtime） |
+| **2025-12-22（一）** | **7** | ███████ | 7 项活动（kubernetes-sigs/controller-runtime), kaicontext-lab/replay-prometheus-operator-dwi1in, kubernetes-sigs/controller-runtime） |
 | 2025-12-23（二） | 3 | ███░░ | PR #8203 (prometheus-operator/prometheus-operator); dongjiang1989/dongjiang1989: Update README.md; dongjiang1989/dongjiang1989: Update README.md |
 | 2025-12-24（三） | 1 | █░░░░ | PR #2345 (apecloud/kubeblocks-addons) |
-| **2025-12-25（四）** | **8** | ████████ | 8 项活动（apecloud/kubeblocks-addons, dongjiang1989/dongjiang1989, prometheus-operator/prometheus-operator)） |
+| **2025-12-25（四）** | **8** | ████████ | 8 项活动（prometheus-operator/prometheus-operator), kubeservice-stack/lua-resty-zookeeper), kubeservice-stack/lua-resty-zookeeper） |
 | 2025-12-26（五） | 0 | ░░░░░ | — |
 | 2025-12-27（六） | 0 | ░░░░░ | — |
 | 2025-12-28（日） | 0 | ░░░░░ | — |
@@ -98,12 +99,13 @@ grafana                        █                    6%
 
 | 组织 | 活动数 | 占比 | 核心仓库 | 贡献类型 |
 |------|--------|------|----------|----------|
-| **kubeservice-stack** | 5 | 29.4% | kubeservice-stack/lua-resty-zookeeper(5) | PR, Push |
-| prometheus-operator | 3 | 17.6% | prometheus-operator/prometheus-operator(3) | PR, Push |
-| kubernetes-sigs | 3 | 17.6% | kubernetes-sigs/controller-runtime(3) | PR, Push |
-| dongjiang1989 | 3 | 17.6% | dongjiang1989/dongjiang1989(3) | Push |
-| apecloud | 2 | 11.8% | apecloud/kubeblocks-addons(2) | PR, Push |
-| grafana | 1 | 5.9% | grafana/grafana(1) | Issue |
+| **kubeservice-stack** | 5 | 26.3% | kubeservice-stack/lua-resty-zookeeper(5) | PR, Push |
+| prometheus-operator | 3 | 15.8% | prometheus-operator/prometheus-operator(3) | PR, Push |
+| kubernetes-sigs | 3 | 15.8% | kubernetes-sigs/controller-runtime(3) | PR, Push |
+| dongjiang1989 | 3 | 15.8% | dongjiang1989/dongjiang1989(3) | Push |
+| apecloud | 2 | 10.5% | apecloud/kubeblocks-addons(2) | PR, Push |
+| kaicontext-lab | 2 | 10.5% | kaicontext-lab/replay-prometheus-operator-0y1j6b(1), kaicontext-lab/replay-prometheus-operator-dwi1in(1) | Push |
+| grafana | 1 | 5.3% | grafana/grafana(1) | Issue |
 
 ### 4.2 仓库详细 Top 10
 
@@ -115,6 +117,8 @@ grafana                        █                    6%
 | 4 | **dongjiang1989/dongjiang1989** | 3 | 0 | 0 | 3 | Commit: Update streak stats image link in README.m; Commit: Update README.md; Commit: Update README.md |
 | 5 | **apecloud/kubeblocks-addons** | 2 | 1 | 0 | 1 | PR #2345: feat: Change redis metrics to redis-expo; Commit: feat: Change redis metrics to redis-export |
 | 6 | **grafana/grafana** | 1 | 0 | 1 | 0 | Issue #115671: Datasource: Support hidden datasour |
+| 7 | **kaicontext-lab/replay-prometheus-operator-0y1j6b** | 1 | 0 | 0 | 1 | Commit: chore: Refactor tracingConfig for alertman |
+| 8 | **kaicontext-lab/replay-prometheus-operator-dwi1in** | 1 | 0 | 0 | 1 | Commit: chore: Refactor tracingConfig for alertman |
 
 ---
 
@@ -202,7 +206,9 @@ grafana                        █                    6%
 | dongjiang1989/dongjiang1989 | 3 | 2025-12-25 | Update streak stats image link in README.md; Update README.md; Update README.md |
 | kubernetes-sigs/controller-runtime | 2 | 2025-12-22 | fix; update controller-tools to 0.20.0 and fix lint |
 | apecloud/kubeblocks-addons | 1 | 2025-12-25 | feat: Change redis metrics to redis-exporter (#234 |
+| kaicontext-lab/replay-prometheus-operator-0y1j6b | 1 | 2025-12-22 | chore: Refactor tracingConfig for alertmanager (#8 |
 | prometheus-operator/prometheus-operator | 1 | 2025-12-22 | chore: Refactor tracingConfig for alertmanager (#8 |
+| kaicontext-lab/replay-prometheus-operator-dwi1in | 1 | 2025-12-22 | chore: Refactor tracingConfig for alertmanager (#8 |
 
 ---
 
@@ -220,4 +226,4 @@ grafana                        █                    6%
 
 ---
 
-*报告生成时间：2026-12-07 | 数据来源：GitHub Search API, Events API*
+*报告生成时间：2026-12-14 | 数据来源：GitHub Search API, Events API*

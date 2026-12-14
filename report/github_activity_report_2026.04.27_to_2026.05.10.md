@@ -5,7 +5,7 @@
 > **身份**：Baidu && Alibaba && DiDi && Huawei | Beijing
 > **简介**：I like share！
 @prometheus & @agentgateway & @kubernetes-sigs team member. @ai-dynamo contributor
-> **公开仓库数**：270 | **Followers**：107 | **Following**：43
+> **公开仓库数**：270 | **Followers**：108 | **Following**：33
 
 ---
 
@@ -15,25 +15,27 @@
 
 | 维度 | 数值 |
 |------|------|
-| 涉及组织数 | **24** 个 |
-| 涉及仓库数 | **30** 个 |
+| 涉及组织数 | **27** 个 |
+| 涉及仓库数 | **35** 个 |
 | Pull Request 数 | **24** 个（已合并 21，开放 3） |
 | Issue 数 | **3** 个 |
-| Commit 数 | **44** 次 |
-| 总活动量 | **71** |
+| Commit 数 | **60** 次 |
+| 总活动量 | **87** |
 
 ### 🎯 工作重心分布
 
 ```
-prometheus-operator            ███                  17%
-dongjiang1989                  ███                  17%
-kubernetes-sigs                ██                   13%
-kagent-dev                     ██                   11%
-iflytek                        █                    6%
-pukacho                        █                    4%
-erauner12                      █                    4%
-prometheus                     █                    4%
-brandonfang06                  █                    3%
+prometheus-operator            ██                   14%
+dongjiang1989                  ██                   14%
+kaicontext-lab                 ██                   14%
+kubernetes-sigs                ██                   10%
+kagent-dev                     █                    9%
+iflytek                        █                    5%
+pukacho                        █                    3%
+velocityX-br                   █                    3%
+erauner12                      █                    3%
+prometheus                     █                    3%
+brandonfang06                  █                    2%
 volcano-sh                     █                    1%
 sunxuewen-rush                 █                    1%
 yyyyhhhh                       █                    1%
@@ -41,6 +43,7 @@ Remedios123                    █                    1%
 tellbom                        █                    1%
 jacobsee                       █                    1%
 guanglechen                    █                    1%
+pingping-nb                    █                    1%
 zhangjun123400                 █                    1%
 yun-zhi-ztl                    █                    1%
 Wionerlol                      █                    1%
@@ -53,12 +56,12 @@ kubeservice-stack              █                    1%
 
 ### 💡 核心总结
 
-1. **prometheus-operator** 是最大贡献方向（17%），涉及 1 个仓库，共 12 次活动。
+1. **prometheus-operator** 是最大贡献方向（14%），涉及 1 个仓库，共 12 次活动。
 2. 共 **21** 个 PR 已合并，覆盖 9 个仓库。
 3. **3** 个 PR 仍在开放/Review 中。
-4. 活跃高峰出现在 **2026-05-07**（30 次活动），展现了高强度的工作节奏。
+4. 活跃高峰出现在 **2026-05-07**（32 次活动），展现了高强度的工作节奏。
 5. 创建了 **3** 个 Issue，涉及项目规划、Bug 追踪和社区互动。
-6. 在 24 个仓库提交了 **44** 次代码。
+6. 在 29 个仓库提交了 **60** 次代码。
 
 ### 📊 与上一个双周对比
 
@@ -66,13 +69,13 @@ kubeservice-stack              █                    1%
 
 | 指标 | 上双周 | 本双周 | 变化 | 趋势 |
 |------|--------|--------|------|------|
-| **总活动量** | 90 | **71** | -21% | 📉 -19 |
+| **总活动量** | 86 | **87** | +1% | 📈 +1 |
 | Pull Request | 21 | 24 | +14% | 📈 +3 |
 | Issue | 2 | 3 | +50% | 📈 +1 |
-| Commit | 67 | 44 | -34% | 📉 -23 |
+| Commit | 63 | 60 | -5% | 📉 -3 |
 
-- 🆕 **新增活跃仓库**：`Remedios123/skillhub`, `Wionerlol/SkillHub`, `bohe1026/skillhub`, `brandonfang06/skillhub`, `brandonfang06/skillhub-security`, `erauner12/kagent-detached`, `guanglechen/agenthub-enterprise`, `hnxtcloud/astronhub`, `iflytek/skillhub`, `kagent-dev/kagent`, `kubernetes-sigs/controller-runtime`, `kubeservice-stack/echo`, `prometheus/alertmanager`, `prometheus/node_exporter`, `prometheus/procfs`, `pukacho/kagent`, `sunxuewen-rush/skillhub`, `tellbom/skillhub`, `volcano-sh/volcano`, `wei-shon/skillhub_delete`, `xiaoyaosanshi/skillhub`, `yun-zhi-ztl/yunzhi-skillhub`, `yyyyhhhh/tianma-skillhub`, `zhangjun123400/skillhub`
-- ❌ **不再活跃的仓库**：`Twigpine/openclaude`, `dongjiang1989/dongjiang1989`, `dongjiang1989/myclawbot`, `dongjiang1989/scumbag`, `e7t1s2n9yo/kubernetes-sigs__agent-sandbox.82d410ef`, `iflytek/astron-agent`, `luxi233/astron-agent`, `shrutiyam-glitch/agent-sandbox-trial`, `ynyyzyrf/astron`
+- 🆕 **新增活跃仓库**：`Remedios123/skillhub`, `Wionerlol/SkillHub`, `bohe1026/skillhub`, `brandonfang06/skillhub`, `brandonfang06/skillhub-security`, `erauner12/kagent-detached`, `guanglechen/agenthub-enterprise`, `hnxtcloud/astronhub`, `iflytek/skillhub`, `kagent-dev/kagent`, `kaicontext-lab/replay-kagent-41a0ju`, `kaicontext-lab/replay-kagent-lo52db`, `kubernetes-sigs/controller-runtime`, `kubeservice-stack/echo`, `pingping-nb/skillhub`, `prometheus/alertmanager`, `prometheus/node_exporter`, `prometheus/procfs`, `pukacho/kagent`, `sunxuewen-rush/skillhub`, `tellbom/skillhub`, `velocityX-br/veloxity-trainings`, `volcano-sh/volcano`, `wei-shon/skillhub_delete`, `xiaoyaosanshi/skillhub`, `yun-zhi-ztl/yunzhi-skillhub`, `yyyyhhhh/tianma-skillhub`, `zhangjun123400/skillhub`
+- ❌ **不再活跃的仓库**：`Twigpine/openclaude`, `dongjiang1989/dongjiang1989`, `dongjiang1989/myclawbot`, `dongjiang1989/scumbag`, `iflytek/astron-agent`, `kaicontext-lab/replay-prometheus-operator-dwi1in`, `luxi233/astron-agent`, `shrutiyam-glitch/agent-sandbox-trial`, `ynyyzyrf/astron`
 - 🔄 **工作重心转移**：从 **kubernetes-sigs** 转向 **prometheus-operator**
 
 ---
@@ -81,10 +84,10 @@ kubeservice-stack              █                    1%
 
 | 指标 | 数量 | 说明 |
 |------|------|------|
-| 📊 **总活动** | **71** | PR + Issue + Commit |
+| 📊 **总活动** | **87** | PR + Issue + Commit |
 | 📝 **Pull Request** | 24 | 已合并 21，开放 3 |
 | 📋 **Issue** | 3 | 创建 Issue |
-| 💻 **Commit** | 44 | 代码提交 |
+| 💻 **Commit** | 60 | 代码提交 |
 
 ---
 
@@ -94,20 +97,20 @@ kubeservice-stack              █                    1%
 |------|--------|--------|----------|
 | 2026-04-27（一） | 2 | ██░░░ | PR #810 (prometheus/procfs); PR #1759 (kagent-dev/kagent) |
 | 2026-04-28（二） | 3 | ███░░ | PR #706 (kubernetes-sigs/agent-sandbox); PR #705 (kubernetes-sigs/agent-sandbox); PR #704 (kubernetes-sigs/agent-sandbox) |
-| **2026-04-29（三）** | **5** | █████ | 5 项活动（kubeservice-stack/echo, dongjiang1989/opensearch-api, prometheus-operator/prometheus-operator） |
+| **2026-04-29（三）** | **6** | ██████ | 6 项活动（dongjiang1989/opensearch-api, kubeservice-stack/echo, kaicontext-lab/replay-prometheus-operator-0y1j6b） |
 | 2026-04-30（四） | 0 | ░░░░░ | — |
 | 2026-05-01（五） | 0 | ░░░░░ | — |
 | 2026-05-02（六） | 0 | ░░░░░ | — |
 | 2026-05-03（日） | 0 | ░░░░░ | — |
-| 2026-05-04（一） | 1 | █░░░░ | prometheus-operator/prometheus-operator: feat: add |
-| 2026-05-05（二） | 2 | ██░░░ | PR #8553 (prometheus-operator/prometheus-operator); prometheus-operator/prometheus-operator: update go |
-| **2026-05-06（三）** | **9** | █████████ | 9 项活动（prometheus-operator/prometheus-operator, kagent-dev/kagent), kubernetes-sigs/kubebuilder)） |
-| **2026-05-07（四）** | **30** | ████████████████████ | 30 项活动（sunxuewen-rush/skillhub, kagent-dev/kagent), iflytek/skillhub） |
-| **2026-05-08（五）** | **11** | ███████████ | 11 项活动（pukacho/kagent, kagent-dev/kagent), kubernetes-sigs/agent-sandbox)） |
-| **2026-05-09（六）** | **8** | ████████ | 8 项活动（pukacho/kagent, kagent-dev/kagent), volcano-sh/volcano)） |
+| 2026-05-04（一） | 2 | ██░░░ | kaicontext-lab/replay-prometheus-operator-0y1j6b: ; prometheus-operator/prometheus-operator: feat: add |
+| 2026-05-05（二） | 3 | ███░░ | PR #8553 (prometheus-operator/prometheus-operator); kaicontext-lab/replay-prometheus-operator-0y1j6b: ; prometheus-operator/prometheus-operator: update go |
+| **2026-05-06（三）** | **10** | ██████████ | 10 项活动（jacobsee/usr-kubernetes-sigs-controller-tools, kubernetes-sigs/kubebuilder), prometheus-operator/prometheus-operator)） |
+| **2026-05-07（四）** | **32** | ████████████████████ | 32 项活动（brandonfang06/skillhub-security, hnxtcloud/astronhub, pingping-nb/skillhub） |
+| **2026-05-08（五）** | **17** | █████████████████ | 17 项活动（erauner12/kagent-detached, kaicontext-lab/replay-kagent-41a0ju, velocityX-br/veloxity-trainings） |
+| **2026-05-09（六）** | **12** | ████████████ | 12 项活动（erauner12/kagent-detached, kaicontext-lab/replay-kagent-41a0ju, velocityX-br/veloxity-trainings） |
 | 2026-05-10（日） | 0 | ░░░░░ | — |
 
-> **活跃高峰**：2026-05-07（30 次活动）为最高峰。
+> **活跃高峰**：2026-05-07（32 次活动）为最高峰。
 
 ---
 
@@ -117,30 +120,33 @@ kubeservice-stack              █                    1%
 
 | 组织 | 活动数 | 占比 | 核心仓库 | 贡献类型 |
 |------|--------|------|----------|----------|
-| prometheus-operator | 12 | 16.9% | prometheus-operator/prometheus-operator(12) | PR, Push |
-| dongjiang1989 | 12 | 16.9% | dongjiang1989/opensearch-api(12) | Issue, Push |
-| kubernetes-sigs | 9 | 12.7% | kubernetes-sigs/agent-sandbox(4), kubernetes-sigs/controller-tools(2), kubernetes-sigs/controller-runtime(2) | PR, Push |
-| kagent-dev | 8 | 11.3% | kagent-dev/kagent(8) | PR, Push |
-| iflytek | 4 | 5.6% | iflytek/skillhub(4) | Issue, PR, Push |
-| pukacho | 3 | 4.2% | pukacho/kagent(3) | Push |
-| erauner12 | 3 | 4.2% | erauner12/kagent-detached(3) | Push |
-| prometheus | 3 | 4.2% | prometheus/node_exporter(1), prometheus/alertmanager(1), prometheus/procfs(1) | PR |
-| brandonfang06 | 2 | 2.8% | brandonfang06/skillhub(1), brandonfang06/skillhub-security(1) | Push |
-| volcano-sh | 1 | 1.4% | volcano-sh/volcano(1) | PR |
-| sunxuewen-rush | 1 | 1.4% | sunxuewen-rush/skillhub(1) | Push |
-| yyyyhhhh | 1 | 1.4% | yyyyhhhh/tianma-skillhub(1) | Push |
-| Remedios123 | 1 | 1.4% | Remedios123/skillhub(1) | Push |
-| tellbom | 1 | 1.4% | tellbom/skillhub(1) | Push |
-| jacobsee | 1 | 1.4% | jacobsee/usr-kubernetes-sigs-controller-tools(1) | Push |
-| guanglechen | 1 | 1.4% | guanglechen/agenthub-enterprise(1) | Push |
-| zhangjun123400 | 1 | 1.4% | zhangjun123400/skillhub(1) | Push |
-| yun-zhi-ztl | 1 | 1.4% | yun-zhi-ztl/yunzhi-skillhub(1) | Push |
-| Wionerlol | 1 | 1.4% | Wionerlol/SkillHub(1) | Push |
-| wei-shon | 1 | 1.4% | wei-shon/skillhub_delete(1) | Push |
-| bohe1026 | 1 | 1.4% | bohe1026/skillhub(1) | Push |
-| xiaoyaosanshi | 1 | 1.4% | xiaoyaosanshi/skillhub(1) | Push |
-| hnxtcloud | 1 | 1.4% | hnxtcloud/astronhub(1) | Push |
-| kubeservice-stack | 1 | 1.4% | kubeservice-stack/echo(1) | Push |
+| prometheus-operator | 12 | 13.8% | prometheus-operator/prometheus-operator(12) | PR, Push |
+| dongjiang1989 | 12 | 13.8% | dongjiang1989/opensearch-api(12) | Issue, Push |
+| kaicontext-lab | 12 | 13.8% | kaicontext-lab/replay-prometheus-operator-0y1j6b(6), kaicontext-lab/replay-kagent-lo52db(3), kaicontext-lab/replay-kagent-41a0ju(3) | Push |
+| kubernetes-sigs | 9 | 10.3% | kubernetes-sigs/agent-sandbox(4), kubernetes-sigs/controller-tools(2), kubernetes-sigs/controller-runtime(2) | PR, Push |
+| kagent-dev | 8 | 9.2% | kagent-dev/kagent(8) | PR, Push |
+| iflytek | 4 | 4.6% | iflytek/skillhub(4) | Issue, PR, Push |
+| pukacho | 3 | 3.4% | pukacho/kagent(3) | Push |
+| velocityX-br | 3 | 3.4% | velocityX-br/veloxity-trainings(3) | Push |
+| erauner12 | 3 | 3.4% | erauner12/kagent-detached(3) | Push |
+| prometheus | 3 | 3.4% | prometheus/node_exporter(1), prometheus/alertmanager(1), prometheus/procfs(1) | PR |
+| brandonfang06 | 2 | 2.3% | brandonfang06/skillhub(1), brandonfang06/skillhub-security(1) | Push |
+| volcano-sh | 1 | 1.1% | volcano-sh/volcano(1) | PR |
+| sunxuewen-rush | 1 | 1.1% | sunxuewen-rush/skillhub(1) | Push |
+| yyyyhhhh | 1 | 1.1% | yyyyhhhh/tianma-skillhub(1) | Push |
+| Remedios123 | 1 | 1.1% | Remedios123/skillhub(1) | Push |
+| tellbom | 1 | 1.1% | tellbom/skillhub(1) | Push |
+| jacobsee | 1 | 1.1% | jacobsee/usr-kubernetes-sigs-controller-tools(1) | Push |
+| guanglechen | 1 | 1.1% | guanglechen/agenthub-enterprise(1) | Push |
+| pingping-nb | 1 | 1.1% | pingping-nb/skillhub(1) | Push |
+| zhangjun123400 | 1 | 1.1% | zhangjun123400/skillhub(1) | Push |
+| yun-zhi-ztl | 1 | 1.1% | yun-zhi-ztl/yunzhi-skillhub(1) | Push |
+| Wionerlol | 1 | 1.1% | Wionerlol/SkillHub(1) | Push |
+| wei-shon | 1 | 1.1% | wei-shon/skillhub_delete(1) | Push |
+| bohe1026 | 1 | 1.1% | bohe1026/skillhub(1) | Push |
+| xiaoyaosanshi | 1 | 1.1% | xiaoyaosanshi/skillhub(1) | Push |
+| hnxtcloud | 1 | 1.1% | hnxtcloud/astronhub(1) | Push |
+| kubeservice-stack | 1 | 1.1% | kubeservice-stack/echo(1) | Push |
 
 ### 4.2 仓库详细 Top 10
 
@@ -149,13 +155,13 @@ kubeservice-stack              █                    1%
 | 1 | **prometheus-operator/prometheus-operator** | 12 | 6 | 0 | 6 | PR #8563: feat: add `staleSeriesCompactionThreshol; PR #8562: feat: add `label_name_underscore_sanitiz; PR #8559: chore: add govulncheck job |
 | 2 | **dongjiang1989/opensearch-api** | 12 | 0 | 2 | 10 | Issue #4: feature: Support long lines `query` in s; Issue #3: feature: add multi-tenancy id; Commit: support opensearch 3.2.0 |
 | 3 | **kagent-dev/kagent** | 8 | 5 | 0 | 3 | PR #1823: chore: upgrade golangci-lint to v2.12.2 ; PR #1817: chore: Deprecate auto-gomaxprocs with na; PR #1810: test(controller): add goleak test cases  |
-| 4 | **kubernetes-sigs/agent-sandbox** | 4 | 4 | 0 | 0 | PR #760: Add example for playwright sandbox ; PR #706: feat: Gate pod resize behind opt-in Updat; PR #705: feat: add client-go metrics for request f |
-| 5 | **iflytek/skillhub** | 4 | 2 | 1 | 1 | PR #393: docs(ai): Add AGENTS.md and SKILL.md to s; PR #391: chore(PR): Add code assist for PR; Issue #392: [Feature] Align this project with AI c |
-| 6 | **pukacho/kagent** | 3 | 0 | 0 | 3 | Commit: feat: add kube api linter in kagent (#1759; Commit: chore: Deprecate auto-gomaxprocs with nati; Commit: chore(deps): Update controller-runtime fro |
-| 7 | **erauner12/kagent-detached** | 3 | 0 | 0 | 3 | Commit: feat: add kube api linter in kagent (#1759; Commit: chore: Deprecate auto-gomaxprocs with nati; Commit: chore(deps): Update controller-runtime fro |
-| 8 | **kubernetes-sigs/controller-tools** | 2 | 1 | 0 | 1 | PR #1406: 🌱chore: Update golangci-lint to v2.12.1; Commit: update golangci-lint to v2.12.1 |
-| 9 | **kubernetes-sigs/controller-runtime** | 2 | 1 | 0 | 1 | PR #3514: 🌱chore: Update golangci-lint to v2.12.1; Commit: update golangci linter to v2.12.1 |
-| 10 | **volcano-sh/volcano** | 1 | 1 | 0 | 0 | PR #5299: chore: upgrade golangci-lint to v2.12.2  |
+| 4 | **kaicontext-lab/replay-prometheus-operator-0y1j6b** | 6 | 0 | 0 | 6 | Commit: add  option in tsdbconfig; Commit: fix golangci lint in main (#8555); Commit: Merge pull request #8554 from kubeservice- |
+| 5 | **kubernetes-sigs/agent-sandbox** | 4 | 4 | 0 | 0 | PR #760: Add example for playwright sandbox ; PR #706: feat: Gate pod resize behind opt-in Updat; PR #705: feat: add client-go metrics for request f |
+| 6 | **iflytek/skillhub** | 4 | 2 | 1 | 1 | PR #393: docs(ai): Add AGENTS.md and SKILL.md to s; PR #391: chore(PR): Add code assist for PR; Issue #392: [Feature] Align this project with AI c |
+| 7 | **pukacho/kagent** | 3 | 0 | 0 | 3 | Commit: feat: add kube api linter in kagent (#1759; Commit: chore: Deprecate auto-gomaxprocs with nati; Commit: chore(deps): Update controller-runtime fro |
+| 8 | **velocityX-br/veloxity-trainings** | 3 | 0 | 0 | 3 | Commit: feat: add kube api linter in kagent (#1759; Commit: chore: Deprecate auto-gomaxprocs with nati; Commit: chore(deps): Update controller-runtime fro |
+| 9 | **kaicontext-lab/replay-kagent-lo52db** | 3 | 0 | 0 | 3 | Commit: feat: add kube api linter in kagent (#1759; Commit: chore: Deprecate auto-gomaxprocs with nati; Commit: chore(deps): Update controller-runtime fro |
+| 10 | **kaicontext-lab/replay-kagent-41a0ju** | 3 | 0 | 0 | 3 | Commit: feat: add kube api linter in kagent (#1759; Commit: chore: Deprecate auto-gomaxprocs with nati; Commit: chore(deps): Update controller-runtime fro |
 
 ---
 
@@ -242,6 +248,16 @@ kubeservice-stack              █                    1%
   - PR #1804: chore(deps): Update controller-runtime from v0.23.3 to v0.24
   - PR #1759: feat: add kube api linter in kagent
 
+### kaicontext-lab/replay-prometheus-operator-0y1j6b（6 次活动）
+
+- **Commit**: 6 次
+- **主要工作**:
+  - Commit: add  option in tsdbconfig
+  - Commit: fix golangci lint in main (#8555)
+  - Commit: Merge pull request #8554 from kubeservice-stack/update-contr
+  - Commit: update golangci-linter version
+  - Commit: feat: add healthFilter field to ConsulSDConfig in prometheus
+
 ### kubernetes-sigs/agent-sandbox（4 次活动）
 
 - **PR**: 4 个
@@ -251,17 +267,6 @@ kubeservice-stack              █                    1%
   - PR #705: feat: add client-go metrics for request failures, latency, a
   - PR #704: feat: make warm pool adoption retry count configurable in Sa
 
-### iflytek/skillhub（4 次活动）
-
-- **PR**: 2 个
-- **Issue**: 1 个
-- **Commit**: 1 次
-- **主要工作**:
-  - PR #393: docs(ai): Add AGENTS.md and SKILL.md to support AI tools
-  - PR #391: chore(PR): Add code assist for PR
-  - Issue #392: [Feature] Align this project with AI contribution standards
-  - Commit: Merge pull request #391 from dongjiang1989/add-gemini-codere
-
 
 ---
 
@@ -270,9 +275,13 @@ kubeservice-stack              █                    1%
 | 仓库 | Commit数 | 最新提交 | 主要变更 |
 |------|---------|---------|---------|
 | dongjiang1989/opensearch-api | 10 | 2026-05-07 | support opensearch 3.2.0; fix unittest case; update aws sdk version |
+| kaicontext-lab/replay-prometheus-operator-0y1j6b | 6 | 2026-05-09 | add  option in tsdbconfig; fix golangci lint in main (#8555); Merge pull request #8554 from kubeservice-stack/up |
 | prometheus-operator/prometheus-operator | 6 | 2026-05-09 | add  option in tsdbconfig; fix golangci lint in main (#8555); Merge pull request #8554 from kubeservice-stack/up |
 | pukacho/kagent | 3 | 2026-05-09 | feat: add kube api linter in kagent (#1759); chore: Deprecate auto-gomaxprocs with natively han; chore(deps): Update controller-runtime from v0.23. |
+| velocityX-br/veloxity-trainings | 3 | 2026-05-09 | feat: add kube api linter in kagent (#1759); chore: Deprecate auto-gomaxprocs with natively han; chore(deps): Update controller-runtime from v0.23. |
+| kaicontext-lab/replay-kagent-lo52db | 3 | 2026-05-09 | feat: add kube api linter in kagent (#1759); chore: Deprecate auto-gomaxprocs with natively han; chore(deps): Update controller-runtime from v0.23. |
 | kagent-dev/kagent | 3 | 2026-05-09 | feat: add kube api linter in kagent (#1759); chore: Deprecate auto-gomaxprocs with natively han; chore(deps): Update controller-runtime from v0.23. |
+| kaicontext-lab/replay-kagent-41a0ju | 3 | 2026-05-09 | feat: add kube api linter in kagent (#1759); chore: Deprecate auto-gomaxprocs with natively han; chore(deps): Update controller-runtime from v0.23. |
 | erauner12/kagent-detached | 3 | 2026-05-09 | feat: add kube api linter in kagent (#1759); chore: Deprecate auto-gomaxprocs with natively han; chore(deps): Update controller-runtime from v0.23. |
 | sunxuewen-rush/skillhub | 1 | 2026-05-07 | Merge pull request #391 from dongjiang1989/add-gem |
 | kubernetes-sigs/controller-tools | 1 | 2026-05-06 | update golangci-lint to v2.12.1 |
@@ -284,6 +293,7 @@ kubeservice-stack              █                    1%
 | jacobsee/usr-kubernetes-sigs-controller-tools | 1 | 2026-05-06 | update golangci-lint to v2.12.1 |
 | guanglechen/agenthub-enterprise | 1 | 2026-05-07 | Merge pull request #391 from dongjiang1989/add-gem |
 | brandonfang06/skillhub | 1 | 2026-05-07 | Merge pull request #391 from dongjiang1989/add-gem |
+| pingping-nb/skillhub | 1 | 2026-05-07 | Merge pull request #391 from dongjiang1989/add-gem |
 | zhangjun123400/skillhub | 1 | 2026-05-07 | Merge pull request #391 from dongjiang1989/add-gem |
 | yun-zhi-ztl/yunzhi-skillhub | 1 | 2026-05-07 | Merge pull request #391 from dongjiang1989/add-gem |
 | Wionerlol/SkillHub | 1 | 2026-05-07 | Merge pull request #391 from dongjiang1989/add-gem |
@@ -308,4 +318,4 @@ kubeservice-stack              █                    1%
 
 ---
 
-*报告生成时间：2026-12-07 | 数据来源：GitHub Search API, Events API*
+*报告生成时间：2026-12-14 | 数据来源：GitHub Search API, Events API*

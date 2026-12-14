@@ -5,7 +5,7 @@
 > **身份**：Baidu && Alibaba && DiDi && Huawei | Beijing
 > **简介**：I like share！
 @prometheus & @agentgateway & @kubernetes-sigs team member. @ai-dynamo contributor
-> **公开仓库数**：270 | **Followers**：107 | **Following**：43
+> **公开仓库数**：270 | **Followers**：108 | **Following**：33
 
 ---
 
@@ -16,26 +16,26 @@
 | 维度 | 数值 |
 |------|------|
 | 涉及组织数 | **14** 个 |
-| 涉及仓库数 | **17** 个 |
+| 涉及仓库数 | **18** 个 |
 | Pull Request 数 | **13** 个（已合并 13，开放 0） |
 | Issue 数 | **3** 个 |
-| Commit 数 | **24** 次 |
-| 总活动量 | **40** |
+| Commit 数 | **31** 次 |
+| 总活动量 | **47** |
 
 ### 🎯 工作重心分布
 
 ```
-prometheus-operator            ████                 22%
-kubeservice-stack              ████                 20%
-kubernetes-sigs                ███                  18%
-jacobsee                       █                    8%
-kubernetes                     █                    5%
-prometheus                     █                    5%
-dongjiang1989                  █                    5%
+prometheus-operator            ███                  19%
+kubeservice-stack              ███                  17%
+kaicontext-lab                 ███                  17%
+kubernetes-sigs                ██                   15%
+jacobsee                       █                    6%
+kubernetes                     █                    4%
+prometheus                     █                    4%
+dongjiang1989                  █                    4%
 cloudflare                     █                    2%
 chromium-full-mirror           █                    2%
 barajeel                       █                    2%
-t9xm7plpy2                     █                    2%
 rmathena79                     █                    2%
 CodeLinaro-mirror              █                    2%
 n2h9                           █                    2%
@@ -43,11 +43,11 @@ n2h9                           █                    2%
 
 ### 💡 核心总结
 
-1. **prometheus-operator** 是最大贡献方向（22%），涉及 1 个仓库，共 9 次活动。
+1. **prometheus-operator** 是最大贡献方向（19%），涉及 1 个仓库，共 9 次活动。
 2. 共 **13** 个 PR 已合并，覆盖 8 个仓库。
-3. 活跃高峰出现在 **2025-02-28**（15 次活动），展现了高强度的工作节奏。
+3. 活跃高峰出现在 **2025-02-28**（19 次活动），展现了高强度的工作节奏。
 4. 创建了 **3** 个 Issue，涉及项目规划、Bug 追踪和社区互动。
-5. 在 15 个仓库提交了 **24** 次代码。
+5. 在 16 个仓库提交了 **31** 次代码。
 
 ### 📊 与上一个双周对比
 
@@ -55,12 +55,12 @@ n2h9                           █                    2%
 
 | 指标 | 上双周 | 本双周 | 变化 | 趋势 |
 |------|--------|--------|------|------|
-| **总活动量** | 19 | **40** | +111% | 📈 +21 |
+| **总活动量** | 23 | **47** | +104% | 📈 +24 |
 | Pull Request | 11 | 13 | +18% | 📈 +2 |
 | Issue | 1 | 3 | +200% | 📈 +2 |
-| Commit | 7 | 24 | +243% | 📈 +17 |
+| Commit | 11 | 31 | +182% | 📈 +20 |
 
-- 🆕 **新增活跃仓库**：`CodeLinaro-mirror/yocto-mirrors_github_prometheus_client_golang`, `barajeel/golang`, `chromium-full-mirror/external_github.com_prometheus_client_golang`, `cloudflare/ebpf_exporter`, `dongjiang1989/mirror-action`, `kubernetes-sigs/kubebuilder`, `kubernetes/test-infra`, `kubeservice-stack/repos-mirror-action`, `n2h9/fork-kubernetes-sigs-kubebuilder-debug-00`, `prometheus/client_golang`, `rmathena79/lsp-eval-prometheus`, `t9xm7plpy2/prometheus__client_golang.d6087ee4`
+- 🆕 **新增活跃仓库**：`CodeLinaro-mirror/yocto-mirrors_github_prometheus_client_golang`, `barajeel/golang`, `chromium-full-mirror/external_github.com_prometheus_client_golang`, `cloudflare/ebpf_exporter`, `dongjiang1989/mirror-action`, `kubernetes-sigs/kubebuilder`, `kubernetes/test-infra`, `kubeservice-stack/repos-mirror-action`, `n2h9/fork-kubernetes-sigs-kubebuilder-debug-00`, `prometheus/client_golang`, `rmathena79/lsp-eval-prometheus`
 - ❌ **不再活跃的仓库**：`karmada-io/community`, `kubernetes-sigs/controller-runtime`, `kubeservice-stack/echo`, `loggie-io/loggie`
 - 🔄 **工作重心转移**：从 **kubeservice-stack** 转向 **prometheus-operator**
 
@@ -70,10 +70,10 @@ n2h9                           █                    2%
 
 | 指标 | 数量 | 说明 |
 |------|------|------|
-| 📊 **总活动** | **40** | PR + Issue + Commit |
+| 📊 **总活动** | **47** | PR + Issue + Commit |
 | 📝 **Pull Request** | 13 | 已合并 13，开放 0 |
 | 📋 **Issue** | 3 | 创建 Issue |
-| 💻 **Commit** | 24 | 代码提交 |
+| 💻 **Commit** | 31 | 代码提交 |
 
 ---
 
@@ -81,9 +81,9 @@ n2h9                           █                    2%
 
 | 日期 | 活动数 | 活跃度 | 主要工作 |
 |------|--------|--------|----------|
-| 2025-02-17（一） | 4 | ████░ | 4 项活动（kubeservice-stack/common), prometheus-operator/prometheus-operator), prometheus/client_golang)） |
-| 2025-02-18（二） | 4 | ████░ | 4 项活动（cloudflare/ebpf_exporter), prometheus-operator/prometheus-operator） |
-| **2025-02-19（三）** | **8** | ████████ | 8 项活动（chromium-full-mirror/external_github.com_prometheus_client_golang, barajeel/golang, prometheus-operator/prometheus-operator)） |
+| 2025-02-17（一） | 4 | ████░ | 4 项活动（prometheus/client_golang), prometheus-operator/prometheus-operator), kubeservice-stack/common） |
+| **2025-02-18（二）** | **6** | ██████ | 6 项活动（cloudflare/ebpf_exporter), kaicontext-lab/replay-prometheus-operator-0y1j6b, prometheus-operator/prometheus-operator） |
+| **2025-02-19（三）** | **7** | ███████ | 7 项活动（prometheus/client_golang, prometheus-operator/prometheus-operator), CodeLinaro-mirror/yocto-mirrors_github_prometheus_client_golang） |
 | 2025-02-20（四） | 0 | ░░░░░ | — |
 | 2025-02-21（五） | 0 | ░░░░░ | — |
 | 2025-02-22（六） | 0 | ░░░░░ | — |
@@ -91,12 +91,12 @@ n2h9                           █                    2%
 | 2025-02-24（一） | 1 | █░░░░ | Issue #55 |
 | 2025-02-25（二） | 3 | ███░░ | PR #58 (kubeservice-stack/modelx); dongjiang1989/mirror-action: Update README.md; kubeservice-stack/repos-mirror-action: Update READ |
 | 2025-02-26（三） | 2 | ██░░░ | dongjiang1989/mirror-action: Update README.md; kubeservice-stack/repos-mirror-action: Update READ |
-| 2025-02-27（四） | 1 | █░░░░ | prometheus-operator/prometheus-operator: feat: Add |
-| **2025-02-28（五）** | **15** | ███████████████ | 15 项活动（prometheus-operator/prometheus-operator, kubernetes-sigs/kubebuilder, kubernetes/test-infra） |
+| 2025-02-27（四） | 3 | ███░░ | kaicontext-lab/replay-prometheus-operator-0y1j6b: ; prometheus-operator/prometheus-operator: feat: Add; kaicontext-lab/replay-prometheus-operator-dwi1in:  |
+| **2025-02-28（五）** | **19** | ███████████████████ | 19 项活动（jacobsee/usr-kubernetes-sigs-controller-tools, kubernetes-sigs/kubebuilder), kubernetes/test-infra） |
 | 2025-03-01（六） | 0 | ░░░░░ | — |
 | 2025-03-02（日） | 2 | ██░░░ | kubernetes-sigs/controller-tools: update v1.33.0-a; jacobsee/usr-kubernetes-sigs-controller-tools: upd |
 
-> **活跃高峰**：2025-02-28（15 次活动）为最高峰。
+> **活跃高峰**：2025-02-28（19 次活动）为最高峰。
 
 ---
 
@@ -106,20 +106,20 @@ n2h9                           █                    2%
 
 | 组织 | 活动数 | 占比 | 核心仓库 | 贡献类型 |
 |------|--------|------|----------|----------|
-| **prometheus-operator** | 9 | 22.5% | prometheus-operator/prometheus-operator(9) | PR, Push |
-| kubeservice-stack | 8 | 20.0% | kubeservice-stack/modelx(4), kubeservice-stack/common(2), kubeservice-stack/repos-mirror-action(2) | Issue, PR, Push |
-| kubernetes-sigs | 7 | 17.5% | kubernetes-sigs/controller-tools(5), kubernetes-sigs/kubebuilder(2) | PR, Push |
-| jacobsee | 3 | 7.5% | jacobsee/usr-kubernetes-sigs-controller-tools(3) | Push |
-| kubernetes | 2 | 5.0% | kubernetes/test-infra(2) | PR, Push |
-| prometheus | 2 | 5.0% | prometheus/client_golang(2) | PR, Push |
-| dongjiang1989 | 2 | 5.0% | dongjiang1989/mirror-action(2) | Push |
-| cloudflare | 1 | 2.5% | cloudflare/ebpf_exporter(1) | PR |
-| chromium-full-mirror | 1 | 2.5% | chromium-full-mirror/external_github.com_prometheus_client_golang(1) | Push |
-| barajeel | 1 | 2.5% | barajeel/golang(1) | Push |
-| t9xm7plpy2 | 1 | 2.5% | t9xm7plpy2/prometheus__client_golang.d6087ee4(1) | Push |
-| rmathena79 | 1 | 2.5% | rmathena79/lsp-eval-prometheus(1) | Push |
-| CodeLinaro-mirror | 1 | 2.5% | CodeLinaro-mirror/yocto-mirrors_github_prometheus_client_golang(1) | Push |
-| n2h9 | 1 | 2.5% | n2h9/fork-kubernetes-sigs-kubebuilder-debug-00(1) | Push |
+| prometheus-operator | 9 | 19.1% | prometheus-operator/prometheus-operator(9) | PR, Push |
+| kubeservice-stack | 8 | 17.0% | kubeservice-stack/modelx(4), kubeservice-stack/common(2), kubeservice-stack/repos-mirror-action(2) | Issue, PR, Push |
+| kaicontext-lab | 8 | 17.0% | kaicontext-lab/replay-prometheus-operator-0y1j6b(4), kaicontext-lab/replay-prometheus-operator-dwi1in(4) | Push |
+| kubernetes-sigs | 7 | 14.9% | kubernetes-sigs/controller-tools(5), kubernetes-sigs/kubebuilder(2) | PR, Push |
+| jacobsee | 3 | 6.4% | jacobsee/usr-kubernetes-sigs-controller-tools(3) | Push |
+| kubernetes | 2 | 4.3% | kubernetes/test-infra(2) | PR, Push |
+| prometheus | 2 | 4.3% | prometheus/client_golang(2) | PR, Push |
+| dongjiang1989 | 2 | 4.3% | dongjiang1989/mirror-action(2) | Push |
+| cloudflare | 1 | 2.1% | cloudflare/ebpf_exporter(1) | PR |
+| chromium-full-mirror | 1 | 2.1% | chromium-full-mirror/external_github.com_prometheus_client_golang(1) | Push |
+| barajeel | 1 | 2.1% | barajeel/golang(1) | Push |
+| rmathena79 | 1 | 2.1% | rmathena79/lsp-eval-prometheus(1) | Push |
+| CodeLinaro-mirror | 1 | 2.1% | CodeLinaro-mirror/yocto-mirrors_github_prometheus_client_golang(1) | Push |
+| n2h9 | 1 | 2.1% | n2h9/fork-kubernetes-sigs-kubebuilder-debug-00(1) | Push |
 
 ### 4.2 仓库详细 Top 10
 
@@ -128,13 +128,13 @@ n2h9                           █                    2%
 | 1 | **prometheus-operator/prometheus-operator** | 9 | 5 | 0 | 4 | PR #7371: chore: Update controller-runtime version; PR #7370: CHANGE: Remove the lower-case Role(`hype; PR #7360: chore: Update prometheus and client-go v |
 | 2 | **kubernetes-sigs/controller-tools** | 5 | 2 | 0 | 3 | PR #1154: ✨ Release envtest v1.33.0-alpha.2; PR #1153: ⚠️Bump to k8s.io/* v0.33.0-alpha.2; Commit: update v1.33.0-alpha.2.yaml |
 | 3 | **kubeservice-stack/modelx** | 4 | 1 | 3 | 0 | PR #58: feat: Add `modelx copy`  from the same mod; Issue #55: feat: support `modex copy` for remote m; Issue #48: feat：support search `annotation` for mo |
-| 4 | **jacobsee/usr-kubernetes-sigs-controller-tools** | 3 | 0 | 0 | 3 | Commit: update v1.33.0-alpha.2.yaml; Commit: ⚠️Bump to k8s.io/* v0.33.0-alpha.2 (#1153); Commit: envtest v1.33.0-alpha.2 |
-| 5 | **kubernetes/test-infra** | 2 | 1 | 0 | 1 | PR #34430: Update Golang version to 1.24 for kubeb; Commit: update golang version to 1.24 |
-| 6 | **kubernetes-sigs/kubebuilder** | 2 | 1 | 0 | 1 | PR #4585: ✨ (CLI, go/v4): Upgrade Golang version t; Commit: update golang version to v1.2.4.0 |
-| 7 | **prometheus/client_golang** | 2 | 1 | 0 | 1 | PR #1738: Upgrade Golang version v1.24; Commit: Upgrade Golang version v1.24 (#1738) |
-| 8 | **kubeservice-stack/common** | 2 | 1 | 0 | 1 | PR #57: feat: add prefix key for etcd global; Commit: feat: add prefix key for etcd global (#57) |
-| 9 | **dongjiang1989/mirror-action** | 2 | 0 | 0 | 2 | Commit: Update README.md; Commit: Update README.md |
-| 10 | **kubeservice-stack/repos-mirror-action** | 2 | 0 | 0 | 2 | Commit: Update README.md; Commit: Update README.md |
+| 4 | **kaicontext-lab/replay-prometheus-operator-0y1j6b** | 4 | 0 | 0 | 4 | Commit: update controller-runtime version; Commit: remove openstacksd role; Commit: feat: Add support the `loadbalancer` role  |
+| 5 | **kaicontext-lab/replay-prometheus-operator-dwi1in** | 4 | 0 | 0 | 4 | Commit: update controller-runtime version; Commit: remove openstacksd role; Commit: feat: Add support the `loadbalancer` role  |
+| 6 | **jacobsee/usr-kubernetes-sigs-controller-tools** | 3 | 0 | 0 | 3 | Commit: update v1.33.0-alpha.2.yaml; Commit: ⚠️Bump to k8s.io/* v0.33.0-alpha.2 (#1153); Commit: envtest v1.33.0-alpha.2 |
+| 7 | **kubernetes/test-infra** | 2 | 1 | 0 | 1 | PR #34430: Update Golang version to 1.24 for kubeb; Commit: update golang version to 1.24 |
+| 8 | **kubernetes-sigs/kubebuilder** | 2 | 1 | 0 | 1 | PR #4585: ✨ (CLI, go/v4): Upgrade Golang version t; Commit: update golang version to v1.2.4.0 |
+| 9 | **prometheus/client_golang** | 2 | 1 | 0 | 1 | PR #1738: Upgrade Golang version v1.24; Commit: Upgrade Golang version v1.24 (#1738) |
+| 10 | **kubeservice-stack/common** | 2 | 1 | 0 | 1 | PR #57: feat: add prefix key for etcd global; Commit: feat: add prefix key for etcd global (#57) |
 
 ---
 
@@ -208,21 +208,23 @@ n2h9                           █                    2%
   - Issue #48: feat：support search `annotation` for model list and filter
   - Issue #47: feat：support search `tags` for model list and filter
 
-### jacobsee/usr-kubernetes-sigs-controller-tools（3 次活动）
+### kaicontext-lab/replay-prometheus-operator-0y1j6b（4 次活动）
 
-- **Commit**: 3 次
+- **Commit**: 4 次
 - **主要工作**:
-  - Commit: update v1.33.0-alpha.2.yaml
-  - Commit: ⚠️Bump to k8s.io/* v0.33.0-alpha.2 (#1153)
-  - Commit: envtest v1.33.0-alpha.2
+  - Commit: update controller-runtime version
+  - Commit: remove openstacksd role
+  - Commit: feat: Add support the `loadbalancer` role in OpenStackSDConf
+  - Commit: Merge pull request #7343 from kubeservice-stack/update-golan
 
-### kubernetes/test-infra（2 次活动）
+### kaicontext-lab/replay-prometheus-operator-dwi1in（4 次活动）
 
-- **PR**: 1 个
-- **Commit**: 1 次
+- **Commit**: 4 次
 - **主要工作**:
-  - PR #34430: Update Golang version to 1.24 for kubebuilder unit test imag
-  - Commit: update golang version to 1.24
+  - Commit: update controller-runtime version
+  - Commit: remove openstacksd role
+  - Commit: feat: Add support the `loadbalancer` role in OpenStackSDConf
+  - Commit: Merge pull request #7343 from kubeservice-stack/update-golan
 
 
 ---
@@ -231,7 +233,9 @@ n2h9                           █                    2%
 
 | 仓库 | Commit数 | 最新提交 | 主要变更 |
 |------|---------|---------|---------|
+| kaicontext-lab/replay-prometheus-operator-0y1j6b | 4 | 2025-02-28 | update controller-runtime version; remove openstacksd role; feat: Add support the `loadbalancer` role in OpenS |
 | prometheus-operator/prometheus-operator | 4 | 2025-02-28 | update controller-runtime version; remove openstacksd role; feat: Add support the `loadbalancer` role in OpenS |
+| kaicontext-lab/replay-prometheus-operator-dwi1in | 4 | 2025-02-28 | update controller-runtime version; remove openstacksd role; feat: Add support the `loadbalancer` role in OpenS |
 | kubernetes-sigs/controller-tools | 3 | 2025-03-02 | update v1.33.0-alpha.2.yaml; ⚠️Bump to k8s.io/* v0.33.0-alpha.2 (#1153); envtest v1.33.0-alpha.2 |
 | jacobsee/usr-kubernetes-sigs-controller-tools | 3 | 2025-03-02 | update v1.33.0-alpha.2.yaml; ⚠️Bump to k8s.io/* v0.33.0-alpha.2 (#1153); envtest v1.33.0-alpha.2 |
 | dongjiang1989/mirror-action | 2 | 2025-02-26 | Update README.md; Update README.md |
@@ -240,7 +244,6 @@ n2h9                           █                    2%
 | barajeel/golang | 1 | 2025-02-19 | Upgrade Golang version v1.24 (#1738) |
 | kubernetes-sigs/kubebuilder | 1 | 2025-02-28 | update golang version to v1.2.4.0 |
 | kubernetes/test-infra | 1 | 2025-02-28 | update golang version to 1.24 |
-| t9xm7plpy2/prometheus__client_golang.d6087ee4 | 1 | 2025-02-19 | Upgrade Golang version v1.24 (#1738) |
 | prometheus/client_golang | 1 | 2025-02-19 | Upgrade Golang version v1.24 (#1738) |
 | rmathena79/lsp-eval-prometheus | 1 | 2025-02-19 | Upgrade Golang version v1.24 (#1738) |
 | CodeLinaro-mirror/yocto-mirrors_github_prometheus_client_golang | 1 | 2025-02-19 | Upgrade Golang version v1.24 (#1738) |
@@ -264,4 +267,4 @@ n2h9                           █                    2%
 
 ---
 
-*报告生成时间：2026-12-07 | 数据来源：GitHub Search API, Events API*
+*报告生成时间：2026-12-14 | 数据来源：GitHub Search API, Events API*

@@ -5,7 +5,7 @@
 > **身份**：Baidu && Alibaba && DiDi && Huawei | Beijing
 > **简介**：I like share！
 @prometheus & @agentgateway & @kubernetes-sigs team member. @ai-dynamo contributor
-> **公开仓库数**：270 | **Followers**：107 | **Following**：43
+> **公开仓库数**：270 | **Followers**：108 | **Following**：33
 
 ---
 
@@ -15,32 +15,33 @@
 
 | 维度 | 数值 |
 |------|------|
-| 涉及组织数 | **6** 个 |
-| 涉及仓库数 | **9** 个 |
+| 涉及组织数 | **7** 个 |
+| 涉及仓库数 | **11** 个 |
 | Pull Request 数 | **11** 个（已合并 8，开放 3） |
 | Issue 数 | **1** 个 |
-| Commit 数 | **7** 次 |
-| 总活动量 | **19** |
+| Commit 数 | **11** 次 |
+| 总活动量 | **23** |
 
 ### 🎯 工作重心分布
 
 ```
-kubeservice-stack              ███████              37%
-prometheus-operator            █████                26%
-loggie-io                      ███                  16%
-kubernetes-sigs                ██                   11%
-karmada-io                     █                    5%
-jacobsee                       █                    5%
+kubeservice-stack              ██████               30%
+prometheus-operator            ████                 22%
+kaicontext-lab                 ███                  17%
+loggie-io                      ██                   13%
+kubernetes-sigs                █                    9%
+karmada-io                     █                    4%
+jacobsee                       █                    4%
 ```
 
 ### 💡 核心总结
 
-1. **kubeservice-stack** 是最大贡献方向（37%），涉及 3 个仓库，共 7 次活动。
+1. **kubeservice-stack** 是最大贡献方向（30%），涉及 3 个仓库，共 7 次活动。
 2. 共 **8** 个 PR 已合并，覆盖 4 个仓库。
 3. **3** 个 PR 仍在开放/Review 中。
 4. 活跃高峰出现在 **2025-02-14**（7 次活动），展现了高强度的工作节奏。
 5. 创建了 **1** 个 Issue，涉及项目规划、Bug 追踪和社区互动。
-6. 在 6 个仓库提交了 **7** 次代码。
+6. 在 8 个仓库提交了 **11** 次代码。
 
 ### 📊 与上一个双周对比
 
@@ -48,14 +49,14 @@ jacobsee                       █                    5%
 
 | 指标 | 上双周 | 本双周 | 变化 | 趋势 |
 |------|--------|--------|------|------|
-| **总活动量** | 27 | **19** | -30% | 📉 -8 |
+| **总活动量** | 37 | **23** | -38% | 📉 -14 |
 | Pull Request | 9 | 11 | +22% | 📈 +2 |
 | Issue | 2 | 1 | -50% | 📉 -1 |
-| Commit | 16 | 7 | -56% | 📉 -9 |
+| Commit | 26 | 11 | -58% | 📉 -15 |
 
 - 🆕 **新增活跃仓库**：`karmada-io/community`, `kubernetes-sigs/controller-runtime`, `kubeservice-stack/modelx`, `loggie-io/loggie`
 - ❌ **不再活跃的仓库**：`ahmetb/gen-crd-api-reference-docs`, `dongjiang1989/customapis`, `kubeflow/mpi-operator`, `kubernetes/kubernetes`, `kubeservice-stack/custom-limit-range`, `kubeservice-stack/lxcfs-webhook`, `kubeservice-stack/node-metrics`
-- 🔄 **工作重心转移**：从 **prometheus-operator** 转向 **kubeservice-stack**
+- 🔄 **工作重心转移**：从 **kaicontext-lab** 转向 **kubeservice-stack**
 
 ---
 
@@ -63,10 +64,10 @@ jacobsee                       █                    5%
 
 | 指标 | 数量 | 说明 |
 |------|------|------|
-| 📊 **总活动** | **19** | PR + Issue + Commit |
+| 📊 **总活动** | **23** | PR + Issue + Commit |
 | 📝 **Pull Request** | 11 | 已合并 8，开放 3 |
 | 📋 **Issue** | 1 | 创建 Issue |
-| 💻 **Commit** | 7 | 代码提交 |
+| 💻 **Commit** | 11 | 代码提交 |
 
 ---
 
@@ -81,11 +82,11 @@ jacobsee                       █                    5%
 | 2025-02-07（五） | 1 | █░░░░ | PR #7327 (prometheus-operator/prometheus-operator) |
 | 2025-02-08（六） | 3 | ███░░ | PR #696 (loggie-io/loggie); PR #695 (loggie-io/loggie); PR #694 (loggie-io/loggie) |
 | 2025-02-09（日） | 0 | ░░░░░ | — |
-| 2025-02-10（一） | 3 | ███░░ | kubernetes-sigs/controller-tools: 🌱chore: Add gola; jacobsee/usr-kubernetes-sigs-controller-tools: 🌱ch; prometheus-operator/prometheus-operator: Merge pul |
-| 2025-02-11（二） | 3 | ███░░ | PR #7333 (prometheus-operator/prometheus-operator); Issue #102; prometheus-operator/prometheus-operator: update co |
+| **2025-02-10（一）** | **5** | █████ | 5 项活动（jacobsee/usr-kubernetes-sigs-controller-tools, kaicontext-lab/replay-prometheus-operator-dwi1in, prometheus-operator/prometheus-operator） |
+| **2025-02-11（二）** | **5** | █████ | 5 项活动（kaicontext-lab/replay-prometheus-operator-0y1j6b, prometheus-operator/prometheus-operator), prometheus-operator/prometheus-operator） |
 | 2025-02-12（三） | 1 | █░░░░ | PR #32 (kubeservice-stack/modelx) |
 | 2025-02-13（四） | 0 | ░░░░░ | — |
-| **2025-02-14（五）** | **7** | ███████ | 7 项活动（kubeservice-stack/echo, kubeservice-stack/common, kubeservice-stack/echo)） |
+| **2025-02-14（五）** | **7** | ███████ | 7 项活动（kubeservice-stack/echo), prometheus-operator/prometheus-operator), kubeservice-stack/common） |
 | 2025-02-15（六） | 0 | ░░░░░ | — |
 | 2025-02-16（日） | 0 | ░░░░░ | — |
 
@@ -99,12 +100,13 @@ jacobsee                       █                    5%
 
 | 组织 | 活动数 | 占比 | 核心仓库 | 贡献类型 |
 |------|--------|------|----------|----------|
-| **kubeservice-stack** | 7 | 36.8% | kubeservice-stack/modelx(3), kubeservice-stack/common(2), kubeservice-stack/echo(2) | PR, Push |
-| **prometheus-operator** | 5 | 26.3% | prometheus-operator/prometheus-operator(5) | PR, Push |
-| loggie-io | 3 | 15.8% | loggie-io/loggie(3) | PR |
-| kubernetes-sigs | 2 | 10.5% | kubernetes-sigs/controller-tools(1), kubernetes-sigs/controller-runtime(1) | Push |
-| karmada-io | 1 | 5.3% | karmada-io/community(1) | Issue |
-| jacobsee | 1 | 5.3% | jacobsee/usr-kubernetes-sigs-controller-tools(1) | Push |
+| **kubeservice-stack** | 7 | 30.4% | kubeservice-stack/modelx(3), kubeservice-stack/common(2), kubeservice-stack/echo(2) | PR, Push |
+| **prometheus-operator** | 5 | 21.7% | prometheus-operator/prometheus-operator(5) | PR, Push |
+| kaicontext-lab | 4 | 17.4% | kaicontext-lab/replay-prometheus-operator-0y1j6b(2), kaicontext-lab/replay-prometheus-operator-dwi1in(2) | Push |
+| loggie-io | 3 | 13.0% | loggie-io/loggie(3) | PR |
+| kubernetes-sigs | 2 | 8.7% | kubernetes-sigs/controller-tools(1), kubernetes-sigs/controller-runtime(1) | Push |
+| karmada-io | 1 | 4.3% | karmada-io/community(1) | Issue |
+| jacobsee | 1 | 4.3% | jacobsee/usr-kubernetes-sigs-controller-tools(1) | Push |
 
 ### 4.2 仓库详细 Top 10
 
@@ -115,10 +117,11 @@ jacobsee                       █                    5%
 | 3 | **loggie-io/loggie** | 3 | 3 | 0 | 0 | PR #696: feat: Add automatic memory limit handling; PR #695: chore: update `automaxprocs` version and ; PR #694: Fix: When file was truncated，start from t |
 | 4 | **kubeservice-stack/common** | 2 | 1 | 0 | 1 | PR #55: Chore: add go.mod and go.sum; Commit: add go.mod and go.sum (#55) |
 | 5 | **kubeservice-stack/echo** | 2 | 1 | 0 | 1 | PR #32: Chore: Upgrade Go version v1.24; Commit: Chore: Upgrade Go version v1.24 (#32) |
-| 6 | **karmada-io/community** | 1 | 0 | 1 | 0 | Issue #102: Karmada Adopter Group Application for  |
-| 7 | **kubernetes-sigs/controller-tools** | 1 | 0 | 0 | 1 | Commit: 🌱chore: Add golangci-lint linters (#1134) |
-| 8 | **kubernetes-sigs/controller-runtime** | 1 | 0 | 0 | 1 | Commit: ✨feat: add GoCollector and ProcessCollecto |
-| 9 | **jacobsee/usr-kubernetes-sigs-controller-tools** | 1 | 0 | 0 | 1 | Commit: 🌱chore: Add golangci-lint linters (#1134) |
+| 6 | **kaicontext-lab/replay-prometheus-operator-0y1j6b** | 2 | 0 | 0 | 2 | Commit: update controller-tools version to v0.17.2; Commit: Merge pull request #7327 from kubeservice- |
+| 7 | **kaicontext-lab/replay-prometheus-operator-dwi1in** | 2 | 0 | 0 | 2 | Commit: update controller-tools version to v0.17.2; Commit: Merge pull request #7327 from kubeservice- |
+| 8 | **karmada-io/community** | 1 | 0 | 1 | 0 | Issue #102: Karmada Adopter Group Application for  |
+| 9 | **kubernetes-sigs/controller-tools** | 1 | 0 | 0 | 1 | Commit: 🌱chore: Add golangci-lint linters (#1134) |
+| 10 | **kubernetes-sigs/controller-runtime** | 1 | 0 | 0 | 1 | Commit: ✨feat: add GoCollector and ProcessCollecto |
 
 ---
 
@@ -207,7 +210,9 @@ jacobsee                       █                    5%
 
 | 仓库 | Commit数 | 最新提交 | 主要变更 |
 |------|---------|---------|---------|
+| kaicontext-lab/replay-prometheus-operator-0y1j6b | 2 | 2025-02-11 | update controller-tools version to v0.17.2; Merge pull request #7327 from kubeservice-stack/su |
 | prometheus-operator/prometheus-operator | 2 | 2025-02-11 | update controller-tools version to v0.17.2; Merge pull request #7327 from kubeservice-stack/su |
+| kaicontext-lab/replay-prometheus-operator-dwi1in | 2 | 2025-02-11 | update controller-tools version to v0.17.2; Merge pull request #7327 from kubeservice-stack/su |
 | kubernetes-sigs/controller-tools | 1 | 2025-02-10 | 🌱chore: Add golangci-lint linters (#1134) |
 | kubernetes-sigs/controller-runtime | 1 | 2025-02-06 | ✨feat: add GoCollector and ProcessCollector metric |
 | jacobsee/usr-kubernetes-sigs-controller-tools | 1 | 2025-02-10 | 🌱chore: Add golangci-lint linters (#1134) |
@@ -232,4 +237,4 @@ jacobsee                       █                    5%
 
 ---
 
-*报告生成时间：2026-12-07 | 数据来源：GitHub Search API, Events API*
+*报告生成时间：2026-12-14 | 数据来源：GitHub Search API, Events API*

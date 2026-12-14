@@ -5,7 +5,7 @@
 > **身份**：Baidu && Alibaba && DiDi && Huawei | Beijing
 > **简介**：I like share！
 @prometheus & @agentgateway & @kubernetes-sigs team member. @ai-dynamo contributor
-> **公开仓库数**：270 | **Followers**：107 | **Following**：43
+> **公开仓库数**：270 | **Followers**：108 | **Following**：33
 
 ---
 
@@ -15,19 +15,20 @@
 
 | 维度 | 数值 |
 |------|------|
-| 涉及组织数 | **12** 个 |
-| 涉及仓库数 | **12** 个 |
+| 涉及组织数 | **13** 个 |
+| 涉及仓库数 | **14** 个 |
 | Pull Request 数 | **5** 个（已合并 5，开放 0） |
 | Issue 数 | **1** 个 |
-| Commit 数 | **14** 次 |
-| 总活动量 | **20** |
+| Commit 数 | **16** 次 |
+| 总活动量 | **22** |
 
 ### 🎯 工作重心分布
 
 ```
-prometheus-operator            ████                 20%
-kubeservice-stack              ████                 20%
-volcano-sh                     ███                  15%
+prometheus-operator            ███                  18%
+kubeservice-stack              ███                  18%
+volcano-sh                     ██                   14%
+kaicontext-lab                 █                    9%
 solution156                    █                    5%
 AhmaadKaleeem                  █                    5%
 apecloud                       █                    5%
@@ -41,11 +42,11 @@ kev1N916                       █                    5%
 
 ### 💡 核心总结
 
-1. **prometheus-operator** 是最大贡献方向（20%），涉及 1 个仓库，共 4 次活动。
+1. **prometheus-operator** 是最大贡献方向（18%），涉及 1 个仓库，共 4 次活动。
 2. 共 **5** 个 PR 已合并，覆盖 3 个仓库。
 3. 活跃高峰出现在 **2025-07-09**（11 次活动），展现了高强度的工作节奏。
 4. 创建了 **1** 个 Issue，涉及项目规划、Bug 追踪和社区互动。
-5. 在 12 个仓库提交了 **14** 次代码。
+5. 在 14 个仓库提交了 **16** 次代码。
 
 ### 📊 与上一个双周对比
 
@@ -53,10 +54,10 @@ kev1N916                       █                    5%
 
 | 指标 | 上双周 | 本双周 | 变化 | 趋势 |
 |------|--------|--------|------|------|
-| **总活动量** | 23 | **20** | -13% | 📉 -3 |
+| **总活动量** | 29 | **22** | -24% | 📉 -7 |
 | Pull Request | 10 | 5 | -50% | 📉 -5 |
 | Issue | 0 | 1 | 🆕 新增 | 📈 +1 |
-| Commit | 13 | 14 | +8% | 📈 +1 |
+| Commit | 19 | 16 | -16% | 📉 -3 |
 
 - 🆕 **新增活跃仓库**：`AhmaadKaleeem/volcano`, `GsonZhao/volcano`, `bhcoder23/volcano`, `ckyuto/volcano-upstream`, `handan-yxh/volcano-old-test`, `helloworldjhb/volcano`, `kev1N916/volcano`, `kubeservice-stack/golang-tools`, `volcano-sh/volcano`
 - ❌ **不再活跃的仓库**：`dongjiang1989/dongjiang1989`, `jacobsee/usr-kubernetes-sigs-controller-tools`, `kubernetes-sigs/controller-runtime`, `kubernetes-sigs/controller-tools`
@@ -68,10 +69,10 @@ kev1N916                       █                    5%
 
 | 指标 | 数量 | 说明 |
 |------|------|------|
-| 📊 **总活动** | **20** | PR + Issue + Commit |
+| 📊 **总活动** | **22** | PR + Issue + Commit |
 | 📝 **Pull Request** | 5 | 已合并 5，开放 0 |
 | 📋 **Issue** | 1 | 创建 Issue |
-| 💻 **Commit** | 14 | 代码提交 |
+| 💻 **Commit** | 16 | 代码提交 |
 
 ---
 
@@ -81,12 +82,12 @@ kev1N916                       █                    5%
 |------|--------|--------|----------|
 | 2025-07-07（一） | 2 | ██░░░ | solution156/kubeblocks-addons: Fix: add redis shar; apecloud/kubeblocks-addons: Fix: add redis shardin |
 | 2025-07-08（二） | 0 | ░░░░░ | — |
-| **2025-07-09（三）** | **11** | ███████████ | 11 项活动（volcano-sh/volcano, GsonZhao/volcano, volcano-sh/volcano)） |
-| 2025-07-10（四） | 1 | █░░░░ | prometheus-operator/prometheus-operator: update go |
+| **2025-07-09（三）** | **11** | ███████████ | 11 项活动（bhcoder23/volcano, prometheus-operator/prometheus-operator), volcano-sh/volcano） |
+| 2025-07-10（四） | 3 | ███░░ | kaicontext-lab/replay-prometheus-operator-0y1j6b: ; prometheus-operator/prometheus-operator: update go; kaicontext-lab/replay-prometheus-operator-dwi1in:  |
 | 2025-07-11（五） | 0 | ░░░░░ | — |
 | 2025-07-12（六） | 0 | ░░░░░ | — |
 | 2025-07-13（日） | 0 | ░░░░░ | — |
-| 2025-07-14（一） | 4 | ████░ | 4 项活动（kubeservice-stack/golang-tools), kubeservice-stack/golang-tools） |
+| 2025-07-14（一） | 4 | ████░ | 4 项活动（kubeservice-stack/golang-tools, kubeservice-stack/golang-tools)） |
 | 2025-07-15（二） | 0 | ░░░░░ | — |
 | 2025-07-16（三） | 2 | ██░░░ | PR #7728 (prometheus-operator/prometheus-operator); PR #7725 (prometheus-operator/prometheus-operator) |
 | 2025-07-17（四） | 0 | ░░░░░ | — |
@@ -104,18 +105,19 @@ kev1N916                       █                    5%
 
 | 组织 | 活动数 | 占比 | 核心仓库 | 贡献类型 |
 |------|--------|------|----------|----------|
-| prometheus-operator | 4 | 20.0% | prometheus-operator/prometheus-operator(4) | PR, Push |
-| kubeservice-stack | 4 | 20.0% | kubeservice-stack/golang-tools(4) | PR, Push |
-| volcano-sh | 3 | 15.0% | volcano-sh/volcano(3) | Issue, PR, Push |
-| solution156 | 1 | 5.0% | solution156/kubeblocks-addons(1) | Push |
-| AhmaadKaleeem | 1 | 5.0% | AhmaadKaleeem/volcano(1) | Push |
-| apecloud | 1 | 5.0% | apecloud/kubeblocks-addons(1) | Push |
-| bhcoder23 | 1 | 5.0% | bhcoder23/volcano(1) | Push |
-| GsonZhao | 1 | 5.0% | GsonZhao/volcano(1) | Push |
-| handan-yxh | 1 | 5.0% | handan-yxh/volcano-old-test(1) | Push |
-| helloworldjhb | 1 | 5.0% | helloworldjhb/volcano(1) | Push |
-| ckyuto | 1 | 5.0% | ckyuto/volcano-upstream(1) | Push |
-| kev1N916 | 1 | 5.0% | kev1N916/volcano(1) | Push |
+| prometheus-operator | 4 | 18.2% | prometheus-operator/prometheus-operator(4) | PR, Push |
+| kubeservice-stack | 4 | 18.2% | kubeservice-stack/golang-tools(4) | PR, Push |
+| volcano-sh | 3 | 13.6% | volcano-sh/volcano(3) | Issue, PR, Push |
+| kaicontext-lab | 2 | 9.1% | kaicontext-lab/replay-prometheus-operator-0y1j6b(1), kaicontext-lab/replay-prometheus-operator-dwi1in(1) | Push |
+| solution156 | 1 | 4.5% | solution156/kubeblocks-addons(1) | Push |
+| AhmaadKaleeem | 1 | 4.5% | AhmaadKaleeem/volcano(1) | Push |
+| apecloud | 1 | 4.5% | apecloud/kubeblocks-addons(1) | Push |
+| bhcoder23 | 1 | 4.5% | bhcoder23/volcano(1) | Push |
+| GsonZhao | 1 | 4.5% | GsonZhao/volcano(1) | Push |
+| handan-yxh | 1 | 4.5% | handan-yxh/volcano-old-test(1) | Push |
+| helloworldjhb | 1 | 4.5% | helloworldjhb/volcano(1) | Push |
+| ckyuto | 1 | 4.5% | ckyuto/volcano-upstream(1) | Push |
+| kev1N916 | 1 | 4.5% | kev1N916/volcano(1) | Push |
 
 ### 4.2 仓库详细 Top 10
 
@@ -128,9 +130,9 @@ kev1N916                       █                    5%
 | 5 | **AhmaadKaleeem/volcano** | 1 | 0 | 0 | 1 | Commit: fix jobflow status with vcjob Status Termi |
 | 6 | **apecloud/kubeblocks-addons** | 1 | 0 | 0 | 1 | Commit: Fix: add redis sharding cluster podAntiAff |
 | 7 | **bhcoder23/volcano** | 1 | 0 | 0 | 1 | Commit: fix jobflow status with vcjob Status Termi |
-| 8 | **GsonZhao/volcano** | 1 | 0 | 0 | 1 | Commit: fix jobflow status with vcjob Status Termi |
-| 9 | **handan-yxh/volcano-old-test** | 1 | 0 | 0 | 1 | Commit: fix jobflow status with vcjob Status Termi |
-| 10 | **helloworldjhb/volcano** | 1 | 0 | 0 | 1 | Commit: fix jobflow status with vcjob Status Termi |
+| 8 | **kaicontext-lab/replay-prometheus-operator-0y1j6b** | 1 | 0 | 0 | 1 | Commit: update golangci-lint version (#7695) |
+| 9 | **GsonZhao/volcano** | 1 | 0 | 0 | 1 | Commit: fix jobflow status with vcjob Status Termi |
+| 10 | **handan-yxh/volcano-old-test** | 1 | 0 | 0 | 1 | Commit: fix jobflow status with vcjob Status Termi |
 
 ---
 
@@ -216,6 +218,7 @@ kev1N916                       █                    5%
 | AhmaadKaleeem/volcano | 1 | 2025-07-09 | fix jobflow status with vcjob Status Terminated |
 | apecloud/kubeblocks-addons | 1 | 2025-07-07 | Fix: add redis sharding cluster podAntiAffinity (# |
 | bhcoder23/volcano | 1 | 2025-07-09 | fix jobflow status with vcjob Status Terminated |
+| kaicontext-lab/replay-prometheus-operator-0y1j6b | 1 | 2025-07-10 | update golangci-lint version (#7695) |
 | GsonZhao/volcano | 1 | 2025-07-09 | fix jobflow status with vcjob Status Terminated |
 | handan-yxh/volcano-old-test | 1 | 2025-07-09 | fix jobflow status with vcjob Status Terminated |
 | prometheus-operator/prometheus-operator | 1 | 2025-07-10 | update golangci-lint version (#7695) |
@@ -223,6 +226,7 @@ kev1N916                       █                    5%
 | ckyuto/volcano-upstream | 1 | 2025-07-09 | fix jobflow status with vcjob Status Terminated |
 | volcano-sh/volcano | 1 | 2025-07-09 | fix jobflow status with vcjob Status Terminated |
 | kev1N916/volcano | 1 | 2025-07-09 | fix jobflow status with vcjob Status Terminated |
+| kaicontext-lab/replay-prometheus-operator-dwi1in | 1 | 2025-07-10 | update golangci-lint version (#7695) |
 
 ---
 
@@ -240,4 +244,4 @@ kev1N916                       █                    5%
 
 ---
 
-*报告生成时间：2026-12-07 | 数据来源：GitHub Search API, Events API*
+*报告生成时间：2026-12-14 | 数据来源：GitHub Search API, Events API*

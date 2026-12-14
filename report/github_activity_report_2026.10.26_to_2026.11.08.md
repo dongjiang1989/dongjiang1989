@@ -5,7 +5,7 @@
 > **身份**：Baidu && Alibaba && DiDi && Huawei | Beijing
 > **简介**：I like share！
 @prometheus & @agentgateway & @kubernetes-sigs team member. @ai-dynamo contributor
-> **公开仓库数**：270 | **Followers**：107 | **Following**：43
+> **公开仓库数**：270 | **Followers**：108 | **Following**：33
 
 ---
 
@@ -17,7 +17,7 @@
 |------|------|
 | 涉及组织数 | **18** 个 |
 | 涉及仓库数 | **23** 个 |
-| Pull Request 数 | **41** 个（已合并 28，开放 13） |
+| Pull Request 数 | **41** 个（已合并 29，开放 12） |
 | Issue 数 | **7** 个 |
 | Commit 数 | **37** 次 |
 | 总活动量 | **85** |
@@ -48,8 +48,8 @@ XHToken                        █                    1%
 ### 💡 核心总结
 
 1. **kubernetes-sigs** 是最大贡献方向（20%），涉及 4 个仓库，共 17 次活动。
-2. 共 **28** 个 PR 已合并，覆盖 13 个仓库。
-3. **13** 个 PR 仍在开放/Review 中。
+2. 共 **29** 个 PR 已合并，覆盖 13 个仓库。
+3. **12** 个 PR 仍在开放/Review 中。
 4. 活跃高峰出现在 **2026-11-05**（17 次活动），展现了高强度的工作节奏。
 5. 创建了 **7** 个 Issue，涉及项目规划、Bug 追踪和社区互动。
 6. 在 18 个仓库提交了 **37** 次代码。
@@ -60,13 +60,13 @@ XHToken                        █                    1%
 
 | 指标 | 上双周 | 本双周 | 变化 | 趋势 |
 |------|--------|--------|------|------|
-| **总活动量** | 34 | **85** | +150% | 📈 +51 |
+| **总活动量** | 35 | **85** | +143% | 📈 +50 |
 | Pull Request | 12 | 41 | +242% | 📈 +29 |
 | Issue | 3 | 7 | +133% | 📈 +4 |
-| Commit | 19 | 37 | +95% | 📈 +18 |
+| Commit | 20 | 37 | +85% | 📈 +17 |
 
 - 🆕 **新增活跃仓库**：`NVIDIA/TensorRT-LLM`, `a-ghorbani/pocketpal-ai`, `a-ghorbani/pocketpal-device-rules`, `a2aproject/a2a-go`, `agent-substrate/substrate`, `ai-dynamo/grove`, `kubernetes-sigs/controller-runtime`, `kubernetes-sigs/kubebuilder`, `mybigday/llama.rn`, `openenv/OpenEnv`, `prometheus-community/prom-label-proxy`, `prometheus/prometheus`, `pytorch/executorch`
-- ❌ **不再活跃的仓库**：`XHToken/dsh-intelligent-router`, `agentgateway/website`, `kubeai-project/kubeai`, `meta-pytorch/tokenizers`, `vllm-project/aibrix`
+- ❌ **不再活跃的仓库**：`XHToken/dsh-intelligent-router`, `agentgateway/website`, `aiagentdeveloper-algo/kube-ai`, `kubeai-project/kubeai`, `meta-pytorch/tokenizers`, `vllm-project/aibrix`
 - ✅ **工作重心稳定**：继续聚焦 **kubernetes-sigs**
 
 ---
@@ -76,7 +76,7 @@ XHToken                        █                    1%
 | 指标 | 数量 | 说明 |
 |------|------|------|
 | 📊 **总活动** | **85** | PR + Issue + Commit |
-| 📝 **Pull Request** | 41 | 已合并 28，开放 13 |
+| 📝 **Pull Request** | 41 | 已合并 29，开放 12 |
 | 📋 **Issue** | 7 | 创建 Issue |
 | 💻 **Commit** | 37 | 代码提交 |
 
@@ -86,18 +86,18 @@ XHToken                        █                    1%
 
 | 日期 | 活动数 | 活跃度 | 主要工作 |
 |------|--------|--------|----------|
-| **2026-10-26（一）** | **12** | ████████████ | 12 项活动（agentgateway/agentgateway, dongjiang1989/dongjiang1989, kubernetes-sigs/agent-sandbox)） |
-| **2026-10-27（二）** | **8** | ████████ | 8 项活动（agent-substrate/substrate), a2aproject/a2a-go), kubernetes-sigs/agent-sandbox)） |
-| **2026-10-28（三）** | **6** | ██████ | 6 项活动（XHToken/Spark-X2.6, a-ghorbani/pocketpal-device-rules, prometheus-operator/prometheus-operator)） |
-| **2026-10-29（四）** | **9** | █████████ | 9 项活动（pytorch/executorch), agentgateway/agentgateway, kubernetes-sigs/agent-sandbox)） |
+| **2026-10-26（一）** | **12** | ████████████ | 12 项活动（dongjiang1989/dongjiang1989, kubernetes-sigs/controller-runtime), kubernetes-sigs/controller-tools)） |
+| **2026-10-27（二）** | **8** | ████████ | 8 项活动（agent-substrate/substrate), a2aproject/a2a-go), agentgateway/agentgateway)） |
+| **2026-10-28（三）** | **6** | ██████ | 6 项活动（XHToken/Spark-X2.6, prometheus-operator/prometheus-operator), a-ghorbani/pocketpal-device-rules)） |
+| **2026-10-29（四）** | **9** | █████████ | 9 项活动（prometheus-operator/prometheus-operator), prometheus-operator/prometheus-operator, BRIDGE-ALLAH/MW-GATEWAY） |
 | 2026-10-30（五） | 2 | ██░░░ | mybigday/llama.rn: feat: sync llama.cpp to v0.8.0 ; kubernetes-sigs/agent-sandbox: examples: Add an ex |
 | 2026-10-31（六） | 1 | █░░░░ | pytorch/executorch: feat(example): Add Spark-X2.6  |
 | 2026-11-01（日） | 0 | ░░░░░ | — |
-| **2026-11-02（一）** | **11** | ███████████ | 11 项活动（ai-dynamo/dynamo, kubernetes-sigs/agent-sandbox), goodfire-ai/dynamo-goodfire） |
-| 2026-11-03（二） | 4 | ████░ | 4 项活动（agentgateway/agentgateway, BRIDGE-ALLAH/MW-GATEWAY） |
-| **2026-11-04（三）** | **7** | ███████ | 7 项活动（NVIDIA/TensorRT-LLM), openenv/OpenEnv), kubernetes-sigs/kubebuilder)） |
-| **2026-11-05（四）** | **17** | █████████████████ | 17 项活动（openenv/OpenEnv, prometheus/prometheus), kubernetes-sigs/kubebuilder） |
-| **2026-11-06（五）** | **7** | ███████ | 7 项活动（prometheus-community/prom-label-proxy), kubernetes-sigs/agent-sandbox), prometheus-operator/prometheus-operator)） |
+| **2026-11-02（一）** | **11** | ███████████ | 11 项活动（prometheus-operator/prometheus-operator), goodfire-ai/dynamo-goodfire, agentgateway/agentgateway)） |
+| 2026-11-03（二） | 4 | ████░ | 4 项活动（BRIDGE-ALLAH/MW-GATEWAY, agentgateway/agentgateway） |
+| **2026-11-04（三）** | **7** | ███████ | 7 项活动（openenv/OpenEnv), kubernetes-sigs/kubebuilder), NVIDIA/TensorRT-LLM)） |
+| **2026-11-05（四）** | **17** | █████████████████ | 17 项活动（prometheus-operator/prometheus-operator), a2aproject/a2a-go), openenv/OpenEnv） |
+| **2026-11-06（五）** | **7** | ███████ | 7 项活动（prometheus-community/prom-label-proxy, prometheus-operator/prometheus-operator), prometheus-community/prom-label-proxy)） |
 | 2026-11-07（六） | 1 | █░░░░ | kubernetes-sigs/agent-sandbox: fix(sandbox-router) |
 | 2026-11-08（日） | 0 | ░░░░░ | — |
 
@@ -176,11 +176,12 @@ XHToken                        █                    1%
 | 21 | a2aproject/a2a-go | [#497](https://github.com/a2aproject/a2a-go/pull/497) | fix(a2aclient): honor API key security scheme Location | ✅ 已合并 |
 | 22 | a2aproject/a2a-go | [#496](https://github.com/a2aproject/a2a-go/pull/496) | feat(a2asrv): agent card HTTP caching (ETag/304, opt-in Cache-Control) | ✅ 已合并 |
 | 23 | kubernetes-sigs/agent-sandbox | [#2073](https://github.com/kubernetes-sigs/agent-sandbox/pull/2073) | Add dongjiang1989 to internal/metrics and packages/sandboxd OWNERS | 🔒 已关闭 |
-| 24 | agentgateway/agentgateway | [#4151](https://github.com/agentgateway/agentgateway/pull/4151) | llm: send thinkingLevel instead of thinkingBudget for gemma-4 and gemi | ✅ 已合并 |
-| 25 | ai-dynamo/dynamo | [#17304](https://github.com/ai-dynamo/dynamo/pull/17304) | feat(operator): add dynamo_operator_build_info metric | ✅ 已合并 |
-| 26 | kubernetes-sigs/controller-runtime | [#3626](https://github.com/kubernetes-sigs/controller-runtime/pull/3626) | 🌱 Update golangci-lint to v2.15.0 | ✅ 已合并 |
-| 27 | kubernetes-sigs/controller-tools | [#1496](https://github.com/kubernetes-sigs/controller-tools/pull/1496) | 🌱 Upgrade golangci-lint to v2.15.0 | ✅ 已合并 |
-| 28 | kubernetes-sigs/agent-sandbox | [#2064](https://github.com/kubernetes-sigs/agent-sandbox/pull/2064) | feat(examples): add deepagents example | ✅ 已合并 |
+| 24 | agentgateway/agentgateway | [#4172](https://github.com/agentgateway/agentgateway/pull/4172) | config: keep the hybrid Postgres LISTEN connection alive to bound conf | ✅ 已合并 |
+| 25 | agentgateway/agentgateway | [#4151](https://github.com/agentgateway/agentgateway/pull/4151) | llm: send thinkingLevel instead of thinkingBudget for gemma-4 and gemi | ✅ 已合并 |
+| 26 | ai-dynamo/dynamo | [#17304](https://github.com/ai-dynamo/dynamo/pull/17304) | feat(operator): add dynamo_operator_build_info metric | ✅ 已合并 |
+| 27 | kubernetes-sigs/controller-runtime | [#3626](https://github.com/kubernetes-sigs/controller-runtime/pull/3626) | 🌱 Update golangci-lint to v2.15.0 | ✅ 已合并 |
+| 28 | kubernetes-sigs/controller-tools | [#1496](https://github.com/kubernetes-sigs/controller-tools/pull/1496) | 🌱 Upgrade golangci-lint to v2.15.0 | ✅ 已合并 |
+| 29 | kubernetes-sigs/agent-sandbox | [#2064](https://github.com/kubernetes-sigs/agent-sandbox/pull/2064) | feat(examples): add deepagents example | ✅ 已合并 |
 
 ### 5.2 进行中 / 开放的 PR 🔄
 
@@ -198,7 +199,6 @@ XHToken                        █                    1%
 | 10 | agent-substrate/substrate | [#3305](https://github.com/agent-substrate/substrate/pull/3305) | ateapi: reject policy members that exceed OpenFGA's 512-byte user limi | 🔄 开放 |
 | 11 | agent-substrate/substrate | [#3304](https://github.com/agent-substrate/substrate/pull/3304) | ateapi: fix name the target template UID in the source Tag mismatch er | 🔄 开放 |
 | 12 | kubernetes-sigs/agent-sandbox | [#2072](https://github.com/kubernetes-sigs/agent-sandbox/pull/2072) | docs(kep-539.2): add exit event retention, Wait RPC, and detached proc | 🔄 开放 |
-| 13 | agentgateway/agentgateway | [#4172](https://github.com/agentgateway/agentgateway/pull/4172) | config: keep the hybrid Postgres LISTEN connection alive to bound conf | 🔄 开放 |
 
 ---
 
@@ -323,4 +323,4 @@ XHToken                        █                    1%
 
 ---
 
-*报告生成时间：2026-12-07 | 数据来源：GitHub Search API, Events API*
+*报告生成时间：2026-12-14 | 数据来源：GitHub Search API, Events API*

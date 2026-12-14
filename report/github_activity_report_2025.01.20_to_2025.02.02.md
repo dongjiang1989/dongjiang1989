@@ -5,7 +5,7 @@
 > **身份**：Baidu && Alibaba && DiDi && Huawei | Beijing
 > **简介**：I like share！
 @prometheus & @agentgateway & @kubernetes-sigs team member. @ai-dynamo contributor
-> **公开仓库数**：270 | **Followers**：107 | **Following**：43
+> **公开仓库数**：270 | **Followers**：108 | **Following**：33
 
 ---
 
@@ -15,33 +15,34 @@
 
 | 维度 | 数值 |
 |------|------|
-| 涉及组织数 | **8** 个 |
-| 涉及仓库数 | **12** 个 |
+| 涉及组织数 | **9** 个 |
+| 涉及仓库数 | **14** 个 |
 | Pull Request 数 | **9** 个（已合并 9，开放 0） |
 | Issue 数 | **2** 个 |
-| Commit 数 | **16** 次 |
-| 总活动量 | **27** |
+| Commit 数 | **26** 次 |
+| 总活动量 | **37** |
 
 ### 🎯 工作重心分布
 
 ```
-prometheus-operator            ██████               33%
-kubeservice-stack              █████                26%
-kubernetes-sigs                ██                   15%
-kubernetes                     █                    7%
-dongjiang1989                  █                    7%
-ahmetb                         █                    4%
-kubeflow                       █                    4%
-jacobsee                       █                    4%
+kaicontext-lab                 █████                27%
+prometheus-operator            ████                 24%
+kubeservice-stack              ███                  19%
+kubernetes-sigs                ██                   11%
+kubernetes                     █                    5%
+dongjiang1989                  █                    5%
+ahmetb                         █                    3%
+kubeflow                       █                    3%
+jacobsee                       █                    3%
 ```
 
 ### 💡 核心总结
 
-1. **prometheus-operator** 是最大贡献方向（33%），涉及 1 个仓库，共 9 次活动。
+1. **kaicontext-lab** 是最大贡献方向（27%），涉及 2 个仓库，共 10 次活动。
 2. 共 **9** 个 PR 已合并，覆盖 5 个仓库。
-3. 活跃高峰出现在 **2025-01-22**（10 次活动），展现了高强度的工作节奏。
+3. 活跃高峰出现在 **2025-01-22**（12 次活动），展现了高强度的工作节奏。
 4. 创建了 **2** 个 Issue，涉及项目规划、Bug 追踪和社区互动。
-5. 在 9 个仓库提交了 **16** 次代码。
+5. 在 11 个仓库提交了 **26** 次代码。
 
 ### 📊 与上一个双周对比
 
@@ -49,14 +50,14 @@ jacobsee                       █                    4%
 
 | 指标 | 上双周 | 本双周 | 变化 | 趋势 |
 |------|--------|--------|------|------|
-| **总活动量** | 78 | **27** | -65% | 📉 -51 |
+| **总活动量** | 88 | **37** | -58% | 📉 -51 |
 | Pull Request | 13 | 9 | -31% | 📉 -4 |
 | Issue | 1 | 2 | +100% | 📈 +1 |
-| Commit | 64 | 16 | -75% | 📉 -48 |
+| Commit | 74 | 26 | -65% | 📉 -48 |
 
 - 🆕 **新增活跃仓库**：`ahmetb/gen-crd-api-reference-docs`, `dongjiang1989/customapis`, `jacobsee/usr-kubernetes-sigs-controller-tools`, `kubeflow/mpi-operator`, `kubernetes-sigs/controller-tools`, `kubernetes/kubernetes`, `kubeservice-stack/custom-limit-range`, `kubeservice-stack/node-metrics`
 - ❌ **不再活跃的仓库**：`0xkato/prometheus-fork`, `Benqacemsalah/alertmanager`, `Carson-Ax/alertmanager`, `CodeLinaro-mirror/yocto-mirrors_github_prometheus_common`, `Rishi2600/prometheus`, `SINDEKARHAS/Prometheus`, `Sanjaykumar2-creator/aispm-test-33`, `Synaptica-cor/prometheus`, `aimultiple-benchmark/prometheus-bench-cp-2`, `aimultiple-benchmark/prometheus-bench-cr-2`, `aimultiple-benchmark/prometheus-bench-cur-2`, `aimultiple-benchmark/prometheus-bench-gre-2`, `aperturerobotics/prometheus-lite`, `bablubhandary/Monitoring-Project-Build-a-Dashboard-with-Prometheus-Grafana`, `chromium-full-mirror/external_github.com_prometheus_common`, `demogxp-mig/prometheus`, `demogxp-mig2/prometheus`, `dongjiang1989/dongjiang1989`, `elouafi-abderrahmane-2002/prometheus`, `embryo-zero/embryo-monitor`, `golangci/golangci-lint`, `grafana/mimir-prometheus`, `guilhermerossoni7-commits/finding-dory-prometheus-typed-label-sorting`, `karmada-io/karmada`, `kubernetes-sigs/controller-runtime`, `kubeservice-stack/kubservice-charts`, `kubeservice-stack/script_exporter`, `mayhemheroes/prometheus`, `mlops143681/prometheus`, `muhammedalimalik901-code/Alert-Manager-Experiment`, `nallagondu/kob-alertmanager-v12`, `niksingla/finding-dory-prometheus-typed-label-sorting`, `priyapaanchoco-boop/vcode-prometheus-typed-label-sorting`, `prometheus/alertmanager`, `prometheus/common`, `prometheus/prometheus`, `pvlltvk/proxeus-prometheus`, `rajendra-k10200/prometheus`, `rhobs/obo-prometheus`, `sg-scale/prometheus--v3.8.1`, `shawnlinator/beryl-seal`, `tennisleng/alertmanager`, `thanos-io/thanos-prometheus`, `thockin/go-build-template`
-- 🔄 **工作重心转移**：从 **kubeservice-stack** 转向 **prometheus-operator**
+- 🔄 **工作重心转移**：从 **kubeservice-stack** 转向 **kaicontext-lab**
 
 ---
 
@@ -64,10 +65,10 @@ jacobsee                       █                    4%
 
 | 指标 | 数量 | 说明 |
 |------|------|------|
-| 📊 **总活动** | **27** | PR + Issue + Commit |
+| 📊 **总活动** | **37** | PR + Issue + Commit |
 | 📝 **Pull Request** | 9 | 已合并 9，开放 0 |
 | 📋 **Issue** | 2 | 创建 Issue |
-| 💻 **Commit** | 16 | 代码提交 |
+| 💻 **Commit** | 26 | 代码提交 |
 
 ---
 
@@ -75,22 +76,22 @@ jacobsee                       █                    4%
 
 | 日期 | 活动数 | 活跃度 | 主要工作 |
 |------|--------|--------|----------|
-| 2025-01-20（一） | 3 | ███░░ | PR #679 (kubeflow/mpi-operator); PR #7287 (prometheus-operator/prometheus-operator); prometheus-operator/prometheus-operator: chore: up |
-| **2025-01-21（二）** | **6** | ██████ | 6 项活动（kubeservice-stack/lxcfs-webhook, prometheus-operator/prometheus-operator), kubeservice-stack/custom-limit-range） |
-| **2025-01-22（三）** | **10** | ██████████ | 10 项活动（prometheus-operator/prometheus-operator, kubeservice-stack/echo, kubernetes-sigs/controller-tools)） |
-| **2025-01-23（四）** | **5** | █████ | 5 项活动（kubernetes-sigs/controller-tools), dongjiang1989/customapis, kubeservice-stack/common） |
+| **2025-01-20（一）** | **5** | █████ | 5 项活动（prometheus-operator/prometheus-operator), kubeflow/mpi-operator), kaicontext-lab/replay-prometheus-operator-dwi1in） |
+| **2025-01-21（二）** | **6** | ██████ | 6 项活动（kubeservice-stack/node-metrics, kubeservice-stack/custom-limit-range, prometheus-operator/prometheus-operator)） |
+| **2025-01-22（三）** | **12** | ████████████ | 12 项活动（jacobsee/usr-kubernetes-sigs-controller-tools, prometheus-operator/prometheus-operator), kubernetes/kubernetes)） |
+| **2025-01-23（四）** | **5** | █████ | 5 项活动（kubernetes-sigs/controller-tools), kubeservice-stack/common, dongjiang1989/customapis） |
 | 2025-01-24（五） | 0 | ░░░░░ | — |
 | 2025-01-25（六） | 0 | ░░░░░ | — |
 | 2025-01-26（日） | 0 | ░░░░░ | — |
 | 2025-01-27（一） | 0 | ░░░░░ | — |
 | 2025-01-28（二） | 0 | ░░░░░ | — |
 | 2025-01-29（三） | 0 | ░░░░░ | — |
-| 2025-01-30（四） | 2 | ██░░░ | prometheus-operator/prometheus-operator: chore: re; prometheus-operator/prometheus-operator: chore add |
+| **2025-01-30（四）** | **6** | ██████ | 6 项活动（prometheus-operator/prometheus-operator, kaicontext-lab/replay-prometheus-operator-0y1j6b, kaicontext-lab/replay-prometheus-operator-dwi1in） |
 | 2025-01-31（五） | 0 | ░░░░░ | — |
-| 2025-02-01（六） | 1 | █░░░░ | prometheus-operator/prometheus-operator: feat: Add |
+| 2025-02-01（六） | 3 | ███░░ | kaicontext-lab/replay-prometheus-operator-0y1j6b: ; prometheus-operator/prometheus-operator: feat: Add; kaicontext-lab/replay-prometheus-operator-dwi1in:  |
 | 2025-02-02（日） | 0 | ░░░░░ | — |
 
-> **活跃高峰**：2025-01-22（10 次活动）为最高峰。
+> **活跃高峰**：2025-01-22（12 次活动）为最高峰。
 
 ---
 
@@ -100,29 +101,30 @@ jacobsee                       █                    4%
 
 | 组织 | 活动数 | 占比 | 核心仓库 | 贡献类型 |
 |------|--------|------|----------|----------|
-| **prometheus-operator** | 9 | 33.3% | prometheus-operator/prometheus-operator(9) | PR, Push |
-| **kubeservice-stack** | 7 | 25.9% | kubeservice-stack/custom-limit-range(3), kubeservice-stack/lxcfs-webhook(1), kubeservice-stack/node-metrics(1) | Push |
-| kubernetes-sigs | 4 | 14.8% | kubernetes-sigs/controller-tools(4) | Issue, PR, Push |
-| kubernetes | 2 | 7.4% | kubernetes/kubernetes(2) | Issue, PR |
-| dongjiang1989 | 2 | 7.4% | dongjiang1989/customapis(2) | Push |
-| ahmetb | 1 | 3.7% | ahmetb/gen-crd-api-reference-docs(1) | PR |
-| kubeflow | 1 | 3.7% | kubeflow/mpi-operator(1) | PR |
-| jacobsee | 1 | 3.7% | jacobsee/usr-kubernetes-sigs-controller-tools(1) | Push |
+| **kaicontext-lab** | 10 | 27.0% | kaicontext-lab/replay-prometheus-operator-0y1j6b(5), kaicontext-lab/replay-prometheus-operator-dwi1in(5) | Push |
+| **prometheus-operator** | 9 | 24.3% | prometheus-operator/prometheus-operator(9) | PR, Push |
+| kubeservice-stack | 7 | 18.9% | kubeservice-stack/custom-limit-range(3), kubeservice-stack/lxcfs-webhook(1), kubeservice-stack/node-metrics(1) | Push |
+| kubernetes-sigs | 4 | 10.8% | kubernetes-sigs/controller-tools(4) | Issue, PR, Push |
+| kubernetes | 2 | 5.4% | kubernetes/kubernetes(2) | Issue, PR |
+| dongjiang1989 | 2 | 5.4% | dongjiang1989/customapis(2) | Push |
+| ahmetb | 1 | 2.7% | ahmetb/gen-crd-api-reference-docs(1) | PR |
+| kubeflow | 1 | 2.7% | kubeflow/mpi-operator(1) | PR |
+| jacobsee | 1 | 2.7% | jacobsee/usr-kubernetes-sigs-controller-tools(1) | Push |
 
 ### 4.2 仓库详细 Top 10
 
 | 排名 | 仓库 | 活动数 | PR数 | Issue数 | Commit数 | 关键工作 |
 |------|------|--------|------|---------|---------|----------|
 | 1 | **prometheus-operator/prometheus-operator** | 9 | 4 | 0 | 5 | PR #7293: chore: remove `GODEBUG=gotypesalias=0` o; PR #7292: Fix: golangci-lint config timeout option; PR #7291: feat: Add custom defined `SecretKeySelec |
-| 2 | **kubernetes-sigs/controller-tools** | 4 | 2 | 1 | 1 | PR #1134: 🌱chore: Add golangci-lint linters; PR #1132: 🌱Bump golangci-lint to v1.63.4; Issue #1133: inline field description added for CR |
-| 3 | **kubeservice-stack/custom-limit-range** | 3 | 0 | 0 | 3 | Commit: Update Dockerfile.certs; Commit: Update Dockerfile; Commit: Create dependabot.yml |
-| 4 | **kubernetes/kubernetes** | 2 | 1 | 1 | 0 | PR #129756: Fix code-generator's `informer-gen/cli; Issue #129774: defaulter-gen v1.32.x imports packa |
-| 5 | **dongjiang1989/customapis** | 2 | 0 | 0 | 2 | Commit: git commit; Commit: first commit |
-| 6 | **ahmetb/gen-crd-api-reference-docs** | 1 | 1 | 0 | 0 | PR #109: fix: update `k8s.io/gengo/v2` version to  |
-| 7 | **kubeflow/mpi-operator** | 1 | 1 | 0 | 0 | PR #679: chore: update k8s to v1.32 |
-| 8 | **kubeservice-stack/lxcfs-webhook** | 1 | 0 | 0 | 1 | Commit: Create dependabot.yml |
-| 9 | **jacobsee/usr-kubernetes-sigs-controller-tools** | 1 | 0 | 0 | 1 | Commit: update controller tools |
-| 10 | **kubeservice-stack/node-metrics** | 1 | 0 | 0 | 1 | Commit: Create dependabot.yml |
+| 2 | **kaicontext-lab/replay-prometheus-operator-0y1j6b** | 5 | 0 | 0 | 5 | Commit: feat: Add support `scrape_failure_log_file; Commit: chore: remove `GODEBUG=gotypesalias=0` opt; Commit: chore add proxy and tls validate (#7239) |
+| 3 | **kaicontext-lab/replay-prometheus-operator-dwi1in** | 5 | 0 | 0 | 5 | Commit: feat: Add support `scrape_failure_log_file; Commit: chore: remove `GODEBUG=gotypesalias=0` opt; Commit: chore add proxy and tls validate (#7239) |
+| 4 | **kubernetes-sigs/controller-tools** | 4 | 2 | 1 | 1 | PR #1134: 🌱chore: Add golangci-lint linters; PR #1132: 🌱Bump golangci-lint to v1.63.4; Issue #1133: inline field description added for CR |
+| 5 | **kubeservice-stack/custom-limit-range** | 3 | 0 | 0 | 3 | Commit: Update Dockerfile.certs; Commit: Update Dockerfile; Commit: Create dependabot.yml |
+| 6 | **kubernetes/kubernetes** | 2 | 1 | 1 | 0 | PR #129756: Fix code-generator's `informer-gen/cli; Issue #129774: defaulter-gen v1.32.x imports packa |
+| 7 | **dongjiang1989/customapis** | 2 | 0 | 0 | 2 | Commit: git commit; Commit: first commit |
+| 8 | **ahmetb/gen-crd-api-reference-docs** | 1 | 1 | 0 | 0 | PR #109: fix: update `k8s.io/gengo/v2` version to  |
+| 9 | **kubeflow/mpi-operator** | 1 | 1 | 0 | 0 | PR #679: chore: update k8s to v1.32 |
+| 10 | **kubeservice-stack/lxcfs-webhook** | 1 | 0 | 0 | 1 | Commit: Create dependabot.yml |
 
 ---
 
@@ -170,6 +172,26 @@ jacobsee                       █                    4%
   - PR #7287: chore: update controller-runtime to v0.20.0 and controller-t
   - Commit: feat: Add support `scrape_failure_log_file` for prometheus a
 
+### kaicontext-lab/replay-prometheus-operator-0y1j6b（5 次活动）
+
+- **Commit**: 5 次
+- **主要工作**:
+  - Commit: feat: Add support `scrape_failure_log_file` for prometheus a
+  - Commit: chore: remove `GODEBUG=gotypesalias=0` option (#7293)
+  - Commit: chore add proxy and tls validate (#7239)
+  - Commit: fix golangci-lint timeout
+  - Commit: chore: update controller-runtime to v0.20.0 and controller-t
+
+### kaicontext-lab/replay-prometheus-operator-dwi1in（5 次活动）
+
+- **Commit**: 5 次
+- **主要工作**:
+  - Commit: feat: Add support `scrape_failure_log_file` for prometheus a
+  - Commit: chore: remove `GODEBUG=gotypesalias=0` option (#7293)
+  - Commit: chore add proxy and tls validate (#7239)
+  - Commit: fix golangci-lint timeout
+  - Commit: chore: update controller-runtime to v0.20.0 and controller-t
+
 ### kubernetes-sigs/controller-tools（4 次活动）
 
 - **PR**: 2 个
@@ -189,21 +211,6 @@ jacobsee                       █                    4%
   - Commit: Update Dockerfile
   - Commit: Create dependabot.yml
 
-### kubernetes/kubernetes（2 次活动）
-
-- **PR**: 1 个
-- **Issue**: 1 个
-- **主要工作**:
-  - PR #129756: Fix code-generator's `informer-gen/client-gen/lister-gen` to
-  - Issue #129774: defaulter-gen v1.32.x imports packages it doesn't need, whic
-
-### dongjiang1989/customapis（2 次活动）
-
-- **Commit**: 2 次
-- **主要工作**:
-  - Commit: git commit
-  - Commit: first commit
-
 
 ---
 
@@ -211,7 +218,9 @@ jacobsee                       █                    4%
 
 | 仓库 | Commit数 | 最新提交 | 主要变更 |
 |------|---------|---------|---------|
+| kaicontext-lab/replay-prometheus-operator-0y1j6b | 5 | 2025-02-01 | feat: Add support `scrape_failure_log_file` for pr; chore: remove `GODEBUG=gotypesalias=0` option (#72; chore add proxy and tls validate (#7239) |
 | prometheus-operator/prometheus-operator | 5 | 2025-02-01 | feat: Add support `scrape_failure_log_file` for pr; chore: remove `GODEBUG=gotypesalias=0` option (#72; chore add proxy and tls validate (#7239) |
+| kaicontext-lab/replay-prometheus-operator-dwi1in | 5 | 2025-02-01 | feat: Add support `scrape_failure_log_file` for pr; chore: remove `GODEBUG=gotypesalias=0` option (#72; chore add proxy and tls validate (#7239) |
 | kubeservice-stack/custom-limit-range | 3 | 2025-01-21 | Update Dockerfile.certs; Update Dockerfile; Create dependabot.yml |
 | dongjiang1989/customapis | 2 | 2025-01-23 | git commit; first commit |
 | kubernetes-sigs/controller-tools | 1 | 2025-01-22 | update controller tools |
@@ -237,4 +246,4 @@ jacobsee                       █                    4%
 
 ---
 
-*报告生成时间：2026-12-07 | 数据来源：GitHub Search API, Events API*
+*报告生成时间：2026-12-14 | 数据来源：GitHub Search API, Events API*

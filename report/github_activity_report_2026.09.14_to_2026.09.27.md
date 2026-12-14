@@ -5,7 +5,7 @@
 > **身份**：Baidu && Alibaba && DiDi && Huawei | Beijing
 > **简介**：I like share！
 @prometheus & @agentgateway & @kubernetes-sigs team member. @ai-dynamo contributor
-> **公开仓库数**：270 | **Followers**：107 | **Following**：43
+> **公开仓库数**：270 | **Followers**：108 | **Following**：33
 
 ---
 
@@ -15,29 +15,28 @@
 
 | 维度 | 数值 |
 |------|------|
-| 涉及组织数 | **24** 个 |
-| 涉及仓库数 | **30** 个 |
-| Pull Request 数 | **29** 个（已合并 21，开放 8） |
+| 涉及组织数 | **23** 个 |
+| 涉及仓库数 | **29** 个 |
+| Pull Request 数 | **29** 个（已合并 22，开放 7） |
 | Issue 数 | **3** 个 |
-| Commit 数 | **27** 次 |
-| 总活动量 | **59** |
+| Commit 数 | **25** 次 |
+| 总活动量 | **57** |
 
 ### 🎯 工作重心分布
 
 ```
-iflytek                        ███                  15%
+iflytek                        ███                  16%
 prometheus-operator            ██                   14%
-kubernetes-sigs                ██                   10%
+kubernetes-sigs                ██                   11%
 istio                          █                    5%
 theagentrouter                 █                    5%
 XHToken                        █                    5%
 prometheus                     █                    5%
 a2aproject                     █                    5%
-agentgateway                   █                    3%
-todogroup                      █                    3%
-e2bgateway                     █                    3%
-e7t1s2n9yo                     █                    3%
-dongjiang1989                  █                    3%
+agentgateway                   █                    4%
+todogroup                      █                    4%
+e2bgateway                     █                    4%
+dongjiang1989                  █                    4%
 SlinkyProject                  █                    2%
 NVIDIA                         █                    2%
 a-ghorbani                     █                    2%
@@ -53,12 +52,12 @@ prabhawti                      █                    2%
 
 ### 💡 核心总结
 
-1. **iflytek** 是最大贡献方向（15%），涉及 2 个仓库，共 9 次活动。
-2. 共 **21** 个 PR 已合并，覆盖 14 个仓库。
-3. **8** 个 PR 仍在开放/Review 中。
-4. 活跃高峰出现在 **2026-09-18**（11 次活动），展现了高强度的工作节奏。
+1. **iflytek** 是最大贡献方向（16%），涉及 2 个仓库，共 9 次活动。
+2. 共 **22** 个 PR 已合并，覆盖 14 个仓库。
+3. **7** 个 PR 仍在开放/Review 中。
+4. 活跃高峰出现在 **2026-09-18**（10 次活动），展现了高强度的工作节奏。
 5. 创建了 **3** 个 Issue，涉及项目规划、Bug 追踪和社区互动。
-6. 在 19 个仓库提交了 **27** 次代码。
+6. 在 18 个仓库提交了 **25** 次代码。
 
 ### 📊 与上一个双周对比
 
@@ -66,13 +65,13 @@ prabhawti                      █                    2%
 
 | 指标 | 上双周 | 本双周 | 变化 | 趋势 |
 |------|--------|--------|------|------|
-| **总活动量** | 127 | **59** | -54% | 📉 -68 |
+| **总活动量** | 126 | **57** | -55% | 📉 -69 |
 | Pull Request | 34 | 29 | -15% | 📉 -5 |
 | Issue | 19 | 3 | -84% | 📉 -16 |
-| Commit | 74 | 27 | -64% | 📉 -47 |
+| Commit | 73 | 25 | -66% | 📉 -48 |
 
 - 🆕 **新增活跃仓库**：`Aikido-pentest-benchmarks/istio`, `NVIDIA/pyxis`, `SlinkyProject/slurm-operator`, `a-ghorbani/pocketpal-device-rules`, `a2aproject/A2A`, `a2aproject/a2a-go`, `anomalyco/models.dev`, `dongjiang1989/ospolandscape`, `iflytek/.github`, `istio/istio`, `kubernetes-sigs/kube-api-linter`, `openshift-service-mesh/istio`, `prabhawti/istio`, `prometheus-operator/website`, `prometheus/exporter-toolkit`, `pytorch/executorch`, `theagentrouter/agent-router`, `todogroup/ospolandscape`
-- ❌ **不再活跃的仓库**：`BRIDGE-ALLAH/MW-GATEWAY`, `BallParkBanter/pocketpal-bray`, `CodeLinaro-mirror/yocto-mirrors_github_prometheus_common`, `FeAlias/IAMathTutor`, `Kanhaiyamisra/PocketPal`, `PC267/pocketpal-ai`, `XHToken/Spark-plugin`, `a-ghorbani/pocketpal-ai`, `chromium-full-mirror/external_github.com_prometheus_common`, `danylomaiberov-max/pocket-pal-fork`, `jacobsee/usr-kubernetes-sigs-controller-tools`, `johan-sellstrom/agentgateway`, `joshuajimenezw-spec/UCVAG`, `joshuajimenezw-spec/UCVAG-IA`, `kubernetes-sigs/controller-runtime`, `kubernetes-sigs/controller-tools`, `kubernetes-sigs/external-dns`, `kubernetes-sigs/kubebuilder`, `linarezwilyer2-boop/UCVAG-1.1`, `longtime04/pocketpal-ai`, `mybigday/llama.rn`, `niewan2012-eng/pocketpal-ai-mod`, `ollama/ollama`, `prometheus-operator/community`, `prometheus/alertmanager`, `prometheus/common`, `prometheus/node_exporter`, `prometheus/sigv4`, `rdatguacharo-hue/UCVAG`, `realizer-1966/pocketpal-ai`, `reehazshrestha/PoketPals-AI`, `sciancimedia/mi-ia-voz`, `shawnlinator/indigo-zebu`, `skullrex0987-ctrl/pocketpal-ai-mali`, `srecloud20/nodeexporter`, `techphonever/Agentfreshia`, `velmurugan61682-ai/ai-brain`, `vllm-project/aibrix`, `yumaitau/magpie-gateway`
+- ❌ **不再活跃的仓库**：`BRIDGE-ALLAH/MW-GATEWAY`, `BallParkBanter/pocketpal-bray`, `CodeLinaro-mirror/yocto-mirrors_github_prometheus_common`, `FeAlias/IAMathTutor`, `Kanhaiyamisra/PocketPal`, `PC267/pocketpal-ai`, `XHToken/Spark-plugin`, `a-ghorbani/pocketpal-ai`, `chromium-full-mirror/external_github.com_prometheus_common`, `danylomaiberov-max/pocket-pal-fork`, `jacobsee/usr-kubernetes-sigs-controller-tools`, `johan-sellstrom/agentgateway`, `joshuajimenezw-spec/UCVAG`, `joshuajimenezw-spec/UCVAG-IA`, `kubernetes-sigs/controller-runtime`, `kubernetes-sigs/controller-tools`, `kubernetes-sigs/external-dns`, `kubernetes-sigs/kubebuilder`, `linarezwilyer2-boop/UCVAG-1.1`, `longtime04/pocketpal-ai`, `lucaslevitation-cyber/Intelig-ncia-artificial`, `mybigday/llama.rn`, `niewan2012-eng/pocketpal-ai-mod`, `ollama/ollama`, `prometheus-operator/community`, `prometheus/alertmanager`, `prometheus/common`, `prometheus/node_exporter`, `prometheus/sigv4`, `rdatguacharo-hue/UCVAG`, `realizer-1966/pocketpal-ai`, `reehazshrestha/PoketPals-AI`, `sciancimedia/mi-ia-voz`, `shawnlinator/indigo-zebu`, `skullrex0987-ctrl/pocketpal-ai-mali`, `srecloud20/nodeexporter`, `techphonever/Agentfreshia`, `velmurugan61682-ai/ai-brain`, `vllm-project/aibrix`, `yumaitau/magpie-gateway`
 - 🔄 **工作重心转移**：从 **e2bgateway** 转向 **iflytek**
 
 ---
@@ -81,10 +80,10 @@ prabhawti                      █                    2%
 
 | 指标 | 数量 | 说明 |
 |------|------|------|
-| 📊 **总活动** | **59** | PR + Issue + Commit |
-| 📝 **Pull Request** | 29 | 已合并 21，开放 8 |
+| 📊 **总活动** | **57** | PR + Issue + Commit |
+| 📝 **Pull Request** | 29 | 已合并 22，开放 7 |
 | 📋 **Issue** | 3 | 创建 Issue |
-| 💻 **Commit** | 27 | 代码提交 |
+| 💻 **Commit** | 25 | 代码提交 |
 
 ---
 
@@ -92,22 +91,22 @@ prabhawti                      █                    2%
 
 | 日期 | 活动数 | 活跃度 | 主要工作 |
 |------|--------|--------|----------|
-| **2026-09-14（一）** | **7** | ███████ | 7 项活动（dongjiang1989/ospolandscape), iflytek/website, todogroup/ospolandscape)） |
+| **2026-09-14（一）** | **7** | ███████ | 7 项活动（iflytek/website), dongjiang1989/ospolandscape), agentgateway/agentgateway)） |
 | 2026-09-15（二） | 4 | ████░ | 4 项活动（iflytek/website, iflytek/website)） |
 | 2026-09-16（三） | 3 | ███░░ | PR #1661 (kubernetes-sigs/agent-sandbox); PR #22865 (pytorch/executorch); XHToken/Spark-X2.6: Add release notes for Spark-X2 |
 | 2026-09-17（四） | 2 | ██░░░ | PR #262 (kubernetes-sigs/kube-api-linter); Issue #261 |
-| **2026-09-18（五）** | **11** | ███████████ | 11 项活动（prometheus-operator/website, XHToken/Spark-X2.6, e7t1s2n9yo/kubernetes-sigs__agent-sandbox.82d410ef） |
-| 2026-09-19（六） | 2 | ██░░░ | e7t1s2n9yo/kubernetes-sigs__agent-sandbox.82d410ef; kubernetes-sigs/agent-sandbox: fix(go-sdk): remove |
-| **2026-09-20（日）** | **5** | █████ | 5 项活动（a2aproject/a2a-go), prometheus-operator/prometheus-operator), XHToken/Spark-X2.6） |
+| **2026-09-18（五）** | **10** | ██████████ | 10 项活动（XHToken/Spark-X2.6, prometheus-operator/prometheus-operator), prometheus-operator/website)） |
+| 2026-09-19（六） | 1 | █░░░░ | kubernetes-sigs/agent-sandbox: fix(go-sdk): remove |
+| **2026-09-20（日）** | **5** | █████ | 5 项活动（a2aproject/a2a-go), XHToken/Spark-X2.6, prometheus-operator/prometheus-operator)） |
 | 2026-09-21（一） | 0 | ░░░░░ | — |
 | 2026-09-22（二） | 3 | ███░░ | PR #7 (a-ghorbani/pocketpal-device-rules); Issue #54; e2bgateway/e2bgateway: feat: envd data plane refac |
-| **2026-09-23（三）** | **5** | █████ | 5 项活动（dongjiang1989/dongjiang1989, istio/istio), prometheus-operator/prometheus-operator)） |
-| **2026-09-24（四）** | **8** | ████████ | 8 项活动（todogroup/ospolandscape, openshift-service-mesh/istio, iflytek/website） |
+| **2026-09-23（三）** | **5** | █████ | 5 项活动（prometheus-operator/prometheus-operator), a2aproject/a2a-go, istio/istio)） |
+| **2026-09-24（四）** | **8** | ████████ | 8 项活动（Aikido-pentest-benchmarks/istio, prabhawti/istio, iflytek/website)） |
 | 2026-09-25（五） | 0 | ░░░░░ | — |
 | 2026-09-26（六） | 0 | ░░░░░ | — |
-| **2026-09-27（日）** | **9** | █████████ | 9 项活动（shawnlinator/beryl-seal, SlinkyProject/slurm-operator), prometheus/prometheus)） |
+| **2026-09-27（日）** | **9** | █████████ | 9 项活动（prometheus-operator/prometheus-operator), prometheus/prometheus, SlinkyProject/slurm-operator)） |
 
-> **活跃高峰**：2026-09-18（11 次活动）为最高峰。
+> **活跃高峰**：2026-09-18（10 次活动）为最高峰。
 
 ---
 
@@ -117,30 +116,29 @@ prabhawti                      █                    2%
 
 | 组织 | 活动数 | 占比 | 核心仓库 | 贡献类型 |
 |------|--------|------|----------|----------|
-| iflytek | 9 | 15.3% | iflytek/website(8), iflytek/.github(1) | PR, Push |
-| prometheus-operator | 8 | 13.6% | prometheus-operator/prometheus-operator(6), prometheus-operator/website(2) | PR, Push |
-| kubernetes-sigs | 6 | 10.2% | kubernetes-sigs/agent-sandbox(4), kubernetes-sigs/kube-api-linter(2) | Issue, PR, Push |
-| istio | 3 | 5.1% | istio/istio(3) | PR, Push |
-| theagentrouter | 3 | 5.1% | theagentrouter/agent-router(3) | PR |
-| XHToken | 3 | 5.1% | XHToken/Spark-X2.6(3) | Push |
-| prometheus | 3 | 5.1% | prometheus/prometheus(2), prometheus/exporter-toolkit(1) | PR, Push |
-| a2aproject | 3 | 5.1% | a2aproject/a2a-go(2), a2aproject/A2A(1) | Issue, PR, Push |
-| agentgateway | 2 | 3.4% | agentgateway/agentgateway(2) | PR |
-| todogroup | 2 | 3.4% | todogroup/ospolandscape(2) | PR, Push |
-| e2bgateway | 2 | 3.4% | e2bgateway/e2bgateway(2) | Issue, Push |
-| e7t1s2n9yo | 2 | 3.4% | e7t1s2n9yo/kubernetes-sigs__agent-sandbox.82d410ef(2) | Push |
-| dongjiang1989 | 2 | 3.4% | dongjiang1989/ospolandscape(1), dongjiang1989/dongjiang1989(1) | PR, Push |
-| SlinkyProject | 1 | 1.7% | SlinkyProject/slurm-operator(1) | PR |
-| NVIDIA | 1 | 1.7% | NVIDIA/pyxis(1) | PR |
-| a-ghorbani | 1 | 1.7% | a-ghorbani/pocketpal-device-rules(1) | PR |
-| pytorch | 1 | 1.7% | pytorch/executorch(1) | PR |
-| anomalyco | 1 | 1.7% | anomalyco/models.dev(1) | PR |
-| grafana | 1 | 1.7% | grafana/mimir-prometheus(1) | Push |
-| openshift-service-mesh | 1 | 1.7% | openshift-service-mesh/istio(1) | Push |
-| shawnlinator | 1 | 1.7% | shawnlinator/beryl-seal(1) | Push |
-| embryo-zero | 1 | 1.7% | embryo-zero/embryo-monitor(1) | Push |
-| Aikido-pentest-benchmarks | 1 | 1.7% | Aikido-pentest-benchmarks/istio(1) | Push |
-| prabhawti | 1 | 1.7% | prabhawti/istio(1) | Push |
+| iflytek | 9 | 15.8% | iflytek/website(8), iflytek/.github(1) | PR, Push |
+| prometheus-operator | 8 | 14.0% | prometheus-operator/prometheus-operator(6), prometheus-operator/website(2) | PR, Push |
+| kubernetes-sigs | 6 | 10.5% | kubernetes-sigs/agent-sandbox(4), kubernetes-sigs/kube-api-linter(2) | Issue, PR, Push |
+| istio | 3 | 5.3% | istio/istio(3) | PR, Push |
+| theagentrouter | 3 | 5.3% | theagentrouter/agent-router(3) | PR |
+| XHToken | 3 | 5.3% | XHToken/Spark-X2.6(3) | Push |
+| prometheus | 3 | 5.3% | prometheus/prometheus(2), prometheus/exporter-toolkit(1) | PR, Push |
+| a2aproject | 3 | 5.3% | a2aproject/a2a-go(2), a2aproject/A2A(1) | Issue, PR, Push |
+| agentgateway | 2 | 3.5% | agentgateway/agentgateway(2) | PR |
+| todogroup | 2 | 3.5% | todogroup/ospolandscape(2) | PR, Push |
+| e2bgateway | 2 | 3.5% | e2bgateway/e2bgateway(2) | Issue, Push |
+| dongjiang1989 | 2 | 3.5% | dongjiang1989/ospolandscape(1), dongjiang1989/dongjiang1989(1) | PR, Push |
+| SlinkyProject | 1 | 1.8% | SlinkyProject/slurm-operator(1) | PR |
+| NVIDIA | 1 | 1.8% | NVIDIA/pyxis(1) | PR |
+| a-ghorbani | 1 | 1.8% | a-ghorbani/pocketpal-device-rules(1) | PR |
+| pytorch | 1 | 1.8% | pytorch/executorch(1) | PR |
+| anomalyco | 1 | 1.8% | anomalyco/models.dev(1) | PR |
+| grafana | 1 | 1.8% | grafana/mimir-prometheus(1) | Push |
+| openshift-service-mesh | 1 | 1.8% | openshift-service-mesh/istio(1) | Push |
+| shawnlinator | 1 | 1.8% | shawnlinator/beryl-seal(1) | Push |
+| embryo-zero | 1 | 1.8% | embryo-zero/embryo-monitor(1) | Push |
+| Aikido-pentest-benchmarks | 1 | 1.8% | Aikido-pentest-benchmarks/istio(1) | Push |
+| prabhawti | 1 | 1.8% | prabhawti/istio(1) | Push |
 
 ### 4.2 仓库详细 Top 10
 
@@ -173,19 +171,20 @@ prabhawti                      █                    2%
 | 6 | istio/istio | [#61872](https://github.com/istio/istio/pull/61872) | Use apiequality.Semantic.DeepEqual in controller and krt | ✅ 已合并 |
 | 7 | prometheus-operator/prometheus-operator | [#8836](https://github.com/prometheus-operator/prometheus-operator/pull/8836) | chore: update promthues lts latest version to v3.13.3 | ✅ 已合并 |
 | 8 | a-ghorbani/pocketpal-device-rules | [#7](https://github.com/a-ghorbani/pocketpal-device-rules/pull/7) | feat: Add Spark-X2.5 models to device rules | 🔒 已关闭 |
-| 9 | a2aproject/a2a-go | [#440](https://github.com/a2aproject/a2a-go/pull/440) | chore(lint): fix all golangci-lint issues | ✅ 已合并 |
-| 10 | theagentrouter/agent-router | [#2709](https://github.com/theagentrouter/agent-router/pull/2709) | fix: resolve modernize lint issues | 🔒 已关闭 |
-| 11 | kubernetes-sigs/agent-sandbox | [#1698](https://github.com/kubernetes-sigs/agent-sandbox/pull/1698) | fix(go-sdk): drop unnecessary else block after t.Fatalf | ✅ 已合并 |
-| 12 | prometheus-operator/website | [#159](https://github.com/prometheus-operator/website/pull/159) | chore: update prometheusOperator version to v0.94.0 | ✅ 已合并 |
-| 13 | prometheus-operator/prometheus-operator | [#8827](https://github.com/prometheus-operator/prometheus-operator/pull/8827) | feat: Add unused and whitespace linters | ✅ 已合并 |
-| 14 | kubernetes-sigs/agent-sandbox | [#1661](https://github.com/kubernetes-sigs/agent-sandbox/pull/1661) | Bump: Update golangci-linter version to v2.13.2 | ✅ 已合并 |
-| 15 | pytorch/executorch | [#22865](https://github.com/pytorch/executorch/pull/22865) | feat(example): Add Spark-X2.5 model example with hybrid attention supp | ✅ 已合并 |
-| 16 | iflytek/website | [#116](https://github.com/iflytek/website/pull/116) | feat: add Spark LLM talk at AICC 2026 | ✅ 已合并 |
-| 17 | iflytek/website | [#115](https://github.com/iflytek/website/pull/115) | feat: add AIOps architecture event at GOPS 2026 Shanghai | ✅ 已合并 |
-| 18 | anomalyco/models.dev | [#7057](https://github.com/anomalyco/models.dev/pull/7057) | feat(providers): add iFlytek MaaS (China) provider | 🔒 已关闭 |
-| 19 | iflytek/website | [#114](https://github.com/iflytek/website/pull/114) | release: v0.7.0 | ✅ 已合并 |
-| 20 | todogroup/ospolandscape | [#252](https://github.com/todogroup/ospolandscape/pull/252) | Add iFlytek as a adopter | ✅ 已合并 |
-| 21 | dongjiang1989/ospolandscape | [#1](https://github.com/dongjiang1989/ospolandscape/pull/1) | Add iFlytek as a member and adopter | ✅ 已合并 |
+| 9 | prometheus-operator/prometheus-operator | [#8831](https://github.com/prometheus-operator/prometheus-operator/pull/8831) | feat: Add ServiceName field to Sigv4 config for Prometheus | ✅ 已合并 |
+| 10 | a2aproject/a2a-go | [#440](https://github.com/a2aproject/a2a-go/pull/440) | chore(lint): fix all golangci-lint issues | ✅ 已合并 |
+| 11 | theagentrouter/agent-router | [#2709](https://github.com/theagentrouter/agent-router/pull/2709) | fix: resolve modernize lint issues | 🔒 已关闭 |
+| 12 | kubernetes-sigs/agent-sandbox | [#1698](https://github.com/kubernetes-sigs/agent-sandbox/pull/1698) | fix(go-sdk): drop unnecessary else block after t.Fatalf | ✅ 已合并 |
+| 13 | prometheus-operator/website | [#159](https://github.com/prometheus-operator/website/pull/159) | chore: update prometheusOperator version to v0.94.0 | ✅ 已合并 |
+| 14 | prometheus-operator/prometheus-operator | [#8827](https://github.com/prometheus-operator/prometheus-operator/pull/8827) | feat: Add unused and whitespace linters | ✅ 已合并 |
+| 15 | kubernetes-sigs/agent-sandbox | [#1661](https://github.com/kubernetes-sigs/agent-sandbox/pull/1661) | Bump: Update golangci-linter version to v2.13.2 | ✅ 已合并 |
+| 16 | pytorch/executorch | [#22865](https://github.com/pytorch/executorch/pull/22865) | feat(example): Add Spark-X2.5 model example with hybrid attention supp | ✅ 已合并 |
+| 17 | iflytek/website | [#116](https://github.com/iflytek/website/pull/116) | feat: add Spark LLM talk at AICC 2026 | ✅ 已合并 |
+| 18 | iflytek/website | [#115](https://github.com/iflytek/website/pull/115) | feat: add AIOps architecture event at GOPS 2026 Shanghai | ✅ 已合并 |
+| 19 | anomalyco/models.dev | [#7057](https://github.com/anomalyco/models.dev/pull/7057) | feat(providers): add iFlytek MaaS (China) provider | 🔒 已关闭 |
+| 20 | iflytek/website | [#114](https://github.com/iflytek/website/pull/114) | release: v0.7.0 | ✅ 已合并 |
+| 21 | todogroup/ospolandscape | [#252](https://github.com/todogroup/ospolandscape/pull/252) | Add iFlytek as a adopter | ✅ 已合并 |
+| 22 | dongjiang1989/ospolandscape | [#1](https://github.com/dongjiang1989/ospolandscape/pull/1) | Add iFlytek as a member and adopter | ✅ 已合并 |
 
 ### 5.2 进行中 / 开放的 PR 🔄
 
@@ -194,11 +193,10 @@ prabhawti                      █                    2%
 | 1 | prometheus/exporter-toolkit | [#449](https://github.com/prometheus/exporter-toolkit/pull/449) | web: add post-quantum hybrid KEM groups to curve_preferences | 🔄 开放 |
 | 2 | NVIDIA/pyxis | [#183](https://github.com/NVIDIA/pyxis/pull/183) | Refactor: extract join_namespace helper for setns calls | 🔄 开放 |
 | 3 | theagentrouter/agent-router | [#2717](https://github.com/theagentrouter/agent-router/pull/2717) | feat: add kube-api-linter support | 🔄 开放 |
-| 4 | prometheus-operator/prometheus-operator | [#8831](https://github.com/prometheus-operator/prometheus-operator/pull/8831) | feat: Add ServiceName field to Sigv4 config for Prometheus | 🔄 开放 |
-| 5 | agentgateway/agentgateway | [#3550](https://github.com/agentgateway/agentgateway/pull/3550) | feat(a2a): support label selectors on A2A backends | 🔄 开放 |
-| 6 | theagentrouter/agent-router | [#2710](https://github.com/theagentrouter/agent-router/pull/2710) | chore:  add modernize lint and resolve issues | 🔄 开放 |
-| 7 | kubernetes-sigs/kube-api-linter | [#262](https://github.com/kubernetes-sigs/kube-api-linter/pull/262) | feat(commentstart): support excluding standard Go comment prefixes | 🔄 开放 |
-| 8 | agentgateway/agentgateway | [#3453](https://github.com/agentgateway/agentgateway/pull/3453) | fix(proxy): inject X-Forwarded-Proto on TLS termination | 🔄 开放 |
+| 4 | agentgateway/agentgateway | [#3550](https://github.com/agentgateway/agentgateway/pull/3550) | feat(a2a): support label selectors on A2A backends | 🔄 开放 |
+| 5 | theagentrouter/agent-router | [#2710](https://github.com/theagentrouter/agent-router/pull/2710) | chore:  add modernize lint and resolve issues | 🔄 开放 |
+| 6 | kubernetes-sigs/kube-api-linter | [#262](https://github.com/kubernetes-sigs/kube-api-linter/pull/262) | feat(commentstart): support excluding standard Go comment prefixes | 🔄 开放 |
+| 7 | agentgateway/agentgateway | [#3453](https://github.com/agentgateway/agentgateway/pull/3453) | fix(proxy): inject X-Forwarded-Proto on TLS termination | 🔄 开放 |
 
 ---
 
@@ -272,7 +270,6 @@ prabhawti                      █                    2%
 |------|---------|---------|---------|
 | iflytek/website | 4 | 2026-09-14 | release: v0.7.0 (#114); feat: add AIOps architecture event at GOPS 2026 Sh; feat: add Spark LLM talk at AICC 2026 AI Computing |
 | XHToken/Spark-X2.6 | 3 | 2026-09-20 | docs: add Unsloth section; docs: simplify Ollama and LM Studio sections; Add release notes for Spark-X2.5 model support |
-| e7t1s2n9yo/kubernetes-sigs__agent-sandbox.82d410ef | 2 | 2026-09-19 | fix(go-sdk): remove unnecessary else block in file; chore: bump golangci-lint to v2.13.2 (#1661) |
 | kubernetes-sigs/agent-sandbox | 2 | 2026-09-19 | fix(go-sdk): remove unnecessary else block in file; chore: bump golangci-lint to v2.13.2 (#1661) |
 | prometheus-operator/prometheus-operator | 2 | 2026-09-18 | add unused and whitespace linters (#8827); update promthues lts version v3.13.3 |
 | istio/istio | 1 | 2026-09-24 | Use apiequality.Semantic.DeepEqual selectively acr |
@@ -313,4 +310,4 @@ prabhawti                      █                    2%
 
 ---
 
-*报告生成时间：2026-12-07 | 数据来源：GitHub Search API, Events API*
+*报告生成时间：2026-12-14 | 数据来源：GitHub Search API, Events API*

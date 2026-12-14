@@ -5,7 +5,7 @@
 > **身份**：Baidu && Alibaba && DiDi && Huawei | Beijing
 > **简介**：I like share！
 @prometheus & @agentgateway & @kubernetes-sigs team member. @ai-dynamo contributor
-> **公开仓库数**：270 | **Followers**：107 | **Following**：43
+> **公开仓库数**：270 | **Followers**：108 | **Following**：33
 
 ---
 
@@ -16,28 +16,28 @@
 | 维度 | 数值 |
 |------|------|
 | 涉及组织数 | **5** 个 |
-| 涉及仓库数 | **7** 个 |
+| 涉及仓库数 | **8** 个 |
 | Pull Request 数 | **6** 个（已合并 6，开放 0） |
 | Issue 数 | **0** 个 |
-| Commit 数 | **12** 次 |
-| 总活动量 | **18** |
+| Commit 数 | **17** 次 |
+| 总活动量 | **23** |
 
 ### 🎯 工作重心分布
 
 ```
-kubernetes-sigs                ██████████           50%
-prometheus-operator            ██████               33%
-e7t1s2n9yo                     █                    6%
-jacobsee                       █                    6%
-shrutiyam-glitch               █                    6%
+kubernetes-sigs                ███████              39%
+prometheus-operator            █████                26%
+kaicontext-lab                 █████                26%
+jacobsee                       █                    4%
+shrutiyam-glitch               █                    4%
 ```
 
 ### 💡 核心总结
 
-1. **kubernetes-sigs** 是最大贡献方向（50%），涉及 3 个仓库，共 9 次活动。
+1. **kubernetes-sigs** 是最大贡献方向（39%），涉及 3 个仓库，共 9 次活动。
 2. 共 **6** 个 PR 已合并，覆盖 4 个仓库。
-3. 活跃高峰出现在 **2026-03-06**（9 次活动），展现了高强度的工作节奏。
-4. 在 7 个仓库提交了 **12** 次代码。
+3. 活跃高峰出现在 **2026-03-06**（8 次活动），展现了高强度的工作节奏。
+4. 在 8 个仓库提交了 **17** 次代码。
 
 ### 📊 与上一个双周对比
 
@@ -45,14 +45,14 @@ shrutiyam-glitch               █                    6%
 
 | 指标 | 上双周 | 本双周 | 变化 | 趋势 |
 |------|--------|--------|------|------|
-| **总活动量** | 3 | **18** | +500% | 📈 +15 |
+| **总活动量** | 5 | **23** | +360% | 📈 +18 |
 | Pull Request | 2 | 6 | +200% | 📈 +4 |
 | Issue | 0 | 0 | N/A | ➡️ 持平 |
-| Commit | 1 | 12 | +1100% | 📈 +11 |
+| Commit | 3 | 17 | +467% | 📈 +14 |
 
-- 🆕 **新增活跃仓库**：`e7t1s2n9yo/kubernetes-sigs__agent-sandbox.82d410ef`, `jacobsee/usr-kubernetes-sigs-controller-tools`, `kubernetes-sigs/agent-sandbox`, `kubernetes-sigs/controller-runtime`, `kubernetes-sigs/controller-tools`, `shrutiyam-glitch/agent-sandbox-trial`
+- 🆕 **新增活跃仓库**：`jacobsee/usr-kubernetes-sigs-controller-tools`, `kubernetes-sigs/agent-sandbox`, `kubernetes-sigs/controller-runtime`, `kubernetes-sigs/controller-tools`, `shrutiyam-glitch/agent-sandbox-trial`
 - ❌ **不再活跃的仓库**：`dongjiang1989/kueue`, `kubernetes-sigs/kueue`
-- ✅ **工作重心稳定**：继续聚焦 **kubernetes-sigs**
+- 🔄 **工作重心转移**：从 **kaicontext-lab** 转向 **kubernetes-sigs**
 
 ---
 
@@ -60,10 +60,10 @@ shrutiyam-glitch               █                    6%
 
 | 指标 | 数量 | 说明 |
 |------|------|------|
-| 📊 **总活动** | **18** | PR + Issue + Commit |
+| 📊 **总活动** | **23** | PR + Issue + Commit |
 | 📝 **Pull Request** | 6 | 已合并 6，开放 0 |
 | 📋 **Issue** | 0 | 创建 Issue |
-| 💻 **Commit** | 12 | 代码提交 |
+| 💻 **Commit** | 17 | 代码提交 |
 
 ---
 
@@ -71,11 +71,11 @@ shrutiyam-glitch               █                    6%
 
 | 日期 | 活动数 | 活跃度 | 主要工作 |
 |------|--------|--------|----------|
-| 2026-03-02（一） | 3 | ███░░ | PR #8418 (prometheus-operator/prometheus-operator); PR #8417 (prometheus-operator/prometheus-operator); prometheus-operator/prometheus-operator: Update go |
-| 2026-03-03（二） | 2 | ██░░░ | PR #364 (kubernetes-sigs/agent-sandbox); prometheus-operator/prometheus-operator: feat: Add |
+| **2026-03-02（一）** | **5** | █████ | 5 项活动（kaicontext-lab/replay-prometheus-operator-0y1j6b, prometheus-operator/prometheus-operator), prometheus-operator/prometheus-operator） |
+| 2026-03-03（二） | 4 | ████░ | 4 项活动（prometheus-operator/prometheus-operator, kaicontext-lab/replay-prometheus-operator-dwi1in, kaicontext-lab/replay-prometheus-operator-0y1j6b） |
 | 2026-03-04（三） | 0 | ░░░░░ | — |
-| 2026-03-05（四） | 2 | ██░░░ | PR #8430 (prometheus-operator/prometheus-operator); prometheus-operator/prometheus-operator: add stand |
-| **2026-03-06（五）** | **9** | █████████ | 9 项活动（e7t1s2n9yo/kubernetes-sigs__agent-sandbox.82d410ef, jacobsee/usr-kubernetes-sigs-controller-tools, shrutiyam-glitch/agent-sandbox-trial） |
+| 2026-03-05（四） | 4 | ████░ | 4 项活动（kaicontext-lab/replay-prometheus-operator-0y1j6b, prometheus-operator/prometheus-operator), prometheus-operator/prometheus-operator） |
+| **2026-03-06（五）** | **8** | ████████ | 8 项活动（jacobsee/usr-kubernetes-sigs-controller-tools, kubernetes-sigs/controller-runtime), kubernetes-sigs/controller-tools)） |
 | 2026-03-07（六） | 0 | ░░░░░ | — |
 | 2026-03-08（日） | 0 | ░░░░░ | — |
 | 2026-03-09（一） | 2 | ██░░░ | kubernetes-sigs/controller-runtime: update fix lin; kubernetes-sigs/controller-runtime: fix by coderev |
@@ -86,7 +86,7 @@ shrutiyam-glitch               █                    6%
 | 2026-03-14（六） | 0 | ░░░░░ | — |
 | 2026-03-15（日） | 0 | ░░░░░ | — |
 
-> **活跃高峰**：2026-03-06（9 次活动）为最高峰。
+> **活跃高峰**：2026-03-06（8 次活动）为最高峰。
 
 ---
 
@@ -96,11 +96,11 @@ shrutiyam-glitch               █                    6%
 
 | 组织 | 活动数 | 占比 | 核心仓库 | 贡献类型 |
 |------|--------|------|----------|----------|
-| **kubernetes-sigs** | 9 | 50.0% | kubernetes-sigs/controller-runtime(5), kubernetes-sigs/controller-tools(2), kubernetes-sigs/agent-sandbox(2) | PR, Push |
-| **prometheus-operator** | 6 | 33.3% | prometheus-operator/prometheus-operator(6) | PR, Push |
-| e7t1s2n9yo | 1 | 5.6% | e7t1s2n9yo/kubernetes-sigs__agent-sandbox.82d410ef(1) | Push |
-| jacobsee | 1 | 5.6% | jacobsee/usr-kubernetes-sigs-controller-tools(1) | Push |
-| shrutiyam-glitch | 1 | 5.6% | shrutiyam-glitch/agent-sandbox-trial(1) | Push |
+| **kubernetes-sigs** | 9 | 39.1% | kubernetes-sigs/controller-runtime(5), kubernetes-sigs/controller-tools(2), kubernetes-sigs/agent-sandbox(2) | PR, Push |
+| **prometheus-operator** | 6 | 26.1% | prometheus-operator/prometheus-operator(6) | PR, Push |
+| **kaicontext-lab** | 6 | 26.1% | kaicontext-lab/replay-prometheus-operator-0y1j6b(3), kaicontext-lab/replay-prometheus-operator-dwi1in(3) | Push |
+| jacobsee | 1 | 4.3% | jacobsee/usr-kubernetes-sigs-controller-tools(1) | Push |
+| shrutiyam-glitch | 1 | 4.3% | shrutiyam-glitch/agent-sandbox-trial(1) | Push |
 
 ### 4.2 仓库详细 Top 10
 
@@ -108,11 +108,12 @@ shrutiyam-glitch               █                    6%
 |------|------|--------|------|---------|---------|----------|
 | 1 | **prometheus-operator/prometheus-operator** | 6 | 3 | 0 | 3 | PR #8430: chore: Add standardization of import as ; PR #8418: feat: Add make help target with document; PR #8417: chore: Update golangci-lint verison to v |
 | 2 | **kubernetes-sigs/controller-runtime** | 5 | 1 | 0 | 4 | PR #3470: 🌱chore: Update golangci-lint version to ; Commit: update fix lint; Commit: fix by codereview |
-| 3 | **kubernetes-sigs/controller-tools** | 2 | 1 | 0 | 1 | PR #1358: 🌱chore: Update golangci-lint version to ; Commit: update golangci-linter version to v2.10.1 |
-| 4 | **kubernetes-sigs/agent-sandbox** | 2 | 1 | 0 | 1 | PR #364: Bump: Update golangci-linter version to v; Commit: Bump: Update golangci-linter version to v2 |
-| 5 | **e7t1s2n9yo/kubernetes-sigs__agent-sandbox.82d410ef** | 1 | 0 | 0 | 1 | Commit: Bump: Update golangci-linter version to v2 |
-| 6 | **jacobsee/usr-kubernetes-sigs-controller-tools** | 1 | 0 | 0 | 1 | Commit: update golangci-linter version to v2.10.1 |
-| 7 | **shrutiyam-glitch/agent-sandbox-trial** | 1 | 0 | 0 | 1 | Commit: Bump: Update golangci-linter version to v2 |
+| 3 | **kaicontext-lab/replay-prometheus-operator-0y1j6b** | 3 | 0 | 0 | 3 | Commit: add standardization of import as aliases; Commit: feat: Add make help target with documentat; Commit: Update golangci-lint verison to latest |
+| 4 | **kaicontext-lab/replay-prometheus-operator-dwi1in** | 3 | 0 | 0 | 3 | Commit: add standardization of import as aliases; Commit: feat: Add make help target with documentat; Commit: Update golangci-lint verison to latest |
+| 5 | **kubernetes-sigs/controller-tools** | 2 | 1 | 0 | 1 | PR #1358: 🌱chore: Update golangci-lint version to ; Commit: update golangci-linter version to v2.10.1 |
+| 6 | **kubernetes-sigs/agent-sandbox** | 2 | 1 | 0 | 1 | PR #364: Bump: Update golangci-linter version to v; Commit: Bump: Update golangci-linter version to v2 |
+| 7 | **jacobsee/usr-kubernetes-sigs-controller-tools** | 1 | 0 | 0 | 1 | Commit: update golangci-linter version to v2.10.1 |
+| 8 | **shrutiyam-glitch/agent-sandbox-trial** | 1 | 0 | 0 | 1 | Commit: Bump: Update golangci-linter version to v2 |
 
 ---
 
@@ -165,6 +166,22 @@ shrutiyam-glitch               █                    6%
   - Commit: fix make lint
   - Commit: Bump golangci-lint version to v2.10.1
 
+### kaicontext-lab/replay-prometheus-operator-0y1j6b（3 次活动）
+
+- **Commit**: 3 次
+- **主要工作**:
+  - Commit: add standardization of import as aliases
+  - Commit: feat: Add make help target with documentation for all target
+  - Commit: Update golangci-lint verison to latest
+
+### kaicontext-lab/replay-prometheus-operator-dwi1in（3 次活动）
+
+- **Commit**: 3 次
+- **主要工作**:
+  - Commit: add standardization of import as aliases
+  - Commit: feat: Add make help target with documentation for all target
+  - Commit: Update golangci-lint verison to latest
+
 ### kubernetes-sigs/controller-tools（2 次活动）
 
 - **PR**: 1 个
@@ -172,20 +189,6 @@ shrutiyam-glitch               █                    6%
 - **主要工作**:
   - PR #1358: 🌱chore: Update golangci-lint version to v2.10.1
   - Commit: update golangci-linter version to v2.10.1
-
-### kubernetes-sigs/agent-sandbox（2 次活动）
-
-- **PR**: 1 个
-- **Commit**: 1 次
-- **主要工作**:
-  - PR #364: Bump: Update golangci-linter version to v2
-  - Commit: Bump: Update golangci-linter version to v2 (#364)
-
-### e7t1s2n9yo/kubernetes-sigs__agent-sandbox.82d410ef（1 次活动）
-
-- **Commit**: 1 次
-- **主要工作**:
-  - Commit: Bump: Update golangci-linter version to v2 (#364)
 
 
 ---
@@ -195,8 +198,9 @@ shrutiyam-glitch               █                    6%
 | 仓库 | Commit数 | 最新提交 | 主要变更 |
 |------|---------|---------|---------|
 | kubernetes-sigs/controller-runtime | 4 | 2026-03-09 | update fix lint; fix by codereview; fix make lint |
+| kaicontext-lab/replay-prometheus-operator-0y1j6b | 3 | 2026-03-05 | add standardization of import as aliases; feat: Add make help target with documentation for ; Update golangci-lint verison to latest |
 | prometheus-operator/prometheus-operator | 3 | 2026-03-05 | add standardization of import as aliases; feat: Add make help target with documentation for ; Update golangci-lint verison to latest |
-| e7t1s2n9yo/kubernetes-sigs__agent-sandbox.82d410ef | 1 | 2026-03-06 | Bump: Update golangci-linter version to v2 (#364) |
+| kaicontext-lab/replay-prometheus-operator-dwi1in | 3 | 2026-03-05 | add standardization of import as aliases; feat: Add make help target with documentation for ; Update golangci-lint verison to latest |
 | kubernetes-sigs/controller-tools | 1 | 2026-03-06 | update golangci-linter version to v2.10.1 |
 | jacobsee/usr-kubernetes-sigs-controller-tools | 1 | 2026-03-06 | update golangci-linter version to v2.10.1 |
 | kubernetes-sigs/agent-sandbox | 1 | 2026-03-06 | Bump: Update golangci-linter version to v2 (#364) |
@@ -216,4 +220,4 @@ shrutiyam-glitch               █                    6%
 
 ---
 
-*报告生成时间：2026-12-07 | 数据来源：GitHub Search API, Events API*
+*报告生成时间：2026-12-14 | 数据来源：GitHub Search API, Events API*

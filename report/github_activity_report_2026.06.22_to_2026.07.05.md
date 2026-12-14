@@ -5,7 +5,7 @@
 > **身份**：Baidu && Alibaba && DiDi && Huawei | Beijing
 > **简介**：I like share！
 @prometheus & @agentgateway & @kubernetes-sigs team member. @ai-dynamo contributor
-> **公开仓库数**：270 | **Followers**：107 | **Following**：43
+> **公开仓库数**：270 | **Followers**：108 | **Following**：33
 
 ---
 
@@ -19,18 +19,17 @@
 | 涉及仓库数 | **30** 个 |
 | Pull Request 数 | **38** 个（已合并 38，开放 0） |
 | Issue 数 | **15** 个 |
-| Commit 数 | **58** 次 |
-| 总活动量 | **111** |
+| Commit 数 | **54** 次 |
+| 总活动量 | **107** |
 
 ### 🎯 工作重心分布
 
 ```
-iflytek                        █████████            47%
+iflytek                        █████████            49%
 kubernetes-sigs                ██                   11%
-agentgateway                   █                    6%
-NousResearch                   █                    5%
-dongjiang1989                  █                    5%
-e7t1s2n9yo                     █                    5%
+agentgateway                   █                    7%
+NousResearch                   █                    6%
+dongjiang1989                  █                    6%
 kgateway-dev                   █                    2%
 aaif-goose                     █                    2%
 kubeservice-stack              █                    2%
@@ -43,17 +42,18 @@ ynyyzyrf                       █                    2%
 prometheus                     █                    1%
 CodeLinaro-mirror              █                    1%
 chromium-full-mirror           █                    1%
+kaicontext-lab                 █                    1%
 jacobsee                       █                    1%
 prometheus-operator            █                    1%
 ```
 
 ### 💡 核心总结
 
-1. **iflytek** 是最大贡献方向（47%），涉及 8 个仓库，共 52 次活动。
+1. **iflytek** 是最大贡献方向（49%），涉及 8 个仓库，共 52 次活动。
 2. 共 **38** 个 PR 已合并，覆盖 15 个仓库。
-3. 活跃高峰出现在 **2026-06-29**（30 次活动），展现了高强度的工作节奏。
+3. 活跃高峰出现在 **2026-06-29**（26 次活动），展现了高强度的工作节奏。
 4. 创建了 **15** 个 Issue，涉及项目规划、Bug 追踪和社区互动。
-5. 在 25 个仓库提交了 **58** 次代码。
+5. 在 25 个仓库提交了 **54** 次代码。
 
 ### 📊 与上一个双周对比
 
@@ -61,12 +61,12 @@ prometheus-operator            █                    1%
 
 | 指标 | 上双周 | 本双周 | 变化 | 趋势 |
 |------|--------|--------|------|------|
-| **总活动量** | 114 | **111** | -3% | 📉 -3 |
+| **总活动量** | 118 | **107** | -9% | 📉 -11 |
 | Pull Request | 35 | 38 | +9% | 📈 +3 |
 | Issue | 15 | 15 | 0% | ➡️ 持平 |
-| Commit | 64 | 58 | -9% | 📉 -6 |
+| Commit | 68 | 54 | -21% | 📉 -14 |
 
-- 🆕 **新增活跃仓库**：`BRIDGE-ALLAH/MW-GATEWAY`, `NousResearch/hermes-agent`, `aaif-goose/goose`, `agentgateway/agentgateway`, `dongjiang1989/agentgateway`, `dongjiang1989/dongjiang1989`, `dongjiang1989/kgateway`, `e7t1s2n9yo/kubernetes-sigs__agent-sandbox.82d410ef`, `iflytek/.github`, `iflytek/astron-harness-tutorial`, `johan-sellstrom/agentgateway`, `kgateway-dev/kgateway`, `kubernetes-sigs/agent-sandbox`, `kubeservice-stack/echo`, `luxi233/astron-agent`, `skirubak/agentgateway`, `ynyyzyrf/astron`, `yumaitau/magpie-gateway`
+- 🆕 **新增活跃仓库**：`BRIDGE-ALLAH/MW-GATEWAY`, `NousResearch/hermes-agent`, `aaif-goose/goose`, `agentgateway/agentgateway`, `dongjiang1989/agentgateway`, `dongjiang1989/dongjiang1989`, `dongjiang1989/kgateway`, `iflytek/.github`, `iflytek/astron-harness-tutorial`, `johan-sellstrom/agentgateway`, `kgateway-dev/kgateway`, `kubernetes-sigs/agent-sandbox`, `kubeservice-stack/echo`, `luxi233/astron-agent`, `skirubak/agentgateway`, `ynyyzyrf/astron`, `yumaitau/magpie-gateway`
 - ❌ **不再活跃的仓库**：`anil7000/external-dns`, `dongjiang1989/opensearch-api`, `iflytek/astron-rpa`, `iflytek/skillhub`, `kagent-dev/kagent`, `kubernetes-sigs/controller-runtime`, `kubernetes-sigs/external-dns`, `kubernetes-sigs/kubebuilder`, `kubernetes-sigs/prow`, `kubeservice-stack/modelx`
 - ✅ **工作重心稳定**：继续聚焦 **iflytek**
 
@@ -76,10 +76,10 @@ prometheus-operator            █                    1%
 
 | 指标 | 数量 | 说明 |
 |------|------|------|
-| 📊 **总活动** | **111** | PR + Issue + Commit |
+| 📊 **总活动** | **107** | PR + Issue + Commit |
 | 📝 **Pull Request** | 38 | 已合并 38，开放 0 |
 | 📋 **Issue** | 15 | 创建 Issue |
-| 💻 **Commit** | 58 | 代码提交 |
+| 💻 **Commit** | 54 | 代码提交 |
 
 ---
 
@@ -87,22 +87,22 @@ prometheus-operator            █                    1%
 
 | 日期 | 活动数 | 活跃度 | 主要工作 |
 |------|--------|--------|----------|
-| **2026-06-22（一）** | **14** | ██████████████ | 14 项活动（iflytek/.github), iflytek/community, NousResearch/hermes-agent)） |
+| **2026-06-22（一）** | **14** | ██████████████ | 14 项活动（iflytek/iFly-Skills), NousResearch/hermes-agent), iflytek/community） |
 | 2026-06-23（二） | 3 | ███░░ | PR #51244 (NousResearch/hermes-agent); PR #51178 (NousResearch/hermes-agent); Issue #51236 |
-| **2026-06-24（三）** | **8** | ████████ | 8 项活动（iflytek/website, dongjiang1989/dongjiang1989, iflytek/website)） |
-| **2026-06-25（四）** | **7** | ███████ | 7 项活动（prometheus-operator/prometheus-operator, e7t1s2n9yo/kubernetes-sigs__agent-sandbox.82d410ef, kubernetes-sigs/agent-sandbox)） |
-| 2026-06-26（五） | 4 | ████░ | 4 项活动（NousResearch/hermes-agent), dongjiang1989/dongjiang1989, kubernetes-sigs/agent-sandbox)） |
-| **2026-06-27（六）** | **5** | █████ | 5 项活动（prometheus/procfs, chromium-full-mirror/external_github.com_prometheus_procfs, iflytek/memflywheel） |
+| **2026-06-24（三）** | **8** | ████████ | 8 项活动（iflytek/website), iflytek/iFly-Skills), iflytek/website） |
+| **2026-06-25（四）** | **7** | ███████ | 7 项活动（jacobsee/usr-kubernetes-sigs-controller-tools, kubernetes-sigs/agent-sandbox, prometheus-operator/prometheus-operator） |
+| 2026-06-26（五） | 4 | ████░ | 4 项活动（dongjiang1989/dongjiang1989, NousResearch/hermes-agent), kubernetes-sigs/agent-sandbox)） |
+| **2026-06-27（六）** | **5** | █████ | 5 项活动（prometheus/procfs, chromium-full-mirror/external_github.com_prometheus_procfs, CodeLinaro-mirror/yocto-mirrors_github_prometheus_procfs） |
 | 2026-06-28（日） | 0 | ░░░░░ | — |
-| **2026-06-29（一）** | **30** | ████████████████████ | 30 项活动（ynyyzyrf/astron, kubeservice-stack/echo, luxi233/astron-agent） |
-| **2026-06-30（二）** | **11** | ███████████ | 11 项活动（iflytek/website, kubernetes-sigs/agent-sandbox), agentgateway/agentgateway)） |
+| **2026-06-29（一）** | **26** | ████████████████████ | 26 项活动（iflytek/astron-agent), kubeservice-stack/echo), luxi233/astron-agent） |
+| **2026-06-30（二）** | **11** | ███████████ | 11 项活动（iflytek/website), iflytek/domux), agentgateway/agentgateway)） |
 | 2026-07-01（三） | 3 | ███░░ | PR #24 (iflytek/memflywheel); PR #10153 (aaif-goose/goose); Issue #23 |
-| **2026-07-02（四）** | **17** | █████████████████ | 17 项活动（iflytek/website, agentgateway/agentgateway, johan-sellstrom/agentgateway） |
-| 2026-07-03（五） | 4 | ████░ | 4 项活动（iflytek/website, iflytek/website), kgateway-dev/kgateway)） |
+| **2026-07-02（四）** | **17** | █████████████████ | 17 项活动（iflytek/website), agentgateway/agentgateway), yumaitau/magpie-gateway） |
+| 2026-07-03（五） | 4 | ████░ | 4 项活动（iflytek/website, agentgateway/agentgateway), kgateway-dev/kgateway)） |
 | 2026-07-04（六） | 0 | ░░░░░ | — |
-| 2026-07-05（日） | 4 | ████░ | 4 项活动（dongjiang1989/kgateway), kgateway-dev/kgateway), agentgateway/agentgateway)） |
+| 2026-07-05（日） | 4 | ████░ | 4 项活动（dongjiang1989/kgateway), agentgateway/agentgateway), kgateway-dev/kgateway)） |
 
-> **活跃高峰**：2026-06-29（30 次活动）为最高峰。
+> **活跃高峰**：2026-06-29（26 次活动）为最高峰。
 
 ---
 
@@ -112,24 +112,24 @@ prometheus-operator            █                    1%
 
 | 组织 | 活动数 | 占比 | 核心仓库 | 贡献类型 |
 |------|--------|------|----------|----------|
-| **iflytek** | 52 | 46.8% | iflytek/memflywheel(16), iflytek/iFly-Skills(12), iflytek/website(8) | Issue, PR, Push |
-| kubernetes-sigs | 12 | 10.8% | kubernetes-sigs/agent-sandbox(11), kubernetes-sigs/controller-tools(1) | Issue, PR, Push |
-| agentgateway | 7 | 6.3% | agentgateway/agentgateway(7) | PR, Push |
-| NousResearch | 6 | 5.4% | NousResearch/hermes-agent(6) | Issue, PR |
-| dongjiang1989 | 6 | 5.4% | dongjiang1989/dongjiang1989(4), dongjiang1989/kgateway(1), dongjiang1989/agentgateway(1) | PR, Push |
-| e7t1s2n9yo | 5 | 4.5% | e7t1s2n9yo/kubernetes-sigs__agent-sandbox.82d410ef(5) | Push |
-| kgateway-dev | 2 | 1.8% | kgateway-dev/kgateway(2) | PR |
-| aaif-goose | 2 | 1.8% | aaif-goose/goose(2) | PR |
-| kubeservice-stack | 2 | 1.8% | kubeservice-stack/echo(2) | PR, Push |
-| BRIDGE-ALLAH | 2 | 1.8% | BRIDGE-ALLAH/MW-GATEWAY(2) | Push |
-| skirubak | 2 | 1.8% | skirubak/agentgateway(2) | Push |
-| luxi233 | 2 | 1.8% | luxi233/astron-agent(2) | Push |
-| yumaitau | 2 | 1.8% | yumaitau/magpie-gateway(2) | Push |
-| johan-sellstrom | 2 | 1.8% | johan-sellstrom/agentgateway(2) | Push |
-| ynyyzyrf | 2 | 1.8% | ynyyzyrf/astron(2) | Push |
+| **iflytek** | 52 | 48.6% | iflytek/memflywheel(16), iflytek/iFly-Skills(12), iflytek/website(8) | Issue, PR, Push |
+| kubernetes-sigs | 12 | 11.2% | kubernetes-sigs/agent-sandbox(11), kubernetes-sigs/controller-tools(1) | Issue, PR, Push |
+| agentgateway | 7 | 6.5% | agentgateway/agentgateway(7) | PR, Push |
+| NousResearch | 6 | 5.6% | NousResearch/hermes-agent(6) | Issue, PR |
+| dongjiang1989 | 6 | 5.6% | dongjiang1989/dongjiang1989(4), dongjiang1989/kgateway(1), dongjiang1989/agentgateway(1) | PR, Push |
+| kgateway-dev | 2 | 1.9% | kgateway-dev/kgateway(2) | PR |
+| aaif-goose | 2 | 1.9% | aaif-goose/goose(2) | PR |
+| kubeservice-stack | 2 | 1.9% | kubeservice-stack/echo(2) | PR, Push |
+| BRIDGE-ALLAH | 2 | 1.9% | BRIDGE-ALLAH/MW-GATEWAY(2) | Push |
+| skirubak | 2 | 1.9% | skirubak/agentgateway(2) | Push |
+| luxi233 | 2 | 1.9% | luxi233/astron-agent(2) | Push |
+| yumaitau | 2 | 1.9% | yumaitau/magpie-gateway(2) | Push |
+| johan-sellstrom | 2 | 1.9% | johan-sellstrom/agentgateway(2) | Push |
+| ynyyzyrf | 2 | 1.9% | ynyyzyrf/astron(2) | Push |
 | prometheus | 1 | 0.9% | prometheus/procfs(1) | Push |
 | CodeLinaro-mirror | 1 | 0.9% | CodeLinaro-mirror/yocto-mirrors_github_prometheus_procfs(1) | Push |
 | chromium-full-mirror | 1 | 0.9% | chromium-full-mirror/external_github.com_prometheus_procfs(1) | Push |
+| kaicontext-lab | 1 | 0.9% | kaicontext-lab/replay-prometheus-operator-0y1j6b(1) | Push |
 | jacobsee | 1 | 0.9% | jacobsee/usr-kubernetes-sigs-controller-tools(1) | Push |
 | prometheus-operator | 1 | 0.9% | prometheus-operator/prometheus-operator(1) | Push |
 
@@ -144,9 +144,9 @@ prometheus-operator            █                    1%
 | 5 | **iflytek/domux** | 8 | 1 | 5 | 2 | PR #9: docs: Add community standards and fix docum; Issue #10: Feature: Create demo environments for u; Issue #8: Feature: Support Ollama GGUF models |
 | 6 | **agentgateway/agentgateway** | 7 | 5 | 0 | 2 | PR #2434: fix: resolve kubebuilder mismatched comm; PR #2419: test: add goleak to detect goroutine lea; PR #2399: feat(metrics): add agentgateway_controll |
 | 7 | **NousResearch/hermes-agent** | 6 | 5 | 1 | 0 | PR #53104: fix(cron): respect job's profile when e; PR #51244: fix(skills-hub): include owner in ClawH; PR #51178: fix(cli): dispatch /indicator to set th |
-| 8 | **e7t1s2n9yo/kubernetes-sigs__agent-sandbox.82d410ef** | 5 | 0 | 0 | 5 | Commit: Add example for playwright sandbox (#1043); Commit: update deps (#1036); Commit: update golangci lint version (#1046) |
-| 9 | **dongjiang1989/dongjiang1989** | 4 | 0 | 0 | 4 | Commit: Update README.md; Commit: Update README.md; Commit: feat: add biweekly report GitHub Action wo |
-| 10 | **iflytek/astron-agent** | 3 | 1 | 0 | 2 | PR #1459: Potential fix for code scanning alert no; Commit: fix: address Gemini review comments for SS; Commit: Potential fix for code scanning alert no.  |
+| 8 | **dongjiang1989/dongjiang1989** | 4 | 0 | 0 | 4 | Commit: Update README.md; Commit: Update README.md; Commit: feat: add biweekly report GitHub Action wo |
+| 9 | **iflytek/astron-agent** | 3 | 1 | 0 | 2 | PR #1459: Potential fix for code scanning alert no; Commit: fix: address Gemini review comments for SS; Commit: Potential fix for code scanning alert no.  |
+| 10 | **kgateway-dev/kgateway** | 2 | 2 | 0 | 0 | PR #14356: refactor: replace sort package with sli; PR #14355: chore(lint): bump golangci-lint to v2.1 |
 
 ---
 
@@ -292,7 +292,6 @@ prometheus-operator            █                    1%
 | 仓库 | Commit数 | 最新提交 | 主要变更 |
 |------|---------|---------|---------|
 | iflytek/iFly-Skills | 7 | 2026-06-22 | Merge pull request #53 from iflytek/dependabot/git; add skillhub Registry; add Manus skillshub |
-| e7t1s2n9yo/kubernetes-sigs__agent-sandbox.82d410ef | 5 | 2026-06-29 | Add example for playwright sandbox (#1043); update deps (#1036); update golangci lint version (#1046) |
 | kubernetes-sigs/agent-sandbox | 5 | 2026-06-29 | update deps (#1036); Add example for playwright sandbox (#1043); remove deprecated package (#1037) |
 | iflytek/memflywheel | 5 | 2026-06-30 | docs: add CODE_OF_CONDUCT, update CONTRIBUTING and; add ESLint, Prettier, and improve GitHub Actions C; chore: add GitHub Actions workflows, dependabot, a |
 | iflytek/website | 4 | 2026-06-24 | add two conferences and one adopter (#40); feat: add Hugging Face and ModelScope links to foo;  feat: add MemFlywheel & Domux projects, tech blog |
@@ -311,6 +310,7 @@ prometheus-operator            █                    1%
 | CodeLinaro-mirror/yocto-mirrors_github_prometheus_procfs | 1 | 2026-06-27 | feat: support  sysfs.Mdraids with Intel VROC (#777 |
 | iflytek/.github | 1 | 2026-06-22 | refactor: centralize docs by linking to community  |
 | chromium-full-mirror/external_github.com_prometheus_procfs | 1 | 2026-06-27 | feat: support  sysfs.Mdraids with Intel VROC (#777 |
+| kaicontext-lab/replay-prometheus-operator-0y1j6b | 1 | 2026-06-25 | feat: Add useAWSHTTPClient field to SNS receiver c |
 | jacobsee/usr-kubernetes-sigs-controller-tools | 1 | 2026-06-25 | 🌱 Add tests to improve coverage for IntOrStringWit |
 | prometheus-operator/prometheus-operator | 1 | 2026-06-25 | feat: Add useAWSHTTPClient field to SNS receiver c |
 | iflytek/community | 1 | 2026-06-22 | docs: add security vulnerability reporting email t |
@@ -336,4 +336,4 @@ prometheus-operator            █                    1%
 
 ---
 
-*报告生成时间：2026-12-07 | 数据来源：GitHub Search API, Events API*
+*报告生成时间：2026-12-14 | 数据来源：GitHub Search API, Events API*

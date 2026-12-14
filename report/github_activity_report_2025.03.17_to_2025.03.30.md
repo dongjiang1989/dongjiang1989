@@ -5,7 +5,7 @@
 > **身份**：Baidu && Alibaba && DiDi && Huawei | Beijing
 > **简介**：I like share！
 @prometheus & @agentgateway & @kubernetes-sigs team member. @ai-dynamo contributor
-> **公开仓库数**：270 | **Followers**：107 | **Following**：43
+> **公开仓库数**：270 | **Followers**：108 | **Following**：33
 
 ---
 
@@ -15,37 +15,35 @@
 
 | 维度 | 数值 |
 |------|------|
-| 涉及组织数 | **27** 个 |
-| 涉及仓库数 | **36** 个 |
+| 涉及组织数 | **25** 个 |
+| 涉及仓库数 | **28** 个 |
 | Pull Request 数 | **13** 个（已合并 12，开放 1） |
 | Issue 数 | **4** 个 |
-| Commit 数 | **129** 次 |
-| 总活动量 | **146** |
+| Commit 数 | **89** 次 |
+| 总活动量 | **106** |
 
 ### 🎯 工作重心分布
 
 ```
-ACRT-EVAL                      ████                 24%
-kubeservice-stack              ██                   13%
-volcano-sh                     █                    8%
-helm                           █                    4%
-Apexmail                       █                    3%
-iv57yf034b                     █                    3%
-Govardhan988                   █                    3%
-manisha5986                    █                    3%
-sg-scale                       █                    3%
-Sanjaykumar2-creator           █                    3%
-hoppipolla-dev                 █                    3%
-AhmaadKaleeem                  █                    3%
-bhcoder23                      █                    3%
-GsonZhao                       █                    3%
-handan-yxh                     █                    3%
-helloworldjhb                  █                    3%
-ckyuto                         █                    3%
-kev1N916                       █                    3%
-prometheus-operator            █                    1%
-prometheus-community           █                    1%
-karmada-io                     █                    1%
+kubeservice-stack              ███                  18%
+volcano-sh                     ██                   10%
+helm                           █                    6%
+Apexmail                       █                    5%
+Govardhan988                   █                    5%
+manisha5986                    █                    5%
+sg-scale                       █                    5%
+Sanjaykumar2-creator           █                    5%
+hoppipolla-dev                 █                    5%
+AhmaadKaleeem                  █                    4%
+bhcoder23                      █                    4%
+GsonZhao                       █                    4%
+handan-yxh                     █                    4%
+helloworldjhb                  █                    4%
+ckyuto                         █                    4%
+kev1N916                       █                    4%
+prometheus-operator            █                    2%
+prometheus-community           █                    2%
+karmada-io                     █                    2%
 kubernetes                     █                    1%
 yunshenliu92                   █                    1%
 idadmin007                     █                    1%
@@ -56,12 +54,12 @@ cnloxiaoteng-ship-it           █                    1%
 
 ### 💡 核心总结
 
-1. **ACRT-EVAL** 是最大贡献方向（24%），涉及 7 个仓库，共 35 次活动。
+1. **kubeservice-stack** 是最大贡献方向（18%），涉及 4 个仓库，共 19 次活动。
 2. 共 **12** 个 PR 已合并，覆盖 7 个仓库。
 3. **1** 个 PR 仍在开放/Review 中。
-4. 活跃高峰出现在 **2025-03-18**（39 次活动），展现了高强度的工作节奏。
+4. 活跃高峰出现在 **2025-03-18**（23 次活动），展现了高强度的工作节奏。
 5. 创建了 **4** 个 Issue，涉及项目规划、Bug 追踪和社区互动。
-6. 在 34 个仓库提交了 **129** 次代码。
+6. 在 26 个仓库提交了 **89** 次代码。
 
 ### 📊 与上一个双周对比
 
@@ -69,14 +67,14 @@ cnloxiaoteng-ship-it           █                    1%
 
 | 指标 | 上双周 | 本双周 | 变化 | 趋势 |
 |------|--------|--------|------|------|
-| **总活动量** | 52 | **146** | +181% | 📈 +94 |
+| **总活动量** | 58 | **106** | +83% | 📈 +48 |
 | Pull Request | 13 | 13 | 0% | ➡️ 持平 |
 | Issue | 4 | 4 | 0% | ➡️ 持平 |
-| Commit | 35 | 129 | +269% | 📈 +94 |
+| Commit | 41 | 89 | +117% | 📈 +48 |
 
-- 🆕 **新增活跃仓库**：`ACRT-EVAL/helm-431-cr1`, `ACRT-EVAL/helm-431-cr10`, `ACRT-EVAL/helm-431-cr11`, `ACRT-EVAL/helm-431-cr4`, `ACRT-EVAL/helm-431-cr5`, `ACRT-EVAL/helm-431-cr7`, `ACRT-EVAL/helm-431-cr9`, `Apexmail/helm`, `Govardhan988/helm-repo`, `Sanjaykumar2-creator/aispm-test-28`, `helm/helm`, `hoppipolla-dev/helm`, `iv57yf034b/helm__helm.bec5b06e`, `kubernetes/kube-openapi`, `kubeservice-stack/docker-image`, `kubeservice-stack/echo`, `kubeservice-stack/lxcfs-webhook`, `kubeservice-stack/network-doctor`, `manisha5986/HELM1`, `sg-scale/helm--v4.0.4`
-- ❌ **不再活跃的仓库**：`jacobsee/usr-kubernetes-sigs-controller-tools`, `kubernetes-sigs/controller-runtime`, `kubernetes-sigs/controller-tools`, `kubernetes-sigs/descheduler`, `raihanakbr/descheduler-custom`, `volcano-sh/apis`, `volcano-sh/community`, `web38444/descheduler`
-- 🔄 **工作重心转移**：从 **volcano-sh** 转向 **ACRT-EVAL**
+- 🆕 **新增活跃仓库**：`Apexmail/helm`, `Govardhan988/helm-repo`, `Sanjaykumar2-creator/aispm-test-28`, `helm/helm`, `hoppipolla-dev/helm`, `kubernetes/kube-openapi`, `kubeservice-stack/docker-image`, `kubeservice-stack/echo`, `kubeservice-stack/lxcfs-webhook`, `kubeservice-stack/network-doctor`, `manisha5986/HELM1`, `sg-scale/helm--v4.0.4`
+- ❌ **不再活跃的仓库**：`jacobsee/usr-kubernetes-sigs-controller-tools`, `kaicontext-lab/replay-prometheus-operator-0y1j6b`, `kaicontext-lab/replay-prometheus-operator-dwi1in`, `kubernetes-sigs/controller-runtime`, `kubernetes-sigs/controller-tools`, `kubernetes-sigs/descheduler`, `raihanakbr/descheduler-custom`, `volcano-sh/apis`, `volcano-sh/community`, `web38444/descheduler`
+- 🔄 **工作重心转移**：从 **volcano-sh** 转向 **kubeservice-stack**
 
 ---
 
@@ -84,10 +82,10 @@ cnloxiaoteng-ship-it           █                    1%
 
 | 指标 | 数量 | 说明 |
 |------|------|------|
-| 📊 **总活动** | **146** | PR + Issue + Commit |
+| 📊 **总活动** | **106** | PR + Issue + Commit |
 | 📝 **Pull Request** | 13 | 已合并 12，开放 1 |
 | 📋 **Issue** | 4 | 创建 Issue |
-| 💻 **Commit** | 129 | 代码提交 |
+| 💻 **Commit** | 89 | 代码提交 |
 
 ---
 
@@ -95,22 +93,22 @@ cnloxiaoteng-ship-it           █                    1%
 
 | 日期 | 活动数 | 活跃度 | 主要工作 |
 |------|--------|--------|----------|
-| **2025-03-17（一）** | **16** | ████████████████ | 16 项活动（Sanjaykumar2-creator/aispm-test-28, helm/helm, Govardhan988/helm-repo） |
-| **2025-03-18（二）** | **39** | ████████████████████ | 39 项活动（helm/helm, bhcoder23/volcano, handan-yxh/volcano-old-test） |
-| **2025-03-19（三）** | **16** | ████████████████ | 16 项活动（Sanjaykumar2-creator/aispm-test-28, helm/helm, Govardhan988/helm-repo） |
-| **2025-03-20（四）** | **11** | ███████████ | 11 项活动（volcano-sh/volcano, GsonZhao/volcano, volcano-sh/volcano)） |
-| **2025-03-21（五）** | **20** | ████████████████████ | 20 项活动（volcano-sh/volcano, GsonZhao/volcano, volcano-sh/volcano)） |
+| **2025-03-17（一）** | **8** | ████████ | 8 项活动（helm/helm), manisha5986/HELM1, Sanjaykumar2-creator/aispm-test-28） |
+| **2025-03-18（二）** | **23** | ████████████████████ | 23 项活动（manisha5986/HELM1, Sanjaykumar2-creator/aispm-test-28, bhcoder23/volcano） |
+| **2025-03-19（三）** | **8** | ████████ | 8 项活动（Sanjaykumar2-creator/aispm-test-28, sg-scale/helm--v4.0.4, helm/helm） |
+| **2025-03-20（四）** | **11** | ███████████ | 11 项活动（karmada-io/karmada, bhcoder23/volcano, volcano-sh/volcano） |
+| **2025-03-21（五）** | **20** | ████████████████████ | 20 项活动（bhcoder23/volcano, volcano-sh/volcano, GsonZhao/volcano） |
 | 2025-03-22（六） | 0 | ░░░░░ | — |
 | 2025-03-23（日） | 0 | ░░░░░ | — |
-| **2025-03-24（一）** | **11** | ███████████ | 11 项活动（kubeservice-stack/docker-image, kubeservice-stack/network-doctor, prometheus-operator/prometheus-operator)） |
+| **2025-03-24（一）** | **11** | ███████████ | 11 项活动（kubeservice-stack/network-doctor, prometheus-operator/prometheus-operator), kubeservice-stack/docker-image） |
 | 2025-03-25（二） | 1 | █░░░░ | Issue #532 |
-| **2025-03-26（三）** | **26** | ████████████████████ | 26 项活动（helm/helm, prometheus-community/helm-charts, Scaling-Smart/prometheus-helm-charts） |
-| **2025-03-27（四）** | **6** | ██████ | 6 项活动（kubeservice-stack/lxcfs-webhook, kubeservice-stack/lxcfs-webhook)） |
+| **2025-03-26（三）** | **18** | ██████████████████ | 18 项活动（manisha5986/HELM1, Sanjaykumar2-creator/aispm-test-28, kubeservice-stack/echo)） |
+| **2025-03-27（四）** | **6** | ██████ | 6 项活动（kubeservice-stack/lxcfs-webhook), kubeservice-stack/lxcfs-webhook） |
 | 2025-03-28（五） | 0 | ░░░░░ | — |
 | 2025-03-29（六） | 0 | ░░░░░ | — |
 | 2025-03-30（日） | 0 | ░░░░░ | — |
 
-> **活跃高峰**：2025-03-18（39 次活动）为最高峰。
+> **活跃高峰**：2025-03-18（23 次活动）为最高峰。
 
 ---
 
@@ -120,33 +118,31 @@ cnloxiaoteng-ship-it           █                    1%
 
 | 组织 | 活动数 | 占比 | 核心仓库 | 贡献类型 |
 |------|--------|------|----------|----------|
-| **ACRT-EVAL** | 35 | 24.0% | ACRT-EVAL/helm-431-cr7(5), ACRT-EVAL/helm-431-cr9(5), ACRT-EVAL/helm-431-cr5(5) | Push |
-| kubeservice-stack | 19 | 13.0% | kubeservice-stack/lxcfs-webhook(6), kubeservice-stack/docker-image(6), kubeservice-stack/network-doctor(4) | Issue, PR, Push |
-| volcano-sh | 11 | 7.5% | volcano-sh/volcano(11) | Issue, PR, Push |
-| helm | 6 | 4.1% | helm/helm(6) | PR, Push |
-| Apexmail | 5 | 3.4% | Apexmail/helm(5) | Push |
-| iv57yf034b | 5 | 3.4% | iv57yf034b/helm__helm.bec5b06e(5) | Push |
-| Govardhan988 | 5 | 3.4% | Govardhan988/helm-repo(5) | Push |
-| manisha5986 | 5 | 3.4% | manisha5986/HELM1(5) | Push |
-| sg-scale | 5 | 3.4% | sg-scale/helm--v4.0.4(5) | Push |
-| Sanjaykumar2-creator | 5 | 3.4% | Sanjaykumar2-creator/aispm-test-28(5) | Push |
-| hoppipolla-dev | 5 | 3.4% | hoppipolla-dev/helm(5) | Push |
-| AhmaadKaleeem | 4 | 2.7% | AhmaadKaleeem/volcano(4) | Push |
-| bhcoder23 | 4 | 2.7% | bhcoder23/volcano(4) | Push |
-| GsonZhao | 4 | 2.7% | GsonZhao/volcano(4) | Push |
-| handan-yxh | 4 | 2.7% | handan-yxh/volcano-old-test(4) | Push |
-| helloworldjhb | 4 | 2.7% | helloworldjhb/volcano(4) | Push |
-| ckyuto | 4 | 2.7% | ckyuto/volcano-upstream(4) | Push |
-| kev1N916 | 4 | 2.7% | kev1N916/volcano(4) | Push |
-| prometheus-operator | 2 | 1.4% | prometheus-operator/prometheus-operator(2) | PR |
-| prometheus-community | 2 | 1.4% | prometheus-community/helm-charts(2) | PR, Push |
-| karmada-io | 2 | 1.4% | karmada-io/karmada(2) | PR, Push |
-| kubernetes | 1 | 0.7% | kubernetes/kube-openapi(1) | Issue |
-| yunshenliu92 | 1 | 0.7% | yunshenliu92/prometheus(1) | Push |
-| idadmin007 | 1 | 0.7% | idadmin007/prometheus(1) | Push |
-| Scaling-Smart | 1 | 0.7% | Scaling-Smart/prometheus-helm-charts(1) | Push |
-| psharma0905 | 1 | 0.7% | psharma0905/Prometheus-and-Grafana-helm-charts(1) | Push |
-| cnloxiaoteng-ship-it | 1 | 0.7% | cnloxiaoteng-ship-it/helm-charts(1) | Push |
+| kubeservice-stack | 19 | 17.9% | kubeservice-stack/lxcfs-webhook(6), kubeservice-stack/docker-image(6), kubeservice-stack/network-doctor(4) | Issue, PR, Push |
+| volcano-sh | 11 | 10.4% | volcano-sh/volcano(11) | Issue, PR, Push |
+| helm | 6 | 5.7% | helm/helm(6) | PR, Push |
+| Apexmail | 5 | 4.7% | Apexmail/helm(5) | Push |
+| Govardhan988 | 5 | 4.7% | Govardhan988/helm-repo(5) | Push |
+| manisha5986 | 5 | 4.7% | manisha5986/HELM1(5) | Push |
+| sg-scale | 5 | 4.7% | sg-scale/helm--v4.0.4(5) | Push |
+| Sanjaykumar2-creator | 5 | 4.7% | Sanjaykumar2-creator/aispm-test-28(5) | Push |
+| hoppipolla-dev | 5 | 4.7% | hoppipolla-dev/helm(5) | Push |
+| AhmaadKaleeem | 4 | 3.8% | AhmaadKaleeem/volcano(4) | Push |
+| bhcoder23 | 4 | 3.8% | bhcoder23/volcano(4) | Push |
+| GsonZhao | 4 | 3.8% | GsonZhao/volcano(4) | Push |
+| handan-yxh | 4 | 3.8% | handan-yxh/volcano-old-test(4) | Push |
+| helloworldjhb | 4 | 3.8% | helloworldjhb/volcano(4) | Push |
+| ckyuto | 4 | 3.8% | ckyuto/volcano-upstream(4) | Push |
+| kev1N916 | 4 | 3.8% | kev1N916/volcano(4) | Push |
+| prometheus-operator | 2 | 1.9% | prometheus-operator/prometheus-operator(2) | PR |
+| prometheus-community | 2 | 1.9% | prometheus-community/helm-charts(2) | PR, Push |
+| karmada-io | 2 | 1.9% | karmada-io/karmada(2) | PR, Push |
+| kubernetes | 1 | 0.9% | kubernetes/kube-openapi(1) | Issue |
+| yunshenliu92 | 1 | 0.9% | yunshenliu92/prometheus(1) | Push |
+| idadmin007 | 1 | 0.9% | idadmin007/prometheus(1) | Push |
+| Scaling-Smart | 1 | 0.9% | Scaling-Smart/prometheus-helm-charts(1) | Push |
+| psharma0905 | 1 | 0.9% | psharma0905/Prometheus-and-Grafana-helm-charts(1) | Push |
+| cnloxiaoteng-ship-it | 1 | 0.9% | cnloxiaoteng-ship-it/helm-charts(1) | Push |
 
 ### 4.2 仓库详细 Top 10
 
@@ -157,11 +153,11 @@ cnloxiaoteng-ship-it           █                    1%
 | 3 | **helm/helm** | 6 | 1 | 0 | 5 | PR #30677: chore: Update Golang to v1.24; Commit: fix comments; Commit: change environment varialbe names |
 | 4 | **kubeservice-stack/docker-image** | 6 | 0 | 0 | 6 | Commit: add openjdk.yaml; Commit: update; Commit: push |
 | 5 | **Apexmail/helm** | 5 | 0 | 0 | 5 | Commit: fix comments; Commit: change environment varialbe names; Commit: add golangci-lint-version |
-| 6 | **iv57yf034b/helm__helm.bec5b06e** | 5 | 0 | 0 | 5 | Commit: fix comments; Commit: change environment varialbe names; Commit: add golangci-lint-version |
-| 7 | **ACRT-EVAL/helm-431-cr7** | 5 | 0 | 0 | 5 | Commit: fix comments; Commit: change environment varialbe names; Commit: add golangci-lint-version |
-| 8 | **Govardhan988/helm-repo** | 5 | 0 | 0 | 5 | Commit: fix comments; Commit: change environment varialbe names; Commit: add golangci-lint-version |
-| 9 | **ACRT-EVAL/helm-431-cr9** | 5 | 0 | 0 | 5 | Commit: fix comments; Commit: change environment varialbe names; Commit: add golangci-lint-version |
-| 10 | **ACRT-EVAL/helm-431-cr5** | 5 | 0 | 0 | 5 | Commit: fix comments; Commit: change environment varialbe names; Commit: add golangci-lint-version |
+| 6 | **Govardhan988/helm-repo** | 5 | 0 | 0 | 5 | Commit: fix comments; Commit: change environment varialbe names; Commit: add golangci-lint-version |
+| 7 | **manisha5986/HELM1** | 5 | 0 | 0 | 5 | Commit: fix comments; Commit: change environment varialbe names; Commit: add golangci-lint-version |
+| 8 | **sg-scale/helm--v4.0.4** | 5 | 0 | 0 | 5 | Commit: fix comments; Commit: change environment varialbe names; Commit: add golangci-lint-version |
+| 9 | **Sanjaykumar2-creator/aispm-test-28** | 5 | 0 | 0 | 5 | Commit: fix comments; Commit: change environment varialbe names; Commit: add golangci-lint-version |
+| 10 | **hoppipolla-dev/helm** | 5 | 0 | 0 | 5 | Commit: fix comments; Commit: change environment varialbe names; Commit: add golangci-lint-version |
 
 ---
 
@@ -269,20 +265,12 @@ cnloxiaoteng-ship-it           █                    1%
 |------|---------|---------|---------|
 | kubeservice-stack/docker-image | 6 | 2025-03-24 | add openjdk.yaml; update; push |
 | Apexmail/helm | 5 | 2025-03-26 | fix comments; change environment varialbe names; add golangci-lint-version |
-| iv57yf034b/helm__helm.bec5b06e | 5 | 2025-03-26 | fix comments; change environment varialbe names; add golangci-lint-version |
-| ACRT-EVAL/helm-431-cr7 | 5 | 2025-03-26 | fix comments; change environment varialbe names; add golangci-lint-version |
 | helm/helm | 5 | 2025-03-26 | fix comments; change environment varialbe names; add golangci-lint-version |
 | Govardhan988/helm-repo | 5 | 2025-03-26 | fix comments; change environment varialbe names; add golangci-lint-version |
-| ACRT-EVAL/helm-431-cr9 | 5 | 2025-03-26 | fix comments; change environment varialbe names; add golangci-lint-version |
-| ACRT-EVAL/helm-431-cr5 | 5 | 2025-03-26 | fix comments; change environment varialbe names; add golangci-lint-version |
 | manisha5986/HELM1 | 5 | 2025-03-26 | fix comments; change environment varialbe names; add golangci-lint-version |
-| ACRT-EVAL/helm-431-cr4 | 5 | 2025-03-26 | fix comments; change environment varialbe names; add golangci-lint-version |
-| ACRT-EVAL/helm-431-cr1 | 5 | 2025-03-26 | fix comments; change environment varialbe names; add golangci-lint-version |
 | sg-scale/helm--v4.0.4 | 5 | 2025-03-26 | fix comments; change environment varialbe names; add golangci-lint-version |
 | Sanjaykumar2-creator/aispm-test-28 | 5 | 2025-03-26 | fix comments; change environment varialbe names; add golangci-lint-version |
 | hoppipolla-dev/helm | 5 | 2025-03-26 | fix comments; change environment varialbe names; add golangci-lint-version |
-| ACRT-EVAL/helm-431-cr11 | 5 | 2025-03-26 | fix comments; change environment varialbe names; add golangci-lint-version |
-| ACRT-EVAL/helm-431-cr10 | 5 | 2025-03-26 | fix comments; change environment varialbe names; add golangci-lint-version |
 | AhmaadKaleeem/volcano | 4 | 2025-03-20 | add jobflow flow dag validate; fix jobflow running to failed FSM; dependabot schedule interval to weekly |
 | bhcoder23/volcano | 4 | 2025-03-20 | add jobflow flow dag validate; fix jobflow running to failed FSM; dependabot schedule interval to weekly |
 | GsonZhao/volcano | 4 | 2025-03-20 | add jobflow flow dag validate; fix jobflow running to failed FSM; dependabot schedule interval to weekly |
@@ -318,4 +306,4 @@ cnloxiaoteng-ship-it           █                    1%
 
 ---
 
-*报告生成时间：2026-12-07 | 数据来源：GitHub Search API, Events API*
+*报告生成时间：2026-12-14 | 数据来源：GitHub Search API, Events API*

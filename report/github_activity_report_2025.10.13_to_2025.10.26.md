@@ -5,7 +5,7 @@
 > **身份**：Baidu && Alibaba && DiDi && Huawei | Beijing
 > **简介**：I like share！
 @prometheus & @agentgateway & @kubernetes-sigs team member. @ai-dynamo contributor
-> **公开仓库数**：270 | **Followers**：107 | **Following**：43
+> **公开仓库数**：270 | **Followers**：108 | **Following**：33
 
 ---
 
@@ -15,26 +15,27 @@
 
 | 维度 | 数值 |
 |------|------|
-| 涉及组织数 | **2** 个 |
-| 涉及仓库数 | **3** 个 |
+| 涉及组织数 | **3** 个 |
+| 涉及仓库数 | **5** 个 |
 | Pull Request 数 | **5** 个（已合并 5，开放 0） |
 | Issue 数 | **0** 个 |
-| Commit 数 | **5** 次 |
-| 总活动量 | **10** |
+| Commit 数 | **11** 次 |
+| 总活动量 | **16** |
 
 ### 🎯 工作重心分布
 
 ```
-prometheus-operator            ████████████         60%
-kubeservice-stack              ████████             40%
+prometheus-operator            ███████              38%
+kaicontext-lab                 ███████              38%
+kubeservice-stack              █████                25%
 ```
 
 ### 💡 核心总结
 
-1. **prometheus-operator** 是最大贡献方向（60%），涉及 1 个仓库，共 6 次活动。
+1. **prometheus-operator** 是最大贡献方向（38%），涉及 1 个仓库，共 6 次活动。
 2. 共 **5** 个 PR 已合并，覆盖 3 个仓库。
-3. 活跃高峰出现在 **2025-10-21**（6 次活动），展现了高强度的工作节奏。
-4. 在 3 个仓库提交了 **5** 次代码。
+3. 活跃高峰出现在 **2025-10-21**（8 次活动），展现了高强度的工作节奏。
+4. 在 5 个仓库提交了 **11** 次代码。
 
 ### 📊 与上一个双周对比
 
@@ -42,10 +43,10 @@ kubeservice-stack              ████████             40%
 
 | 指标 | 上双周 | 本双周 | 变化 | 趋势 |
 |------|--------|--------|------|------|
-| **总活动量** | 5 | **10** | +100% | 📈 +5 |
+| **总活动量** | 9 | **16** | +78% | 📈 +7 |
 | Pull Request | 2 | 5 | +150% | 📈 +3 |
 | Issue | 0 | 0 | N/A | ➡️ 持平 |
-| Commit | 3 | 5 | +67% | 📈 +2 |
+| Commit | 7 | 11 | +57% | 📈 +4 |
 
 - 🆕 **新增活跃仓库**：`kubeservice-stack/kubservice-charts`, `kubeservice-stack/lxcfs-webhook`
 - ❌ **不再活跃的仓库**：`kubernetes-sigs/controller-runtime`
@@ -57,10 +58,10 @@ kubeservice-stack              ████████             40%
 
 | 指标 | 数量 | 说明 |
 |------|------|------|
-| 📊 **总活动** | **10** | PR + Issue + Commit |
+| 📊 **总活动** | **16** | PR + Issue + Commit |
 | 📝 **Pull Request** | 5 | 已合并 5，开放 0 |
 | 📋 **Issue** | 0 | 创建 Issue |
-| 💻 **Commit** | 5 | 代码提交 |
+| 💻 **Commit** | 11 | 代码提交 |
 
 ---
 
@@ -70,20 +71,20 @@ kubeservice-stack              ████████             40%
 |------|--------|--------|----------|
 | 2025-10-13（一） | 0 | ░░░░░ | — |
 | 2025-10-14（二） | 0 | ░░░░░ | — |
-| 2025-10-15（三） | 2 | ██░░░ | PR #8031 (prometheus-operator/prometheus-operator); prometheus-operator/prometheus-operator: update co |
-| 2025-10-16（四） | 2 | ██░░░ | PR #8036 (prometheus-operator/prometheus-operator); prometheus-operator/prometheus-operator: fix missp |
+| 2025-10-15（三） | 4 | ████░ | 4 项活动（kaicontext-lab/replay-prometheus-operator-0y1j6b, prometheus-operator/prometheus-operator), prometheus-operator/prometheus-operator） |
+| 2025-10-16（四） | 4 | ████░ | 4 项活动（kaicontext-lab/replay-prometheus-operator-0y1j6b, prometheus-operator/prometheus-operator), prometheus-operator/prometheus-operator） |
 | 2025-10-17（五） | 0 | ░░░░░ | — |
 | 2025-10-18（六） | 0 | ░░░░░ | — |
 | 2025-10-19（日） | 0 | ░░░░░ | — |
 | 2025-10-20（一） | 0 | ░░░░░ | — |
-| **2025-10-21（二）** | **6** | ██████ | 6 项活动（kubeservice-stack/kubservice-charts, kubeservice-stack/lxcfs-webhook, kubeservice-stack/kubservice-charts)） |
+| **2025-10-21（二）** | **8** | ████████ | 8 项活动（kubeservice-stack/kubservice-charts, prometheus-operator/prometheus-operator), kubeservice-stack/lxcfs-webhook)） |
 | 2025-10-22（三） | 0 | ░░░░░ | — |
 | 2025-10-23（四） | 0 | ░░░░░ | — |
 | 2025-10-24（五） | 0 | ░░░░░ | — |
 | 2025-10-25（六） | 0 | ░░░░░ | — |
 | 2025-10-26（日） | 0 | ░░░░░ | — |
 
-> **活跃高峰**：2025-10-21（6 次活动）为最高峰。
+> **活跃高峰**：2025-10-21（8 次活动）为最高峰。
 
 ---
 
@@ -93,16 +94,19 @@ kubeservice-stack              ████████             40%
 
 | 组织 | 活动数 | 占比 | 核心仓库 | 贡献类型 |
 |------|--------|------|----------|----------|
-| **prometheus-operator** | 6 | 60.0% | prometheus-operator/prometheus-operator(6) | PR, Push |
-| **kubeservice-stack** | 4 | 40.0% | kubeservice-stack/kubservice-charts(2), kubeservice-stack/lxcfs-webhook(2) | PR, Push |
+| **prometheus-operator** | 6 | 37.5% | prometheus-operator/prometheus-operator(6) | PR, Push |
+| **kaicontext-lab** | 6 | 37.5% | kaicontext-lab/replay-prometheus-operator-0y1j6b(3), kaicontext-lab/replay-prometheus-operator-dwi1in(3) | Push |
+| **kubeservice-stack** | 4 | 25.0% | kubeservice-stack/kubservice-charts(2), kubeservice-stack/lxcfs-webhook(2) | PR, Push |
 
 ### 4.2 仓库详细 Top 10
 
 | 排名 | 仓库 | 活动数 | PR数 | Issue数 | Commit数 | 关键工作 |
 |------|------|--------|------|---------|---------|----------|
 | 1 | **prometheus-operator/prometheus-operator** | 6 | 3 | 0 | 3 | PR #8047: chore: Update prometheus version to 3.7.; PR #8036: chore: Fix misspell; PR #8031: chore: Update controller-runtime version |
-| 2 | **kubeservice-stack/kubservice-charts** | 2 | 1 | 0 | 1 | PR #44: [kubeservice-lxcfs-webhook] Change `/var/l; Commit: Change /var/lib/lxcfs/ to /var/lib/lxc/lxc |
-| 3 | **kubeservice-stack/lxcfs-webhook** | 2 | 1 | 0 | 1 | PR #47: chore: Change `/var/lib/lxcfs/` to `/var/l; Commit: chore: Change `/var/lib/lxcfs/` to `/var/l |
+| 2 | **kaicontext-lab/replay-prometheus-operator-0y1j6b** | 3 | 0 | 0 | 3 | Commit: update prometheus version; Commit: fix misspell; Commit: update controller-runtime v0.22.3 |
+| 3 | **kaicontext-lab/replay-prometheus-operator-dwi1in** | 3 | 0 | 0 | 3 | Commit: update prometheus version; Commit: fix misspell; Commit: update controller-runtime v0.22.3 |
+| 4 | **kubeservice-stack/kubservice-charts** | 2 | 1 | 0 | 1 | PR #44: [kubeservice-lxcfs-webhook] Change `/var/l; Commit: Change /var/lib/lxcfs/ to /var/lib/lxc/lxc |
+| 5 | **kubeservice-stack/lxcfs-webhook** | 2 | 1 | 0 | 1 | PR #47: chore: Change `/var/lib/lxcfs/` to `/var/l; Commit: chore: Change `/var/lib/lxcfs/` to `/var/l |
 
 ---
 
@@ -143,6 +147,22 @@ kubeservice-stack              ████████             40%
   - Commit: update prometheus version
   - Commit: fix misspell
 
+### kaicontext-lab/replay-prometheus-operator-0y1j6b（3 次活动）
+
+- **Commit**: 3 次
+- **主要工作**:
+  - Commit: update prometheus version
+  - Commit: fix misspell
+  - Commit: update controller-runtime v0.22.3
+
+### kaicontext-lab/replay-prometheus-operator-dwi1in（3 次活动）
+
+- **Commit**: 3 次
+- **主要工作**:
+  - Commit: update prometheus version
+  - Commit: fix misspell
+  - Commit: update controller-runtime v0.22.3
+
 ### kubeservice-stack/kubservice-charts（2 次活动）
 
 - **PR**: 1 个
@@ -166,7 +186,9 @@ kubeservice-stack              ████████             40%
 
 | 仓库 | Commit数 | 最新提交 | 主要变更 |
 |------|---------|---------|---------|
+| kaicontext-lab/replay-prometheus-operator-0y1j6b | 3 | 2025-10-21 | update prometheus version; fix misspell; update controller-runtime v0.22.3 |
 | prometheus-operator/prometheus-operator | 3 | 2025-10-21 | update prometheus version; fix misspell; update controller-runtime v0.22.3 |
+| kaicontext-lab/replay-prometheus-operator-dwi1in | 3 | 2025-10-21 | update prometheus version; fix misspell; update controller-runtime v0.22.3 |
 | kubeservice-stack/lxcfs-webhook | 1 | 2025-10-21 | chore: Change `/var/lib/lxcfs/` to `/var/lib/lxc/l |
 | kubeservice-stack/kubservice-charts | 1 | 2025-10-21 | Change /var/lib/lxcfs/ to /var/lib/lxc/lxcfs/ (#44 |
 
@@ -184,4 +206,4 @@ kubeservice-stack              ████████             40%
 
 ---
 
-*报告生成时间：2026-12-07 | 数据来源：GitHub Search API, Events API*
+*报告生成时间：2026-12-14 | 数据来源：GitHub Search API, Events API*

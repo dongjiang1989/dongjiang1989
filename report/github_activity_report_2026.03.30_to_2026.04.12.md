@@ -5,7 +5,7 @@
 > **身份**：Baidu && Alibaba && DiDi && Huawei | Beijing
 > **简介**：I like share！
 @prometheus & @agentgateway & @kubernetes-sigs team member. @ai-dynamo contributor
-> **公开仓库数**：270 | **Followers**：107 | **Following**：43
+> **公开仓库数**：270 | **Followers**：108 | **Following**：33
 
 ---
 
@@ -16,30 +16,30 @@
 | 维度 | 数值 |
 |------|------|
 | 涉及组织数 | **6** 个 |
-| 涉及仓库数 | **8** 个 |
+| 涉及仓库数 | **9** 个 |
 | Pull Request 数 | **9** 个（已合并 8，开放 1） |
 | Issue 数 | **0** 个 |
-| Commit 数 | **27** 次 |
-| 总活动量 | **36** |
+| Commit 数 | **23** 次 |
+| 总活动量 | **32** |
 
 ### 🎯 工作重心分布
 
 ```
-kubernetes-sigs                ██████               33%
-dongjiang1989                  ████                 22%
-e7t1s2n9yo                     ███                  17%
-shrutiyam-glitch               ███                  17%
-prometheus-operator            █                    8%
+kubernetes-sigs                ███████              38%
+dongjiang1989                  █████                25%
+shrutiyam-glitch               ███                  19%
+prometheus-operator            █                    9%
+kaicontext-lab                 █                    6%
 prometheus                     █                    3%
 ```
 
 ### 💡 核心总结
 
-1. **kubernetes-sigs** 是最大贡献方向（33%），涉及 2 个仓库，共 12 次活动。
+1. **kubernetes-sigs** 是最大贡献方向（38%），涉及 2 个仓库，共 12 次活动。
 2. 共 **8** 个 PR 已合并，覆盖 3 个仓库。
 3. **1** 个 PR 仍在开放/Review 中。
 4. 活跃高峰出现在 **2026-04-09**（8 次活动），展现了高强度的工作节奏。
-5. 在 6 个仓库提交了 **27** 次代码。
+5. 在 7 个仓库提交了 **23** 次代码。
 
 ### 📊 与上一个双周对比
 
@@ -47,10 +47,10 @@ prometheus                     █                    3%
 
 | 指标 | 上双周 | 本双周 | 变化 | 趋势 |
 |------|--------|--------|------|------|
-| **总活动量** | 33 | **36** | +9% | 📈 +3 |
+| **总活动量** | 36 | **32** | -11% | 📉 -4 |
 | Pull Request | 18 | 9 | -50% | 📉 -9 |
 | Issue | 0 | 0 | N/A | ➡️ 持平 |
-| Commit | 15 | 27 | +80% | 📈 +12 |
+| Commit | 18 | 23 | +28% | 📈 +5 |
 
 - 🆕 **新增活跃仓库**：`dongjiang1989/opensearch-api`, `prometheus/alertmanager`
 - ❌ **不再活跃的仓库**：`Arry8/openclaw-edge`, `anomalyco/opencode`, `jacobsee/usr-kubernetes-sigs-controller-tools`, `kubegems/modelx`, `kubernetes-sigs/controller-runtime`, `kubernetes/test-infra`, `kubeservice-stack/modelx`, `openclaw/openclaw`
@@ -62,10 +62,10 @@ prometheus                     █                    3%
 
 | 指标 | 数量 | 说明 |
 |------|------|------|
-| 📊 **总活动** | **36** | PR + Issue + Commit |
+| 📊 **总活动** | **32** | PR + Issue + Commit |
 | 📝 **Pull Request** | 9 | 已合并 8，开放 1 |
 | 📋 **Issue** | 0 | 创建 Issue |
-| 💻 **Commit** | 27 | 代码提交 |
+| 💻 **Commit** | 23 | 代码提交 |
 
 ---
 
@@ -74,16 +74,16 @@ prometheus                     █                    3%
 | 日期 | 活动数 | 活跃度 | 主要工作 |
 |------|--------|--------|----------|
 | 2026-03-30（一） | 0 | ░░░░░ | — |
-| 2026-03-31（二） | 3 | ███░░ | e7t1s2n9yo/kubernetes-sigs__agent-sandbox.82d410ef; kubernetes-sigs/agent-sandbox: Change(crd): rename; shrutiyam-glitch/agent-sandbox-trial: Change(crd): |
+| 2026-03-31（二） | 2 | ██░░░ | kubernetes-sigs/agent-sandbox: Change(crd): rename; shrutiyam-glitch/agent-sandbox-trial: Change(crd): |
 | 2026-04-01（三） | 0 | ░░░░░ | — |
 | 2026-04-02（四） | 1 | █░░░░ | PR #503 (kubernetes-sigs/agent-sandbox) |
-| **2026-04-03（五）** | **7** | ███████ | 7 项活动（dongjiang1989/api-server, e7t1s2n9yo/kubernetes-sigs__agent-sandbox.82d410ef, kubernetes-sigs/agent-sandbox） |
-| 2026-04-04（六） | 3 | ███░░ | e7t1s2n9yo/kubernetes-sigs__agent-sandbox.82d410ef; kubernetes-sigs/agent-sandbox: Migrate to controll; shrutiyam-glitch/agent-sandbox-trial: Migrate to c |
+| **2026-04-03（五）** | **5** | █████ | 5 项活动（kubernetes-sigs/agent-sandbox, dongjiang1989/api-server, shrutiyam-glitch/agent-sandbox-trial） |
+| 2026-04-04（六） | 2 | ██░░░ | kubernetes-sigs/agent-sandbox: Migrate to controll; shrutiyam-glitch/agent-sandbox-trial: Migrate to c |
 | 2026-04-05（日） | 0 | ░░░░░ | — |
 | 2026-04-06（一） | 0 | ░░░░░ | — |
 | 2026-04-07（二） | 3 | ███░░ | PR #8495 (prometheus-operator/prometheus-operator); PR #5157 (prometheus/alertmanager); PR #8494 (prometheus-operator/prometheus-operator) |
 | 2026-04-08（三） | 3 | ███░░ | PR #549 (kubernetes-sigs/agent-sandbox); PR #548 (kubernetes-sigs/agent-sandbox); PR #545 (kubernetes-sigs/agent-sandbox) |
-| **2026-04-09（四）** | **8** | ████████ | 8 项活动（e7t1s2n9yo/kubernetes-sigs__agent-sandbox.82d410ef, shrutiyam-glitch/agent-sandbox-trial, kubernetes-sigs/controller-tools)） |
+| **2026-04-09（四）** | **8** | ████████ | 8 项活动（kubernetes-sigs/controller-tools), kaicontext-lab/replay-prometheus-operator-dwi1in, shrutiyam-glitch/agent-sandbox-trial） |
 | **2026-04-10（五）** | **6** | ██████ | 6 项活动（dongjiang1989/opensearch-api） |
 | 2026-04-11（六） | 0 | ░░░░░ | — |
 | 2026-04-12（日） | 2 | ██░░░ | PR #576 (kubernetes-sigs/agent-sandbox); dongjiang1989/opensearch-api: update opensearch ap |
@@ -98,12 +98,12 @@ prometheus                     █                    3%
 
 | 组织 | 活动数 | 占比 | 核心仓库 | 贡献类型 |
 |------|--------|------|----------|----------|
-| **kubernetes-sigs** | 12 | 33.3% | kubernetes-sigs/agent-sandbox(11), kubernetes-sigs/controller-tools(1) | PR, Push |
-| **dongjiang1989** | 8 | 22.2% | dongjiang1989/opensearch-api(7), dongjiang1989/api-server(1) | Push |
-| e7t1s2n9yo | 6 | 16.7% | e7t1s2n9yo/kubernetes-sigs__agent-sandbox.82d410ef(6) | Push |
-| shrutiyam-glitch | 6 | 16.7% | shrutiyam-glitch/agent-sandbox-trial(6) | Push |
-| prometheus-operator | 3 | 8.3% | prometheus-operator/prometheus-operator(3) | PR, Push |
-| prometheus | 1 | 2.8% | prometheus/alertmanager(1) | PR |
+| **kubernetes-sigs** | 12 | 37.5% | kubernetes-sigs/agent-sandbox(11), kubernetes-sigs/controller-tools(1) | PR, Push |
+| **dongjiang1989** | 8 | 25.0% | dongjiang1989/opensearch-api(7), dongjiang1989/api-server(1) | Push |
+| shrutiyam-glitch | 6 | 18.8% | shrutiyam-glitch/agent-sandbox-trial(6) | Push |
+| prometheus-operator | 3 | 9.4% | prometheus-operator/prometheus-operator(3) | PR, Push |
+| kaicontext-lab | 2 | 6.2% | kaicontext-lab/replay-prometheus-operator-0y1j6b(1), kaicontext-lab/replay-prometheus-operator-dwi1in(1) | Push |
+| prometheus | 1 | 3.1% | prometheus/alertmanager(1) | PR |
 
 ### 4.2 仓库详细 Top 10
 
@@ -111,12 +111,13 @@ prometheus                     █                    3%
 |------|------|--------|------|---------|---------|----------|
 | 1 | **kubernetes-sigs/agent-sandbox** | 11 | 5 | 0 | 6 | PR #576: chore: add Go Report Card in readme.md; PR #549: Fix: `make update-toc` error in mac os; PR #548: Add examples in website |
 | 2 | **dongjiang1989/opensearch-api** | 7 | 0 | 0 | 7 | Commit: update opensearch api server; Commit: update deployments opensearch-api; Commit: update ci lint |
-| 3 | **e7t1s2n9yo/kubernetes-sigs__agent-sandbox.82d410ef** | 6 | 0 | 0 | 6 | Commit: Add examples in website (#548); Commit: add permission for events.k8s.io in sandbo; Commit: Migrate to controller-runtime v0.23+ Event |
-| 4 | **shrutiyam-glitch/agent-sandbox-trial** | 6 | 0 | 0 | 6 | Commit: Add examples in website (#548); Commit: add permission for events.k8s.io in sandbo; Commit: Migrate to controller-runtime v0.23+ Event |
-| 5 | **prometheus-operator/prometheus-operator** | 3 | 2 | 0 | 1 | PR #8495: chore: Deprecate auto-gomaxprocs with na; PR #8494: feat: Add AWS external_id support in sig; Commit: Go 1.25 now natively handles container CPU |
-| 6 | **kubernetes-sigs/controller-tools** | 1 | 1 | 0 | 0 | PR #1376: 🐛Fix "literal not terminated" error for  |
-| 7 | **prometheus/alertmanager** | 1 | 1 | 0 | 0 | PR #5157: feat: Add AWS external_id support in sig |
+| 3 | **shrutiyam-glitch/agent-sandbox-trial** | 6 | 0 | 0 | 6 | Commit: Add examples in website (#548); Commit: add permission for events.k8s.io in sandbo; Commit: Migrate to controller-runtime v0.23+ Event |
+| 4 | **prometheus-operator/prometheus-operator** | 3 | 2 | 0 | 1 | PR #8495: chore: Deprecate auto-gomaxprocs with na; PR #8494: feat: Add AWS external_id support in sig; Commit: Go 1.25 now natively handles container CPU |
+| 5 | **kubernetes-sigs/controller-tools** | 1 | 1 | 0 | 0 | PR #1376: 🐛Fix "literal not terminated" error for  |
+| 6 | **prometheus/alertmanager** | 1 | 1 | 0 | 0 | PR #5157: feat: Add AWS external_id support in sig |
+| 7 | **kaicontext-lab/replay-prometheus-operator-0y1j6b** | 1 | 0 | 0 | 1 | Commit: Go 1.25 now natively handles container CPU |
 | 8 | **dongjiang1989/api-server** | 1 | 0 | 0 | 1 | Commit: Merge pull request #34 from dongjiang1989/ |
+| 9 | **kaicontext-lab/replay-prometheus-operator-dwi1in** | 1 | 0 | 0 | 1 | Commit: Go 1.25 now natively handles container CPU |
 
 ---
 
@@ -172,16 +173,6 @@ prometheus                     █                    3%
   - Commit: update deployments/docker/Dockerfile
   - Commit: update lint fix
 
-### e7t1s2n9yo/kubernetes-sigs__agent-sandbox.82d410ef（6 次活动）
-
-- **Commit**: 6 次
-- **主要工作**:
-  - Commit: Add examples in website (#548)
-  - Commit: add permission for events.k8s.io in sandbox_controller (#545
-  - Commit: Migrate to controller-runtime v0.23+ Event Recorder API (#45
-  - Commit: Add replicas default value in sandbox crd (#456)
-  - Commit: change sort to slice (#503)
-
 ### shrutiyam-glitch/agent-sandbox-trial（6 次活动）
 
 - **Commit**: 6 次
@@ -201,6 +192,12 @@ prometheus                     █                    3%
   - PR #8494: feat: Add AWS external_id support in sigv4 configuration for
   - Commit: Go 1.25 now natively handles container CPU quotas. (#8495)
 
+### kubernetes-sigs/controller-tools（1 次活动）
+
+- **PR**: 1 个
+- **主要工作**:
+  - PR #1376: 🐛Fix "literal not terminated" error for markers with unpaire
+
 
 ---
 
@@ -209,11 +206,12 @@ prometheus                     █                    3%
 | 仓库 | Commit数 | 最新提交 | 主要变更 |
 |------|---------|---------|---------|
 | dongjiang1989/opensearch-api | 7 | 2026-04-12 | update opensearch api server; update deployments opensearch-api; update ci lint |
-| e7t1s2n9yo/kubernetes-sigs__agent-sandbox.82d410ef | 6 | 2026-04-09 | Add examples in website (#548); add permission for events.k8s.io in sandbox_contro; Migrate to controller-runtime v0.23+ Event Recorde |
 | kubernetes-sigs/agent-sandbox | 6 | 2026-04-09 | Add examples in website (#548); add permission for events.k8s.io in sandbox_contro; Migrate to controller-runtime v0.23+ Event Recorde |
 | shrutiyam-glitch/agent-sandbox-trial | 6 | 2026-04-09 | Add examples in website (#548); add permission for events.k8s.io in sandbox_contro; Migrate to controller-runtime v0.23+ Event Recorde |
+| kaicontext-lab/replay-prometheus-operator-0y1j6b | 1 | 2026-04-09 | Go 1.25 now natively handles container CPU quotas. |
 | dongjiang1989/api-server | 1 | 2026-04-03 | Merge pull request #34 from dongjiang1989/dependab |
 | prometheus-operator/prometheus-operator | 1 | 2026-04-09 | Go 1.25 now natively handles container CPU quotas. |
+| kaicontext-lab/replay-prometheus-operator-dwi1in | 1 | 2026-04-09 | Go 1.25 now natively handles container CPU quotas. |
 
 ---
 
@@ -234,4 +232,4 @@ prometheus                     █                    3%
 
 ---
 
-*报告生成时间：2026-12-07 | 数据来源：GitHub Search API, Events API*
+*报告生成时间：2026-12-14 | 数据来源：GitHub Search API, Events API*

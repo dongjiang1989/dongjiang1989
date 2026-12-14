@@ -5,7 +5,7 @@
 > **身份**：Baidu && Alibaba && DiDi && Huawei | Beijing
 > **简介**：I like share！
 @prometheus & @agentgateway & @kubernetes-sigs team member. @ai-dynamo contributor
-> **公开仓库数**：270 | **Followers**：107 | **Following**：43
+> **公开仓库数**：270 | **Followers**：108 | **Following**：33
 
 ---
 
@@ -15,28 +15,29 @@
 
 | 维度 | 数值 |
 |------|------|
-| 涉及组织数 | **3** 个 |
-| 涉及仓库数 | **3** 个 |
+| 涉及组织数 | **4** 个 |
+| 涉及仓库数 | **5** 个 |
 | Pull Request 数 | **2** 个（已合并 1，开放 1） |
 | Issue 数 | **0** 个 |
-| Commit 数 | **1** 次 |
-| 总活动量 | **3** |
+| Commit 数 | **3** 次 |
+| 总活动量 | **5** |
 
 ### 🎯 工作重心分布
 
 ```
-kubernetes-sigs                ██████               33%
-dongjiang1989                  ██████               33%
-prometheus-operator            ██████               33%
+kaicontext-lab                 ████████             40%
+kubernetes-sigs                ████                 20%
+dongjiang1989                  ████                 20%
+prometheus-operator            ████                 20%
 ```
 
 ### 💡 核心总结
 
-1. **kubernetes-sigs** 是最大贡献方向（33%），涉及 1 个仓库，共 1 次活动。
+1. **kaicontext-lab** 是最大贡献方向（40%），涉及 2 个仓库，共 2 次活动。
 2. 共 **1** 个 PR 已合并，覆盖 1 个仓库。
 3. **1** 个 PR 仍在开放/Review 中。
-4. 活跃高峰出现在 **2026-02-28**（2 次活动），展现了高强度的工作节奏。
-5. 在 1 个仓库提交了 **1** 次代码。
+4. 活跃高峰出现在 **2026-02-25**（3 次活动），展现了高强度的工作节奏。
+5. 在 3 个仓库提交了 **3** 次代码。
 
 ### 📊 与上一个双周对比
 
@@ -44,14 +45,14 @@ prometheus-operator            ██████               33%
 
 | 指标 | 上双周 | 本双周 | 变化 | 趋势 |
 |------|--------|--------|------|------|
-| **总活动量** | 22 | **3** | -86% | 📉 -19 |
+| **总活动量** | 22 | **5** | -77% | 📉 -17 |
 | Pull Request | 8 | 2 | -75% | 📉 -6 |
 | Issue | 1 | 0 | -100% | 📉 -1 |
-| Commit | 13 | 1 | -92% | 📉 -12 |
+| Commit | 13 | 3 | -77% | 📉 -10 |
 
-- 🆕 **新增活跃仓库**：`dongjiang1989/kueue`
+- 🆕 **新增活跃仓库**：`dongjiang1989/kueue`, `kaicontext-lab/replay-prometheus-operator-0y1j6b`, `kaicontext-lab/replay-prometheus-operator-dwi1in`
 - ❌ **不再活跃的仓库**：`Project-HAMi/community`, `dongjiang1989/myclawbot`, `jacobsee/usr-kubernetes-sigs-controller-tools`, `kubernetes-sigs/controller-runtime`, `kubernetes-sigs/controller-tools`, `kubernetes-sigs/external-dns`
-- ✅ **工作重心稳定**：继续聚焦 **kubernetes-sigs**
+- 🔄 **工作重心转移**：从 **kubernetes-sigs** 转向 **kaicontext-lab**
 
 ---
 
@@ -59,10 +60,10 @@ prometheus-operator            ██████               33%
 
 | 指标 | 数量 | 说明 |
 |------|------|------|
-| 📊 **总活动** | **3** | PR + Issue + Commit |
+| 📊 **总活动** | **5** | PR + Issue + Commit |
 | 📝 **Pull Request** | 2 | 已合并 1，开放 1 |
 | 📋 **Issue** | 0 | 创建 Issue |
-| 💻 **Commit** | 1 | 代码提交 |
+| 💻 **Commit** | 3 | 代码提交 |
 
 ---
 
@@ -79,13 +80,13 @@ prometheus-operator            ██████               33%
 | 2026-02-22（日） | 0 | ░░░░░ | — |
 | 2026-02-23（一） | 0 | ░░░░░ | — |
 | 2026-02-24（二） | 0 | ░░░░░ | — |
-| 2026-02-25（三） | 1 | █░░░░ | prometheus-operator/prometheus-operator: chore: Up |
+| 2026-02-25（三） | 3 | ███░░ | kaicontext-lab/replay-prometheus-operator-0y1j6b: ; prometheus-operator/prometheus-operator: chore: Up; kaicontext-lab/replay-prometheus-operator-dwi1in:  |
 | 2026-02-26（四） | 0 | ░░░░░ | — |
 | 2026-02-27（五） | 0 | ░░░░░ | — |
 | 2026-02-28（六） | 2 | ██░░░ | PR #9599 (kubernetes-sigs/kueue); PR #1 (dongjiang1989/kueue) |
 | 2026-03-01（日） | 0 | ░░░░░ | — |
 
-> **活跃高峰**：2026-02-28（2 次活动）为最高峰。
+> **活跃高峰**：2026-02-25（3 次活动）为最高峰。
 
 ---
 
@@ -95,9 +96,10 @@ prometheus-operator            ██████               33%
 
 | 组织 | 活动数 | 占比 | 核心仓库 | 贡献类型 |
 |------|--------|------|----------|----------|
-| **kubernetes-sigs** | 1 | 33.3% | kubernetes-sigs/kueue(1) | PR |
-| **dongjiang1989** | 1 | 33.3% | dongjiang1989/kueue(1) | PR |
-| **prometheus-operator** | 1 | 33.3% | prometheus-operator/prometheus-operator(1) | Push |
+| **kaicontext-lab** | 2 | 40.0% | kaicontext-lab/replay-prometheus-operator-0y1j6b(1), kaicontext-lab/replay-prometheus-operator-dwi1in(1) | Push |
+| kubernetes-sigs | 1 | 20.0% | kubernetes-sigs/kueue(1) | PR |
+| dongjiang1989 | 1 | 20.0% | dongjiang1989/kueue(1) | PR |
+| prometheus-operator | 1 | 20.0% | prometheus-operator/prometheus-operator(1) | Push |
 
 ### 4.2 仓库详细 Top 10
 
@@ -105,7 +107,9 @@ prometheus-operator            ██████               33%
 |------|------|--------|------|---------|---------|----------|
 | 1 | **kubernetes-sigs/kueue** | 1 | 1 | 0 | 0 | PR #9599: Migrate to controller-runtime v0.23+ Eve |
 | 2 | **dongjiang1989/kueue** | 1 | 1 | 0 | 0 | PR #1: Migrate to controller-runtime v0.23+ Event  |
-| 3 | **prometheus-operator/prometheus-operator** | 1 | 0 | 0 | 1 | Commit: chore: Update golangci-lint version to v2. |
+| 3 | **kaicontext-lab/replay-prometheus-operator-0y1j6b** | 1 | 0 | 0 | 1 | Commit: chore: Update golangci-lint version to v2. |
+| 4 | **prometheus-operator/prometheus-operator** | 1 | 0 | 0 | 1 | Commit: chore: Update golangci-lint version to v2. |
+| 5 | **kaicontext-lab/replay-prometheus-operator-dwi1in** | 1 | 0 | 0 | 1 | Commit: chore: Update golangci-lint version to v2. |
 
 ---
 
@@ -145,7 +149,19 @@ prometheus-operator            ██████               33%
 - **主要工作**:
   - PR #1: Migrate to controller-runtime v0.23+ Event Recorder API
 
+### kaicontext-lab/replay-prometheus-operator-0y1j6b（1 次活动）
+
+- **Commit**: 1 次
+- **主要工作**:
+  - Commit: chore: Update golangci-lint version to v2.9.0 (#8366)
+
 ### prometheus-operator/prometheus-operator（1 次活动）
+
+- **Commit**: 1 次
+- **主要工作**:
+  - Commit: chore: Update golangci-lint version to v2.9.0 (#8366)
+
+### kaicontext-lab/replay-prometheus-operator-dwi1in（1 次活动）
 
 - **Commit**: 1 次
 - **主要工作**:
@@ -158,7 +174,9 @@ prometheus-operator            ██████               33%
 
 | 仓库 | Commit数 | 最新提交 | 主要变更 |
 |------|---------|---------|---------|
+| kaicontext-lab/replay-prometheus-operator-0y1j6b | 1 | 2026-02-25 | chore: Update golangci-lint version to v2.9.0 (#83 |
 | prometheus-operator/prometheus-operator | 1 | 2026-02-25 | chore: Update golangci-lint version to v2.9.0 (#83 |
+| kaicontext-lab/replay-prometheus-operator-dwi1in | 1 | 2026-02-25 | chore: Update golangci-lint version to v2.9.0 (#83 |
 
 ---
 
@@ -174,4 +192,4 @@ prometheus-operator            ██████               33%
 
 ---
 
-*报告生成时间：2026-12-07 | 数据来源：GitHub Search API, Events API*
+*报告生成时间：2026-12-14 | 数据来源：GitHub Search API, Events API*

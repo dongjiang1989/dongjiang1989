@@ -5,7 +5,7 @@
 > **身份**：Baidu && Alibaba && DiDi && Huawei | Beijing
 > **简介**：I like share！
 @prometheus & @agentgateway & @kubernetes-sigs team member. @ai-dynamo contributor
-> **公开仓库数**：270 | **Followers**：107 | **Following**：43
+> **公开仓库数**：270 | **Followers**：108 | **Following**：33
 
 ---
 
@@ -15,33 +15,34 @@
 
 | 维度 | 数值 |
 |------|------|
-| 涉及组织数 | **8** 个 |
-| 涉及仓库数 | **15** 个 |
+| 涉及组织数 | **9** 个 |
+| 涉及仓库数 | **17** 个 |
 | Pull Request 数 | **15** 个（已合并 15，开放 0） |
 | Issue 数 | **1** 个 |
-| Commit 数 | **23** 次 |
-| 总活动量 | **39** |
+| Commit 数 | **29** 次 |
+| 总活动量 | **45** |
 
 ### 🎯 工作重心分布
 
 ```
-kubeservice-stack              ███████              38%
-kubernetes-sigs                █████                28%
-prometheus-operator            ████                 21%
-iflytek                        █                    3%
-kumorion                       █                    3%
-jacobsee                       █                    3%
-dongjiang1989                  █                    3%
-anil7000                       █                    3%
+kubeservice-stack              ██████               33%
+kubernetes-sigs                ████                 24%
+prometheus-operator            ███                  18%
+kaicontext-lab                 ██                   13%
+iflytek                        █                    2%
+kumorion                       █                    2%
+jacobsee                       █                    2%
+dongjiang1989                  █                    2%
+anil7000                       █                    2%
 ```
 
 ### 💡 核心总结
 
-1. **kubeservice-stack** 是最大贡献方向（38%），涉及 4 个仓库，共 15 次活动。
+1. **kubeservice-stack** 是最大贡献方向（33%），涉及 4 个仓库，共 15 次活动。
 2. 共 **15** 个 PR 已合并，覆盖 9 个仓库。
 3. 活跃高峰出现在 **2025-12-15**（12 次活动），展现了高强度的工作节奏。
 4. 创建了 **1** 个 Issue，涉及项目规划、Bug 追踪和社区互动。
-5. 在 13 个仓库提交了 **23** 次代码。
+5. 在 15 个仓库提交了 **29** 次代码。
 
 ### 📊 与上一个双周对比
 
@@ -49,13 +50,13 @@ anil7000                       █                    3%
 
 | 指标 | 上双周 | 本双周 | 变化 | 趋势 |
 |------|--------|--------|------|------|
-| **总活动量** | 46 | **39** | -15% | 📉 -7 |
+| **总活动量** | 54 | **45** | -17% | 📉 -9 |
 | Pull Request | 7 | 15 | +114% | 📈 +8 |
 | Issue | 5 | 1 | -80% | 📉 -4 |
-| Commit | 34 | 23 | -32% | 📉 -11 |
+| Commit | 42 | 29 | -31% | 📉 -13 |
 
 - 🆕 **新增活跃仓库**：`anil7000/external-dns`, `dongjiang1989/zookeeper-registry`, `kubernetes-sigs/controller-runtime`, `kubernetes-sigs/external-dns`, `kubernetes-sigs/kubebuilder`, `kubernetes-sigs/kueue`, `kubeservice-stack/kubservice-charts`, `kubeservice-stack/lua-resty-zookeeper`, `kubeservice-stack/lxcfs-webhook`, `kumorion/external-dns`
-- ❌ **不再活跃的仓库**：`SINDEKARHAS/Prometheus`, `Sanjaykumar2-creator/aispm-test-33`, `apache/apisix`, `aperturerobotics/prometheus-lite`, `demogxp-mig/prometheus`, `demogxp-mig2/prometheus`, `dongjiang1989/dongjiang1989`, `elouafi-abderrahmane-2002/prometheus`, `embryo-zero/embryo-monitor`, `erauner12/kagent-detached`, `grafana/grafana`, `grafana/mimir-prometheus`, `guilhermerossoni7-commits/finding-dory-prometheus-typed-label-sorting`, `kagent-dev/kagent`, `kubernetes-sigs/metrics-server`, `kubernetes/org`, `niksingla/finding-dory-prometheus-typed-label-sorting`, `priyapaanchoco-boop/vcode-prometheus-typed-label-sorting`, `prometheus/prometheus`, `pukacho/kagent`, `rajendra-k10200/prometheus`, `rhobs/obo-prometheus`, `shawnlinator/beryl-seal`, `tmohanvamsi/kagent`
+- ❌ **不再活跃的仓库**：`SINDEKARHAS/Prometheus`, `Sanjaykumar2-creator/aispm-test-33`, `apache/apisix`, `aperturerobotics/prometheus-lite`, `demogxp-mig/prometheus`, `demogxp-mig2/prometheus`, `dongjiang1989/dongjiang1989`, `elouafi-abderrahmane-2002/prometheus`, `embryo-zero/embryo-monitor`, `erauner12/kagent-detached`, `grafana/grafana`, `grafana/mimir-prometheus`, `guilhermerossoni7-commits/finding-dory-prometheus-typed-label-sorting`, `kagent-dev/kagent`, `kaicontext-lab/replay-kagent-41a0ju`, `kaicontext-lab/replay-kagent-lo52db`, `kubernetes-sigs/metrics-server`, `kubernetes/org`, `niksingla/finding-dory-prometheus-typed-label-sorting`, `priyapaanchoco-boop/vcode-prometheus-typed-label-sorting`, `prometheus/prometheus`, `pukacho/kagent`, `rajendra-k10200/prometheus`, `rhobs/obo-prometheus`, `shawnlinator/beryl-seal`, `tmohanvamsi/kagent`, `velocityX-br/veloxity-trainings`
 - 🔄 **工作重心转移**：从 **kubernetes-sigs** 转向 **kubeservice-stack**
 
 ---
@@ -64,10 +65,10 @@ anil7000                       █                    3%
 
 | 指标 | 数量 | 说明 |
 |------|------|------|
-| 📊 **总活动** | **39** | PR + Issue + Commit |
+| 📊 **总活动** | **45** | PR + Issue + Commit |
 | 📝 **Pull Request** | 15 | 已合并 15，开放 0 |
 | 📋 **Issue** | 1 | 创建 Issue |
-| 💻 **Commit** | 23 | 代码提交 |
+| 💻 **Commit** | 29 | 代码提交 |
 
 ---
 
@@ -85,12 +86,12 @@ Signed-of; kubernetes-sigs/external-dns: fix typo (#6011)
 Si; anil7000/external-dns: fix typo (#6011)
 
 Signed-of |
-| 2025-12-12（五） | 4 | ████░ | 4 项活动（kubernetes-sigs/kueue), prometheus-operator/prometheus-operator), kubeservice-stack/kubservice-charts） |
+| **2025-12-12（五）** | **6** | ██████ | 6 项活动（kubeservice-stack/kubservice-charts, kubernetes-sigs/kueue), prometheus-operator/prometheus-operator)） |
 | 2025-12-13（六） | 0 | ░░░░░ | — |
 | 2025-12-14（日） | 0 | ░░░░░ | — |
-| **2025-12-15（一）** | **12** | ████████████ | 12 项活动（kubeservice-stack/lxcfs-webhook, jacobsee/usr-kubernetes-sigs-controller-tools, kubeservice-stack/lua-resty-zookeeper） |
-| 2025-12-16（二） | 3 | ███░░ | PR #8182 (prometheus-operator/prometheus-operator); PR #8181 (prometheus-operator/prometheus-operator); prometheus-operator/prometheus-operator: update ki |
-| **2025-12-17（三）** | **5** | █████ | 5 项活动（dongjiang1989/zookeeper-registry, prometheus-operator/prometheus-operator), kubeservice-stack/lua-resty-zookeeper） |
+| **2025-12-15（一）** | **12** | ████████████ | 12 项活动（jacobsee/usr-kubernetes-sigs-controller-tools, kubernetes-sigs/controller-tools), kubernetes-sigs/controller-runtime)） |
+| **2025-12-16（二）** | **5** | █████ | 5 项活动（kaicontext-lab/replay-prometheus-operator-0y1j6b, prometheus-operator/prometheus-operator), prometheus-operator/prometheus-operator） |
+| **2025-12-17（三）** | **7** | ███████ | 7 项活动（prometheus-operator/prometheus-operator), dongjiang1989/zookeeper-registry, kaicontext-lab/replay-prometheus-operator-dwi1in） |
 | 2025-12-18（四） | 1 | █░░░░ | PR #8192 (prometheus-operator/prometheus-operator) |
 | 2025-12-19（五） | 3 | ███░░ | PR #1 (kubeservice-stack/lua-resty-zookeeper); kubeservice-stack/lua-resty-zookeeper: Merge pull ; kubeservice-stack/lua-resty-zookeeper: add lua lin |
 | 2025-12-20（六） | 0 | ░░░░░ | — |
@@ -106,14 +107,15 @@ Signed-of |
 
 | 组织 | 活动数 | 占比 | 核心仓库 | 贡献类型 |
 |------|--------|------|----------|----------|
-| **kubeservice-stack** | 15 | 38.5% | kubeservice-stack/lua-resty-zookeeper(8), kubeservice-stack/lxcfs-webhook(4), kubeservice-stack/echo(2) | PR, Push |
-| **kubernetes-sigs** | 11 | 28.2% | kubernetes-sigs/kubebuilder(4), kubernetes-sigs/controller-tools(2), kubernetes-sigs/controller-runtime(2) | PR, Push |
-| **prometheus-operator** | 8 | 20.5% | prometheus-operator/prometheus-operator(8) | PR, Push |
-| iflytek | 1 | 2.6% | iflytek/astron-agent(1) | Issue |
-| kumorion | 1 | 2.6% | kumorion/external-dns(1) | Push |
-| jacobsee | 1 | 2.6% | jacobsee/usr-kubernetes-sigs-controller-tools(1) | Push |
-| dongjiang1989 | 1 | 2.6% | dongjiang1989/zookeeper-registry(1) | Push |
-| anil7000 | 1 | 2.6% | anil7000/external-dns(1) | Push |
+| **kubeservice-stack** | 15 | 33.3% | kubeservice-stack/lua-resty-zookeeper(8), kubeservice-stack/lxcfs-webhook(4), kubeservice-stack/echo(2) | PR, Push |
+| **kubernetes-sigs** | 11 | 24.4% | kubernetes-sigs/kubebuilder(4), kubernetes-sigs/controller-tools(2), kubernetes-sigs/controller-runtime(2) | PR, Push |
+| prometheus-operator | 8 | 17.8% | prometheus-operator/prometheus-operator(8) | PR, Push |
+| kaicontext-lab | 6 | 13.3% | kaicontext-lab/replay-prometheus-operator-0y1j6b(3), kaicontext-lab/replay-prometheus-operator-dwi1in(3) | Push |
+| iflytek | 1 | 2.2% | iflytek/astron-agent(1) | Issue |
+| kumorion | 1 | 2.2% | kumorion/external-dns(1) | Push |
+| jacobsee | 1 | 2.2% | jacobsee/usr-kubernetes-sigs-controller-tools(1) | Push |
+| dongjiang1989 | 1 | 2.2% | dongjiang1989/zookeeper-registry(1) | Push |
+| anil7000 | 1 | 2.2% | anil7000/external-dns(1) | Push |
 
 ### 4.2 仓库详细 Top 10
 
@@ -123,12 +125,12 @@ Signed-of |
 | 2 | **prometheus-operator/prometheus-operator** | 8 | 5 | 0 | 3 | PR #8192: chore: Refactor tracingConfig for alertm; PR #8186: chore: Update prometheus version to v3.8; PR #8182: chore: Update kindest node to v1.34.2 |
 | 3 | **kubeservice-stack/lxcfs-webhook** | 4 | 2 | 0 | 2 | PR #57: fix typo; PR #56: Chore: change k8s.io/kubernetes/pkg/apis/c; Commit: fix typo (#57) |
 | 4 | **kubernetes-sigs/kubebuilder** | 4 | 2 | 0 | 2 | PR #5265: 🌱  Change `sort` to `slices` package; PR #5258: ✨ (go/v4): Upgrade golangci-lint to v2.7; Commit: change sort to slices |
-| 5 | **kubernetes-sigs/controller-tools** | 2 | 1 | 0 | 1 | PR #1317: ✨Release envtest v1.35.0; Commit: add envtest version |
-| 6 | **kubernetes-sigs/controller-runtime** | 2 | 1 | 0 | 1 | PR #3399: 🌱Chore: Update golangci-lint version to ; Commit: update golangci-lint version |
-| 7 | **kubernetes-sigs/external-dns** | 2 | 1 | 0 | 1 | PR #6011: test: fix typos in code & comment; Commit: fix typo (#6011) |
-| 8 | **kubeservice-stack/echo** | 2 | 1 | 0 | 1 | PR #96: Bump add addlicense check in Makefile; Commit: Bump add addlicense check in Makefile (#96 |
-| 9 | **kubernetes-sigs/kueue** | 1 | 1 | 0 | 0 | PR #8210: feat(env): auto set GOMAXPROCS by go.ube |
-| 10 | **iflytek/astron-agent** | 1 | 0 | 1 | 0 | Issue #709: [FEATURE] Support A2A(agent2agent) Pro |
+| 5 | **kaicontext-lab/replay-prometheus-operator-0y1j6b** | 3 | 0 | 0 | 3 | Commit: update prometheus version; Commit: update kindest node; Commit: Update golangci-lint version and fix warni |
+| 6 | **kaicontext-lab/replay-prometheus-operator-dwi1in** | 3 | 0 | 0 | 3 | Commit: update prometheus version; Commit: update kindest node; Commit: Update golangci-lint version and fix warni |
+| 7 | **kubernetes-sigs/controller-tools** | 2 | 1 | 0 | 1 | PR #1317: ✨Release envtest v1.35.0; Commit: add envtest version |
+| 8 | **kubernetes-sigs/controller-runtime** | 2 | 1 | 0 | 1 | PR #3399: 🌱Chore: Update golangci-lint version to ; Commit: update golangci-lint version |
+| 9 | **kubernetes-sigs/external-dns** | 2 | 1 | 0 | 1 | PR #6011: test: fix typos in code & comment; Commit: fix typo (#6011) |
+| 10 | **kubeservice-stack/echo** | 2 | 1 | 0 | 1 | PR #96: Bump add addlicense check in Makefile; Commit: Bump add addlicense check in Makefile (#96 |
 
 ---
 
@@ -212,13 +214,13 @@ Signed-of |
   - Commit: change sort to slices
   - Commit: ✨ (go/v4): Upgrade golangci-lint to v2.7.2 and add modernize
 
-### kubernetes-sigs/controller-tools（2 次活动）
+### kaicontext-lab/replay-prometheus-operator-0y1j6b（3 次活动）
 
-- **PR**: 1 个
-- **Commit**: 1 次
+- **Commit**: 3 次
 - **主要工作**:
-  - PR #1317: ✨Release envtest v1.35.0
-  - Commit: add envtest version
+  - Commit: update prometheus version
+  - Commit: update kindest node
+  - Commit: Update golangci-lint version and fix warning
 
 
 ---
@@ -228,7 +230,9 @@ Signed-of |
 | 仓库 | Commit数 | 最新提交 | 主要变更 |
 |------|---------|---------|---------|
 | kubeservice-stack/lua-resty-zookeeper | 7 | 2025-12-19 | Merge pull request #1 from kubeservice-stack/add-m; add lua lint; fix unused variable |
+| kaicontext-lab/replay-prometheus-operator-0y1j6b | 3 | 2025-12-17 | update prometheus version; update kindest node; Update golangci-lint version and fix warning |
 | prometheus-operator/prometheus-operator | 3 | 2025-12-17 | update prometheus version; update kindest node; Update golangci-lint version and fix warning |
+| kaicontext-lab/replay-prometheus-operator-dwi1in | 3 | 2025-12-17 | update prometheus version; update kindest node; Update golangci-lint version and fix warning |
 | kubeservice-stack/lxcfs-webhook | 2 | 2025-12-15 | fix typo (#57); change k8s.io/kubernetes/pkg/apis/core/v1 to k8s.i |
 | kubernetes-sigs/kubebuilder | 2 | 2025-12-10 | change sort to slices; ✨ (go/v4): Upgrade golangci-lint to v2.7.2 and add |
 | kubernetes-sigs/controller-tools | 1 | 2025-12-15 | add envtest version |
@@ -259,4 +263,4 @@ Signed-of |
 
 ---
 
-*报告生成时间：2026-12-07 | 数据来源：GitHub Search API, Events API*
+*报告生成时间：2026-12-14 | 数据来源：GitHub Search API, Events API*

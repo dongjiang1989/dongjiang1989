@@ -5,7 +5,7 @@
 > **身份**：Baidu && Alibaba && DiDi && Huawei | Beijing
 > **简介**：I like share！
 @prometheus & @agentgateway & @kubernetes-sigs team member. @ai-dynamo contributor
-> **公开仓库数**：270 | **Followers**：107 | **Following**：43
+> **公开仓库数**：270 | **Followers**：108 | **Following**：33
 
 ---
 
@@ -20,7 +20,6 @@
 | Pull Request 数 | **18** 个（已合并 15，开放 3） |
 | Issue 数 | **2** 个 |
 | Commit 数 | **49** 次 |
-| 活动事件数 | **292** 次 |
 | 总活动量 | **69** |
 
 ### 🎯 工作重心分布
@@ -71,16 +70,6 @@ dongjiang1989                  █                    1%
 | 📝 **Pull Request** | 18 | 已合并 15，开放 3 |
 | 📋 **Issue** | 2 | 创建 Issue |
 | 💻 **Commit** | 49 | 代码提交 |
-| 👀 **PullRequestReviewEvent** | 76 | PR Review |
-| 📝 **PushEvent** | 61 | 代码推送 |
-| 💭 **PullRequestReviewCommentEvent** | 53 | PR Review 评论 |
-| 💬 **IssueCommentEvent** | 45 | Issue 评论 |
-| 🔀 **PullRequestEvent** | 25 | PR 操作 |
-| 🌿 **CreateEvent** | 10 | 创建分支/标签 |
-| 🗑️ **DeleteEvent** | 10 | 删除分支 |
-| 📋 **IssuesEvent** | 8 | Issue 操作 |
-| 🌐 **PublicEvent** | 2 | 仓库公开 |
-| ⭐ **WatchEvent** | 2 | Star 收藏 |
 
 ---
 
@@ -91,17 +80,17 @@ dongjiang1989                  █                    1%
 | 2026-11-23（一） | 2 | ██░░░ | PR #5762 (prometheus/alertmanager); PR #2383 (kubernetes-sigs/agent-sandbox) |
 | 2026-11-24（二） | 3 | ███░░ | PR #19465 (ai-dynamo/dynamo); PR #2398 (kubernetes-sigs/agent-sandbox); kubernetes-sigs/agent-sandbox: feat(examples): add |
 | 2026-11-25（三） | 2 | ██░░░ | goodfire-ai/dynamo-goodfire: feat(operator): bump ; ai-dynamo/dynamo: feat(operator): bump controller- |
-| 2026-11-26（四） | 4 | ████░ | 4 项活动（e2bgateway/e2bgateway), e2bgateway/e2bgateway） |
-| 2026-11-27（五） | 4 | ████░ | 4 项活动（e2bgateway/e2bgateway), e2bgateway/e2bgateway, prometheus/alertmanager） |
+| 2026-11-26（四） | 4 | ████░ | 4 项活动（e2bgateway/e2bgateway, e2bgateway/e2bgateway)） |
+| 2026-11-27（五） | 4 | ████░ | 4 项活动（e2bgateway/e2bgateway, e2bgateway/e2bgateway), prometheus/alertmanager） |
 | 2026-11-28（六） | 0 | ░░░░░ | — |
 | 2026-11-29（日） | 0 | ░░░░░ | — |
-| 2026-11-30（一） | 4 | ████░ | 4 项活动（prometheus-operator/prometheus-operator), e2bgateway/e2bgateway, agentgateway/agentgateway)） |
-| **2026-12-01（二）** | **11** | ███████████ | 11 项活动（dongjiang1989/dongjiang1989, ai-dynamo/dynamo, kubernetes-sigs/agent-sandbox)） |
-| **2026-12-02（三）** | **14** | ██████████████ | 14 项活动（e2bgateway/agent-operator), iflytek/Kernel_OpenSource, e2bgateway/agent-operator） |
-| **2026-12-03（四）** | **15** | ███████████████ | 15 项活动（e2bgateway/agent-operator), e2bgateway/agent-operator） |
-| 2026-12-04（五） | 4 | ████░ | 4 项活动（prometheus-operator/prometheus-operator), agentgateway/agentgateway), prometheus-operator/prometheus-operator） |
+| 2026-11-30（一） | 4 | ████░ | 4 项活动（agentgateway/agentgateway), e2bgateway/e2bgateway, prometheus-operator/prometheus-operator)） |
+| **2026-12-01（二）** | **11** | ███████████ | 11 项活动（kubernetes-sigs/agent-sandbox), e2bgateway/e2bgateway, kubernetes-sigs/agent-sandbox） |
+| **2026-12-02（三）** | **14** | ██████████████ | 14 项活动（e2bgateway/agent-operator, iflytek/Kernel_OpenSource, e2bgateway/agent-operator)） |
+| **2026-12-03（四）** | **15** | ███████████████ | 15 项活动（e2bgateway/agent-operator, e2bgateway/agent-operator)） |
+| 2026-12-04（五） | 4 | ████░ | 4 项活动（agentgateway/agentgateway), prometheus-operator/prometheus-operator), prometheus-operator/prometheus-operator） |
 | 2026-12-05（六） | 2 | ██░░░ | agentgateway/agentgateway: fix(mcp): keep upstream; agentgateway/agentgateway: feat(guardrails): per-c |
-| 2026-12-06（日） | 4 | ████░ | 4 项活动（e2bgateway/agent-operator), e2bgateway/agent-operator） |
+| 2026-12-06（日） | 4 | ████░ | 4 项活动（e2bgateway/agent-operator, e2bgateway/agent-operator)） |
 
 > **活跃高峰**：2026-12-03（15 次活动）为最高峰。
 
@@ -176,7 +165,7 @@ dongjiang1989                  █                    1%
 
 | # | 仓库 | Issue | 标题 | 状态 |
 |---|------|-------|------|------|
-| 1 | e2bgateway/e2bgateway | [#145](https://github.com/e2bgateway/e2bgateway/issues/145) | Add e2bgateway more metrics | 🟢 开放 |
+| 1 | e2bgateway/e2bgateway | [#145](https://github.com/e2bgateway/e2bgateway/issues/145) | Add e2bgateway more metrics | ✅ 已关闭 |
 | 2 | kubernetes-sigs/agent-sandbox | [#2466](https://github.com/kubernetes-sigs/agent-sandbox/issues/2466) | Expose warm pool expectations gate state as metrics | 🟢 开放 |
 
 ---
@@ -245,8 +234,8 @@ dongjiang1989                  █                    1%
 
 | 仓库 | Commit数 | 最新提交 | 主要变更 |
 |------|---------|---------|---------|
-| e2bgateway/agent-operator | 32 | 2026-12-01 | feat: agent-operator — Kubernetes managed agent pl; docs: add compressed architecture diagram (2.9MB -; docs: add Apache-2.0 LICENSE (Copyright 2026 e2bga |
-| e2bgateway/e2bgateway | 5 | 2026-11-27 | feat(release): multi-arch hardening, SBOM, cosign ; Update README.md; chore(lint): bump golangci-lint to v2.15.0 (#134) |
+| e2bgateway/agent-operator | 32 | 2026-12-03 | ci: prom-op-style workflow suite + agent working c; docs: open-source README refresh + compressed plat; Update README.md |
+| e2bgateway/e2bgateway | 5 | 2026-11-30 | feat(cache): tiered L1 memory + L2 Redis cache wit; feat(release): multi-arch hardening, SBOM, cosign ; Update README.md |
 | agentgateway/agentgateway | 2 | 2026-12-05 | fix(mcp): keep upstream transport failures retryab; feat(guardrails): per-category severity thresholds |
 | kubernetes-sigs/agent-sandbox | 2 | 2026-11-24 | feat(examples): add openai-managed-agents bridge f; feat(ts-sdk): record discovery, suspend, and resum |
 | ai-dynamo/dynamo | 2 | 2026-11-25 | feat(operator): bump controller-runtime to v0.25.2; fix(operator): reject compilationCache without mou |
@@ -275,4 +264,4 @@ dongjiang1989                  █                    1%
 
 ---
 
-*报告生成时间：2026-12-07 | 数据来源：GitHub Search API, Events API*
+*报告生成时间：2026-12-14 | 数据来源：GitHub Search API, Events API*

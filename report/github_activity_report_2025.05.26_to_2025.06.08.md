@@ -5,7 +5,7 @@
 > **身份**：Baidu && Alibaba && DiDi && Huawei | Beijing
 > **简介**：I like share！
 @prometheus & @agentgateway & @kubernetes-sigs team member. @ai-dynamo contributor
-> **公开仓库数**：270 | **Followers**：107 | **Following**：43
+> **公开仓库数**：270 | **Followers**：108 | **Following**：33
 
 ---
 
@@ -15,30 +15,31 @@
 
 | 维度 | 数值 |
 |------|------|
-| 涉及组织数 | **5** 个 |
-| 涉及仓库数 | **5** 个 |
+| 涉及组织数 | **6** 个 |
+| 涉及仓库数 | **7** 个 |
 | Pull Request 数 | **3** 个（已合并 2，开放 1） |
 | Issue 数 | **0** 个 |
-| Commit 数 | **5** 次 |
-| 总活动量 | **8** |
+| Commit 数 | **11** 次 |
+| 总活动量 | **14** |
 
 ### 🎯 工作重心分布
 
 ```
-prometheus-operator            ██████████           50%
-thanos-io                      ██                   12%
-karmada-io                     ██                   12%
-oliver006                      ██                   12%
-vpuhoff                        ██                   12%
+kaicontext-lab                 ████████             43%
+prometheus-operator            █████                29%
+thanos-io                      █                    7%
+karmada-io                     █                    7%
+oliver006                      █                    7%
+vpuhoff                        █                    7%
 ```
 
 ### 💡 核心总结
 
-1. **prometheus-operator** 是最大贡献方向（50%），涉及 1 个仓库，共 4 次活动。
+1. **kaicontext-lab** 是最大贡献方向（43%），涉及 2 个仓库，共 6 次活动。
 2. 共 **2** 个 PR 已合并，覆盖 2 个仓库。
 3. **1** 个 PR 仍在开放/Review 中。
-4. 活跃高峰出现在 **2025-06-07**（6 次活动），展现了高强度的工作节奏。
-5. 在 3 个仓库提交了 **5** 次代码。
+4. 活跃高峰出现在 **2025-06-07**（12 次活动），展现了高强度的工作节奏。
+5. 在 5 个仓库提交了 **11** 次代码。
 
 ### 📊 与上一个双周对比
 
@@ -46,14 +47,14 @@ vpuhoff                        ██                   12%
 
 | 指标 | 上双周 | 本双周 | 变化 | 趋势 |
 |------|--------|--------|------|------|
-| **总活动量** | 61 | **8** | -87% | 📉 -53 |
+| **总活动量** | 75 | **14** | -81% | 📉 -61 |
 | Pull Request | 14 | 3 | -79% | 📉 -11 |
 | Issue | 1 | 0 | -100% | 📉 -1 |
-| Commit | 46 | 5 | -89% | 📉 -41 |
+| Commit | 60 | 11 | -82% | 📉 -49 |
 
 - 🆕 **新增活跃仓库**：`karmada-io/karmada`, `oliver006/redis_exporter`, `vpuhoff/redis-exporter`
-- ❌ **不再活跃的仓库**：`0xkato/prometheus-fork`, `ChristianTryti/thanos-fork-of-fork`, `SINDEKARHAS/Prometheus`, `Sanjaykumar2-creator/aispm-test-33`, `Scaling-Smart/prometheus-helm-charts`, `aimultiple-benchmark/prometheus-bench-cp-2`, `aimultiple-benchmark/prometheus-bench-cr-2`, `aimultiple-benchmark/prometheus-bench-cur-2`, `aimultiple-benchmark/prometheus-bench-gre-2`, `aperturerobotics/prometheus-lite`, `cnloxiaoteng-ship-it/helm-charts`, `demogxp-mig/prometheus`, `demogxp-mig2/prometheus`, `dongjiang1989/dongjiang1989`, `elouafi-abderrahmane-2002/prometheus`, `embryo-zero/embryo-monitor`, `grafana/mimir-prometheus`, `guilhermerossoni7-commits/finding-dory-prometheus-typed-label-sorting`, `idadmin007/prometheus`, `jacobsee/usr-kubernetes-sigs-controller-tools`, `kubernetes-sigs/controller-tools`, `kubeservice-stack/echo`, `mayhemheroes/prometheus`, `mlops143681/prometheus`, `niksingla/finding-dory-prometheus-typed-label-sorting`, `priyapaanchoco-boop/vcode-prometheus-typed-label-sorting`, `prometheus-community/helm-charts`, `prometheus/prometheus`, `psharma0905/Prometheus-and-Grafana-helm-charts`, `pvlltvk/proxeus-prometheus`, `rajendra-k10200/prometheus`, `rhobs/obo-prometheus`, `sg-scale/prometheus--v3.8.1`, `shawnlinator/beryl-seal`, `volcano-sh/community`, `wangw111/thanos`, `yunshenliu92/prometheus`
-- ✅ **工作重心稳定**：继续聚焦 **prometheus-operator**
+- ❌ **不再活跃的仓库**：`0xkato/prometheus-fork`, `ChristianTryti/thanos-fork-of-fork`, `SINDEKARHAS/Prometheus`, `Sanjaykumar2-creator/aispm-test-33`, `Scaling-Smart/prometheus-helm-charts`, `aimultiple-benchmark/prometheus-bench-cp-2`, `aimultiple-benchmark/prometheus-bench-cr-2`, `aimultiple-benchmark/prometheus-bench-cur-2`, `aimultiple-benchmark/prometheus-bench-gre-2`, `aperturerobotics/prometheus-lite`, `cnloxiaoteng-ship-it/helm-charts`, `demogxp-mig/prometheus`, `demogxp-mig2/prometheus`, `dongjiang1989/dongjiang1989`, `elouafi-abderrahmane-2002/prometheus`, `embryo-zero/embryo-monitor`, `grafana/mimir-prometheus`, `guilhermerossoni7-commits/finding-dory-prometheus-typed-label-sorting`, `idadmin007/prometheus`, `jacobsee/usr-kubernetes-sigs-controller-tools`, `kaicontext-lab/replay-thanos-8g52qy`, `kaicontext-lab/replay-thanos-xu7rur`, `kubernetes-sigs/controller-tools`, `kubeservice-stack/echo`, `mayhemheroes/prometheus`, `mlops143681/prometheus`, `niksingla/finding-dory-prometheus-typed-label-sorting`, `priyapaanchoco-boop/vcode-prometheus-typed-label-sorting`, `prometheus-community/helm-charts`, `prometheus/prometheus`, `psharma0905/Prometheus-and-Grafana-helm-charts`, `pvlltvk/proxeus-prometheus`, `rajendra-k10200/prometheus`, `rhobs/obo-prometheus`, `sg-scale/prometheus--v3.8.1`, `shawnlinator/beryl-seal`, `volcano-sh/community`, `wangw111/thanos`, `yunshenliu92/prometheus`
+- ✅ **工作重心稳定**：继续聚焦 **kaicontext-lab**
 
 ---
 
@@ -61,10 +62,10 @@ vpuhoff                        ██                   12%
 
 | 指标 | 数量 | 说明 |
 |------|------|------|
-| 📊 **总活动** | **8** | PR + Issue + Commit |
+| 📊 **总活动** | **14** | PR + Issue + Commit |
 | 📝 **Pull Request** | 3 | 已合并 2，开放 1 |
 | 📋 **Issue** | 0 | 创建 Issue |
-| 💻 **Commit** | 5 | 代码提交 |
+| 💻 **Commit** | 11 | 代码提交 |
 
 ---
 
@@ -84,10 +85,10 @@ vpuhoff                        ██                   12%
 | 2025-06-04（三） | 0 | ░░░░░ | — |
 | 2025-06-05（四） | 0 | ░░░░░ | — |
 | 2025-06-06（五） | 0 | ░░░░░ | — |
-| **2025-06-07（六）** | **6** | ██████ | 6 项活动（oliver006/redis_exporter, prometheus-operator/prometheus-operator), vpuhoff/redis-exporter） |
+| **2025-06-07（六）** | **12** | ████████████ | 12 项活动（oliver006/redis_exporter, prometheus-operator/prometheus-operator), kaicontext-lab/replay-prometheus-operator-dwi1in） |
 | 2025-06-08（日） | 0 | ░░░░░ | — |
 
-> **活跃高峰**：2025-06-07（6 次活动）为最高峰。
+> **活跃高峰**：2025-06-07（12 次活动）为最高峰。
 
 ---
 
@@ -97,21 +98,24 @@ vpuhoff                        ██                   12%
 
 | 组织 | 活动数 | 占比 | 核心仓库 | 贡献类型 |
 |------|--------|------|----------|----------|
-| **prometheus-operator** | 4 | 50.0% | prometheus-operator/prometheus-operator(4) | PR, Push |
-| thanos-io | 1 | 12.5% | thanos-io/thanos(1) | PR |
-| karmada-io | 1 | 12.5% | karmada-io/karmada(1) | PR |
-| oliver006 | 1 | 12.5% | oliver006/redis_exporter(1) | Push |
-| vpuhoff | 1 | 12.5% | vpuhoff/redis-exporter(1) | Push |
+| **kaicontext-lab** | 6 | 42.9% | kaicontext-lab/replay-prometheus-operator-0y1j6b(3), kaicontext-lab/replay-prometheus-operator-dwi1in(3) | Push |
+| **prometheus-operator** | 4 | 28.6% | prometheus-operator/prometheus-operator(4) | PR, Push |
+| thanos-io | 1 | 7.1% | thanos-io/thanos(1) | PR |
+| karmada-io | 1 | 7.1% | karmada-io/karmada(1) | PR |
+| oliver006 | 1 | 7.1% | oliver006/redis_exporter(1) | Push |
+| vpuhoff | 1 | 7.1% | vpuhoff/redis-exporter(1) | Push |
 
 ### 4.2 仓库详细 Top 10
 
 | 排名 | 仓库 | 活动数 | PR数 | Issue数 | Commit数 | 关键工作 |
 |------|------|--------|------|---------|---------|----------|
 | 1 | **prometheus-operator/prometheus-operator** | 4 | 1 | 0 | 3 | PR #7592: Fix `MatchType` is empty in AM matchers; Commit: fix e2e fail; Commit: fix e2e casae |
-| 2 | **thanos-io/thanos** | 1 | 1 | 0 | 0 | PR #8283: docs: Fix deadlink |
-| 3 | **karmada-io/karmada** | 1 | 1 | 0 | 0 | PR #6406: Update controller-runtime to v0.21.0 and |
-| 4 | **oliver006/redis_exporter** | 1 | 0 | 0 | 1 | Commit: Add all go runtime metrics (#997) |
-| 5 | **vpuhoff/redis-exporter** | 1 | 0 | 0 | 1 | Commit: Add all go runtime metrics (#997) |
+| 2 | **kaicontext-lab/replay-prometheus-operator-0y1j6b** | 3 | 0 | 0 | 3 | Commit: fix e2e fail; Commit: fix e2e casae; Commit: fix MatchType is empty bug |
+| 3 | **kaicontext-lab/replay-prometheus-operator-dwi1in** | 3 | 0 | 0 | 3 | Commit: fix e2e fail; Commit: fix e2e casae; Commit: fix MatchType is empty bug |
+| 4 | **thanos-io/thanos** | 1 | 1 | 0 | 0 | PR #8283: docs: Fix deadlink |
+| 5 | **karmada-io/karmada** | 1 | 1 | 0 | 0 | PR #6406: Update controller-runtime to v0.21.0 and |
+| 6 | **oliver006/redis_exporter** | 1 | 0 | 0 | 1 | Commit: Add all go runtime metrics (#997) |
+| 7 | **vpuhoff/redis-exporter** | 1 | 0 | 0 | 1 | Commit: Add all go runtime metrics (#997) |
 
 ---
 
@@ -150,6 +154,22 @@ vpuhoff                        ██                   12%
   - Commit: fix e2e casae
   - Commit: fix MatchType is empty bug
 
+### kaicontext-lab/replay-prometheus-operator-0y1j6b（3 次活动）
+
+- **Commit**: 3 次
+- **主要工作**:
+  - Commit: fix e2e fail
+  - Commit: fix e2e casae
+  - Commit: fix MatchType is empty bug
+
+### kaicontext-lab/replay-prometheus-operator-dwi1in（3 次活动）
+
+- **Commit**: 3 次
+- **主要工作**:
+  - Commit: fix e2e fail
+  - Commit: fix e2e casae
+  - Commit: fix MatchType is empty bug
+
 ### thanos-io/thanos（1 次活动）
 
 - **PR**: 1 个
@@ -162,18 +182,6 @@ vpuhoff                        ██                   12%
 - **主要工作**:
   - PR #6406: Update controller-runtime to v0.21.0 and all Go runtime metr
 
-### oliver006/redis_exporter（1 次活动）
-
-- **Commit**: 1 次
-- **主要工作**:
-  - Commit: Add all go runtime metrics (#997)
-
-### vpuhoff/redis-exporter（1 次活动）
-
-- **Commit**: 1 次
-- **主要工作**:
-  - Commit: Add all go runtime metrics (#997)
-
 
 ---
 
@@ -181,7 +189,9 @@ vpuhoff                        ██                   12%
 
 | 仓库 | Commit数 | 最新提交 | 主要变更 |
 |------|---------|---------|---------|
+| kaicontext-lab/replay-prometheus-operator-0y1j6b | 3 | 2025-06-07 | fix e2e fail; fix e2e casae; fix MatchType is empty bug |
 | prometheus-operator/prometheus-operator | 3 | 2025-06-07 | fix e2e fail; fix e2e casae; fix MatchType is empty bug |
+| kaicontext-lab/replay-prometheus-operator-dwi1in | 3 | 2025-06-07 | fix e2e fail; fix e2e casae; fix MatchType is empty bug |
 | oliver006/redis_exporter | 1 | 2025-06-07 | Add all go runtime metrics (#997) |
 | vpuhoff/redis-exporter | 1 | 2025-06-07 | Add all go runtime metrics (#997) |
 
@@ -199,4 +209,4 @@ vpuhoff                        ██                   12%
 
 ---
 
-*报告生成时间：2026-12-07 | 数据来源：GitHub Search API, Events API*
+*报告生成时间：2026-12-14 | 数据来源：GitHub Search API, Events API*
