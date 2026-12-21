@@ -5,7 +5,7 @@
 > **身份**：Baidu && Alibaba && DiDi && Huawei | Beijing
 > **简介**：I like share！
 @prometheus & @agentgateway & @kubernetes-sigs team member. @ai-dynamo contributor
-> **公开仓库数**：270 | **Followers**：108 | **Following**：33
+> **公开仓库数**：270 | **Followers**：110 | **Following**：33
 
 ---
 
@@ -17,7 +17,7 @@
 |------|------|
 | 涉及组织数 | **12** 个 |
 | 涉及仓库数 | **23** 个 |
-| Pull Request 数 | **35** 个（已合并 33，开放 2） |
+| Pull Request 数 | **35** 个（已合并 34，开放 1） |
 | Issue 数 | **15** 个 |
 | Commit 数 | **68** 次 |
 | 总活动量 | **118** |
@@ -42,8 +42,8 @@ anil7000                       █                    1%
 ### 💡 核心总结
 
 1. **iflytek** 是最大贡献方向（64%），涉及 8 个仓库，共 76 次活动。
-2. 共 **33** 个 PR 已合并，覆盖 11 个仓库。
-3. **2** 个 PR 仍在开放/Review 中。
+2. 共 **34** 个 PR 已合并，覆盖 12 个仓库。
+3. **1** 个 PR 仍在开放/Review 中。
 4. 活跃高峰出现在 **2026-06-15**（30 次活动），展现了高强度的工作节奏。
 5. 创建了 **15** 个 Issue，涉及项目规划、Bug 追踪和社区互动。
 6. 在 17 个仓库提交了 **68** 次代码。
@@ -70,7 +70,7 @@ anil7000                       █                    1%
 | 指标 | 数量 | 说明 |
 |------|------|------|
 | 📊 **总活动** | **118** | PR + Issue + Commit |
-| 📝 **Pull Request** | 35 | 已合并 33，开放 2 |
+| 📝 **Pull Request** | 35 | 已合并 34，开放 1 |
 | 📋 **Issue** | 15 | 创建 Issue |
 | 💻 **Commit** | 68 | 代码提交 |
 
@@ -81,16 +81,16 @@ anil7000                       █                    1%
 | 日期 | 活动数 | 活跃度 | 主要工作 |
 |------|--------|--------|----------|
 | 2026-06-08（一） | 2 | ██░░░ | kaicontext-lab/replay-prometheus-operator-0y1j6b: ; prometheus-operator/prometheus-operator: validate  |
-| **2026-06-09（二）** | **10** | ██████████ | 10 项活动（prometheus-operator/prometheus-operator), dongjiang1989/opensearch-api, kubernetes-sigs/external-dns)） |
-| **2026-06-10（三）** | **10** | ██████████ | 10 项活动（dongjiang1989/opensearch-api), dongjiang1989/opensearch-api, iflytek/community） |
-| **2026-06-11（四）** | **8** | ████████ | 8 项活动（kubernetes-sigs/prow), iflytek/website） |
-| **2026-06-12（五）** | **7** | ███████ | 7 项活动（iflytek/website, iflytek/website)） |
+| **2026-06-09（二）** | **10** | ██████████ | 10 项活动（prometheus-operator/prometheus-operator, dongjiang1989/opensearch-api), kaicontext-lab/replay-prometheus-operator-0y1j6b） |
+| **2026-06-10（三）** | **10** | ██████████ | 10 项活动（dongjiang1989/opensearch-api), iflytek/community, dongjiang1989/opensearch-api） |
+| **2026-06-11（四）** | **8** | ████████ | 8 项活动（iflytek/website, kubernetes-sigs/prow)） |
+| **2026-06-12（五）** | **7** | ███████ | 7 项活动（iflytek/website), iflytek/website） |
 | 2026-06-13（六） | 0 | ░░░░░ | — |
 | 2026-06-14（日） | 0 | ░░░░░ | — |
-| **2026-06-15（一）** | **30** | ████████████████████ | 30 项活动（iflytek/website, iflytek/website)） |
-| **2026-06-16（二）** | **11** | ███████████ | 11 项活动（prometheus-operator/prometheus-operator), iflytek/website), iflytek/domux） |
-| **2026-06-17（三）** | **19** | ███████████████████ | 19 项活动（iflytek/website), iflytek/iFly-Skills), anil7000/external-dns） |
-| **2026-06-18（四）** | **15** | ███████████████ | 15 项活动（jacobsee/usr-kubernetes-sigs-controller-tools, kubernetes-sigs/kubebuilder), iflytek/iFly-Skills） |
+| **2026-06-15（一）** | **30** | ████████████████████ | 30 项活动（iflytek/website), iflytek/website） |
+| **2026-06-16（二）** | **11** | ███████████ | 11 项活动（iflytek/website), iflytek/memflywheel, iflytek/domux） |
+| **2026-06-17（三）** | **19** | ███████████████████ | 19 项活动（iflytek/website), kubernetes-sigs/external-dns, iflytek/iFly-Skills)） |
+| **2026-06-18（四）** | **15** | ███████████████ | 15 项活动（kubeservice-stack/modelx), iflytek/iFly-Skills), kubernetes-sigs/kubebuilder)） |
 | 2026-06-19（五） | 1 | █░░░░ | kubernetes-sigs/kubebuilder: ⚠️ (autoupdate/v1-alp |
 | 2026-06-20（六） | 2 | ██░░░ | PR #3532 (kubernetes-sigs/controller-runtime); kubernetes-sigs/controller-runtime: update golangc |
 | 2026-06-21（日） | 3 | ███░░ | prometheus/procfs: feat(xfs): add Linux 7.0 XFS st; CodeLinaro-mirror/yocto-mirrors_github_prometheus_; chromium-full-mirror/external_github.com_prometheu |
@@ -167,20 +167,20 @@ anil7000                       █                    1%
 | 24 | iflytek/website | [#21](https://github.com/iflytek/website/pull/21) | feat: real-time GitHub data on Vercel SSR + UI polish & repo hygiene | ✅ 已合并 |
 | 25 | iflytek/website | [#12](https://github.com/iflytek/website/pull/12) | feat: add new project categories, fix contributors wall, and improve U | ✅ 已合并 |
 | 26 | iflytek/website | [#9](https://github.com/iflytek/website/pull/9) | feat: add community files, theme toggle, WeChat QR modal, and policy p | ✅ 已合并 |
-| 27 | dongjiang1989/opensearch-api | [#8](https://github.com/dongjiang1989/opensearch-api/pull/8) |  feat: replace extractors with Qwen3.7-Plus unified document parser an | ✅ 已合并 |
-| 28 | iflytek/community | [#12](https://github.com/iflytek/community/pull/12) | CI: Fix dependabot gomod directory and enhance configuration | ✅ 已合并 |
-| 29 | dongjiang1989/opensearch-api | [#7](https://github.com/dongjiang1989/opensearch-api/pull/7) | fix: improve image OCR logic and expand supported formats (TIFF/BMP)  | ✅ 已合并 |
-| 30 | dongjiang1989/opensearch-api | [#6](https://github.com/dongjiang1989/opensearch-api/pull/6) | feat: add image OCR model  | ✅ 已合并 |
-| 31 | kubernetes-sigs/external-dns | [#6478](https://github.com/kubernetes-sigs/external-dns/pull/6478) | fix(coredns): write PTR records without random prefix to etcd | ✅ 已合并 |
-| 32 | kagent-dev/kagent | [#1985](https://github.com/kagent-dev/kagent/pull/1985) | chore(linter): add new kube-api-linter and fix CRD lint issues  | 🔒 已关闭 |
-| 33 | prometheus-operator/prometheus-operator | [#8614](https://github.com/prometheus-operator/prometheus-operator/pull/8614) | chore: update controller-tools version to v0.21.0 | ✅ 已合并 |
+| 27 | kubernetes-sigs/prow | [#750](https://github.com/kubernetes-sigs/prow/pull/750) | feat:  Add kube-api-linter and fix ProwJob API type annotations | 🔒 已关闭 |
+| 28 | dongjiang1989/opensearch-api | [#8](https://github.com/dongjiang1989/opensearch-api/pull/8) |  feat: replace extractors with Qwen3.7-Plus unified document parser an | ✅ 已合并 |
+| 29 | iflytek/community | [#12](https://github.com/iflytek/community/pull/12) | CI: Fix dependabot gomod directory and enhance configuration | ✅ 已合并 |
+| 30 | dongjiang1989/opensearch-api | [#7](https://github.com/dongjiang1989/opensearch-api/pull/7) | fix: improve image OCR logic and expand supported formats (TIFF/BMP)  | ✅ 已合并 |
+| 31 | dongjiang1989/opensearch-api | [#6](https://github.com/dongjiang1989/opensearch-api/pull/6) | feat: add image OCR model  | ✅ 已合并 |
+| 32 | kubernetes-sigs/external-dns | [#6478](https://github.com/kubernetes-sigs/external-dns/pull/6478) | fix(coredns): write PTR records without random prefix to etcd | ✅ 已合并 |
+| 33 | kagent-dev/kagent | [#1985](https://github.com/kagent-dev/kagent/pull/1985) | chore(linter): add new kube-api-linter and fix CRD lint issues  | 🔒 已关闭 |
+| 34 | prometheus-operator/prometheus-operator | [#8614](https://github.com/prometheus-operator/prometheus-operator/pull/8614) | chore: update controller-tools version to v0.21.0 | ✅ 已合并 |
 
 ### 5.2 进行中 / 开放的 PR 🔄
 
 | # | 仓库 | PR | 标题 | 状态 |
 |---|------|----|------|------|
-| 1 | kubernetes-sigs/prow | [#750](https://github.com/kubernetes-sigs/prow/pull/750) | feat:  Add kube-api-linter and fix ProwJob API type annotations | 🔄 开放 |
-| 2 | prometheus-operator/prometheus-operator | [#8613](https://github.com/prometheus-operator/prometheus-operator/pull/8613) | feat: Support add Outscale SD configuration support to ScrapeConfig CR | 🔄 开放 |
+| 1 | prometheus-operator/prometheus-operator | [#8613](https://github.com/prometheus-operator/prometheus-operator/pull/8613) | feat: Support add Outscale SD configuration support to ScrapeConfig CR | 🔄 开放 |
 
 ---
 
@@ -309,4 +309,4 @@ anil7000                       █                    1%
 
 ---
 
-*报告生成时间：2026-12-14 | 数据来源：GitHub Search API, Events API*
+*报告生成时间：2026-12-21 | 数据来源：GitHub Search API, Events API*

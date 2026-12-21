@@ -5,7 +5,7 @@
 > **身份**：Baidu && Alibaba && DiDi && Huawei | Beijing
 > **简介**：I like share！
 @prometheus & @agentgateway & @kubernetes-sigs team member. @ai-dynamo contributor
-> **公开仓库数**：270 | **Followers**：108 | **Following**：33
+> **公开仓库数**：270 | **Followers**：110 | **Following**：33
 
 ---
 
@@ -71,13 +71,13 @@ kubeservice-stack              █████                25%
 |------|--------|--------|----------|
 | 2025-10-13（一） | 0 | ░░░░░ | — |
 | 2025-10-14（二） | 0 | ░░░░░ | — |
-| 2025-10-15（三） | 4 | ████░ | 4 项活动（kaicontext-lab/replay-prometheus-operator-0y1j6b, prometheus-operator/prometheus-operator), prometheus-operator/prometheus-operator） |
-| 2025-10-16（四） | 4 | ████░ | 4 项活动（kaicontext-lab/replay-prometheus-operator-0y1j6b, prometheus-operator/prometheus-operator), prometheus-operator/prometheus-operator） |
+| 2025-10-15（三） | 4 | ████░ | 4 项活动（prometheus-operator/prometheus-operator), kaicontext-lab/replay-prometheus-operator-dwi1in, kaicontext-lab/replay-prometheus-operator-0y1j6b） |
+| 2025-10-16（四） | 4 | ████░ | 4 项活动（prometheus-operator/prometheus-operator), kaicontext-lab/replay-prometheus-operator-dwi1in, kaicontext-lab/replay-prometheus-operator-0y1j6b） |
 | 2025-10-17（五） | 0 | ░░░░░ | — |
 | 2025-10-18（六） | 0 | ░░░░░ | — |
 | 2025-10-19（日） | 0 | ░░░░░ | — |
 | 2025-10-20（一） | 0 | ░░░░░ | — |
-| **2025-10-21（二）** | **8** | ████████ | 8 项活动（kubeservice-stack/kubservice-charts, prometheus-operator/prometheus-operator), kubeservice-stack/lxcfs-webhook)） |
+| **2025-10-21（二）** | **8** | ████████ | 8 项活动（kubeservice-stack/lxcfs-webhook, kubeservice-stack/lxcfs-webhook), prometheus-operator/prometheus-operator） |
 | 2025-10-22（三） | 0 | ░░░░░ | — |
 | 2025-10-23（四） | 0 | ░░░░░ | — |
 | 2025-10-24（五） | 0 | ░░░░░ | — |
@@ -206,4 +206,4 @@ kubeservice-stack              █████                25%
 
 ---
 
-*报告生成时间：2026-12-14 | 数据来源：GitHub Search API, Events API*
+*报告生成时间：2026-12-21 | 数据来源：GitHub Search API, Events API*

@@ -5,7 +5,7 @@
 > **身份**：Baidu && Alibaba && DiDi && Huawei | Beijing
 > **简介**：I like share！
 @prometheus & @agentgateway & @kubernetes-sigs team member. @ai-dynamo contributor
-> **公开仓库数**：270 | **Followers**：108 | **Following**：33
+> **公开仓库数**：270 | **Followers**：110 | **Following**：33
 
 ---
 
@@ -101,18 +101,18 @@ guilhermerossoni7-commits      █                    1%
 
 | 日期 | 活动数 | 活跃度 | 主要工作 |
 |------|--------|--------|----------|
-| **2025-04-28（一）** | **15** | ███████████████ | 15 项活动（jacobsee/usr-kubernetes-sigs-controller-tools, kubernetes-sigs/descheduler, prometheus-operator/prometheus-operator)） |
+| **2025-04-28（一）** | **15** | ███████████████ | 15 项活动（punith1006/LaaS-Hami, kubernetes-sigs/descheduler, kubernetes-sigs/controller-tools） |
 | 2025-04-29（二） | 0 | ░░░░░ | — |
-| **2025-04-30（三）** | **12** | ████████████ | 12 项活动（prometheus-operator/prometheus-operator), kubernetes-sigs/controller-tools), web38444/descheduler） |
+| **2025-04-30（三）** | **12** | ████████████ | 12 项活动（kubernetes-sigs/descheduler, prometheus-operator/prometheus-operator, thanos-io/thanos)） |
 | 2025-05-01（四） | 0 | ░░░░░ | — |
 | 2025-05-02（五） | 0 | ░░░░░ | — |
 | 2025-05-03（六） | 0 | ░░░░░ | — |
 | 2025-05-04（日） | 0 | ░░░░░ | — |
 | 2025-05-05（一） | 0 | ░░░░░ | — |
-| **2025-05-06（二）** | **34** | ████████████████████ | 34 项活动（SINDEKARHAS/Prometheus, prometheus/prometheus, guilhermerossoni7-commits/finding-dory-prometheus-typed-label-sorting） |
-| **2025-05-07（三）** | **10** | ██████████ | 10 项活动（bwplotka/mdox), kaicontext-lab/replay-prometheus-operator-0y1j6b, prometheus-operator/prometheus-operator） |
-| **2025-05-08（四）** | **5** | █████ | 5 项活动（jacobsee/usr-kubernetes-sigs-controller-tools, prometheus-operator/prometheus-operator), kubeservice-stack/common） |
-| **2025-05-09（五）** | **6** | ██████ | 6 项活动（kubeservice-stack/echo, kubeservice-stack/common, kubeservice-stack/common)） |
+| **2025-05-06（二）** | **34** | ████████████████████ | 34 项活动（demogxp-mig/prometheus, aimultiple-benchmark/prometheus-bench-cur-2, mayhemheroes/prometheus） |
+| **2025-05-07（三）** | **10** | ██████████ | 10 项活动（bwplotka/mdox), kaicontext-lab/replay-prometheus-operator-dwi1in, kaicontext-lab/replay-prometheus-operator-0y1j6b） |
+| **2025-05-08（四）** | **5** | █████ | 5 项活动（jacobsee/usr-kubernetes-sigs-controller-tools, kubernetes-sigs/controller-tools, prometheus-operator/prometheus-operator)） |
+| **2025-05-09（五）** | **6** | ██████ | 6 项活动（kubeservice-stack/common, kubeservice-stack/common), kubeservice-stack/echo） |
 | 2025-05-10（六） | 0 | ░░░░░ | — |
 | 2025-05-11（日） | 0 | ░░░░░ | — |
 
@@ -328,4 +328,4 @@ guilhermerossoni7-commits      █                    1%
 
 ---
 
-*报告生成时间：2026-12-14 | 数据来源：GitHub Search API, Events API*
+*报告生成时间：2026-12-21 | 数据来源：GitHub Search API, Events API*

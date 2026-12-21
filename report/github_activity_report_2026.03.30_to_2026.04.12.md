@@ -5,7 +5,7 @@
 > **身份**：Baidu && Alibaba && DiDi && Huawei | Beijing
 > **简介**：I like share！
 @prometheus & @agentgateway & @kubernetes-sigs team member. @ai-dynamo contributor
-> **公开仓库数**：270 | **Followers**：108 | **Following**：33
+> **公开仓库数**：270 | **Followers**：110 | **Following**：33
 
 ---
 
@@ -83,7 +83,7 @@ prometheus                     █                    3%
 | 2026-04-06（一） | 0 | ░░░░░ | — |
 | 2026-04-07（二） | 3 | ███░░ | PR #8495 (prometheus-operator/prometheus-operator); PR #5157 (prometheus/alertmanager); PR #8494 (prometheus-operator/prometheus-operator) |
 | 2026-04-08（三） | 3 | ███░░ | PR #549 (kubernetes-sigs/agent-sandbox); PR #548 (kubernetes-sigs/agent-sandbox); PR #545 (kubernetes-sigs/agent-sandbox) |
-| **2026-04-09（四）** | **8** | ████████ | 8 项活动（kubernetes-sigs/controller-tools), kaicontext-lab/replay-prometheus-operator-dwi1in, shrutiyam-glitch/agent-sandbox-trial） |
+| **2026-04-09（四）** | **8** | ████████ | 8 项活动（prometheus-operator/prometheus-operator, shrutiyam-glitch/agent-sandbox-trial, kaicontext-lab/replay-prometheus-operator-0y1j6b） |
 | **2026-04-10（五）** | **6** | ██████ | 6 项活动（dongjiang1989/opensearch-api） |
 | 2026-04-11（六） | 0 | ░░░░░ | — |
 | 2026-04-12（日） | 2 | ██░░░ | PR #576 (kubernetes-sigs/agent-sandbox); dongjiang1989/opensearch-api: update opensearch ap |
@@ -232,4 +232,4 @@ prometheus                     █                    3%
 
 ---
 
-*报告生成时间：2026-12-14 | 数据来源：GitHub Search API, Events API*
+*报告生成时间：2026-12-21 | 数据来源：GitHub Search API, Events API*

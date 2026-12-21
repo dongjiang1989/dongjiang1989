@@ -5,7 +5,7 @@
 > **身份**：Baidu && Alibaba && DiDi && Huawei | Beijing
 > **简介**：I like share！
 @prometheus & @agentgateway & @kubernetes-sigs team member. @ai-dynamo contributor
-> **公开仓库数**：270 | **Followers**：108 | **Following**：33
+> **公开仓库数**：270 | **Followers**：110 | **Following**：33
 
 ---
 
@@ -77,9 +77,9 @@ jacobsee                       █                    1%
 
 | 日期 | 活动数 | 活跃度 | 主要工作 |
 |------|--------|--------|----------|
-| **2026-04-13（一）** | **33** | ████████████████████ | 33 项活动（iflytek/astron-agent, iflytek/astron-agent), prometheus-operator/prometheus-operator)） |
+| **2026-04-13（一）** | **33** | ████████████████████ | 33 项活动（iflytek/astron-agent, prometheus-operator/prometheus-operator, dongjiang1989/opensearch-api)） |
 | **2026-04-14（二）** | **5** | █████ | 5 项活动（kubernetes-sigs/agent-sandbox, shrutiyam-glitch/agent-sandbox-trial, kubernetes-sigs/agent-sandbox)） |
-| **2026-04-15（三）** | **19** | ███████████████████ | 19 项活动（kubernetes-sigs/agent-sandbox), iflytek/astron-agent), luxi233/astron-agent） |
+| **2026-04-15（三）** | **19** | ███████████████████ | 19 项活动（iflytek/astron-agent, shrutiyam-glitch/agent-sandbox-trial, kubernetes-sigs/agent-sandbox） |
 | 2026-04-16（四） | 1 | █░░░░ | PR #603 (kubernetes-sigs/agent-sandbox) |
 | **2026-04-17（五）** | **5** | █████ | 5 项活动（kubernetes-sigs/agent-sandbox, shrutiyam-glitch/agent-sandbox-trial） |
 | 2026-04-18（六） | 2 | ██░░░ | kubernetes-sigs/agent-sandbox: update make toc-upd; shrutiyam-glitch/agent-sandbox-trial: update make  |
@@ -88,7 +88,7 @@ jacobsee                       █                    1%
 
 Signed-o; dongjiang1989/dongjiang1989: Update README.md |
 | 2026-04-21（二） | 3 | ███░░ | PR #1385 (kubernetes-sigs/controller-tools); kubernetes-sigs/agent-sandbox: add dependabot.yml ; shrutiyam-glitch/agent-sandbox-trial: add dependab |
-| **2026-04-22（三）** | **8** | ████████ | 8 项活动（kubernetes-sigs/kubebuilder), prometheus-operator/prometheus-operator), kaicontext-lab/replay-prometheus-operator-dwi1in） |
+| **2026-04-22（三）** | **8** | ████████ | 8 项活动（kubernetes-sigs/kubebuilder), prometheus-operator/prometheus-operator, kubernetes-sigs/kubebuilder） |
 | 2026-04-23（四） | 1 | █░░░░ | PR #674 (kubernetes-sigs/agent-sandbox) |
 | 2026-04-24（五） | 3 | ███░░ | PR #678 (kubernetes-sigs/agent-sandbox); kubernetes-sigs/agent-sandbox: add agent-sandbox v; shrutiyam-glitch/agent-sandbox-trial: add agent-sa |
 | 2026-04-25（六） | 0 | ░░░░░ | — |
@@ -276,4 +276,4 @@ Signed-o; dongjiang1989/dongjiang1989: Update README.md |
 
 ---
 
-*报告生成时间：2026-12-14 | 数据来源：GitHub Search API, Events API*
+*报告生成时间：2026-12-21 | 数据来源：GitHub Search API, Events API*

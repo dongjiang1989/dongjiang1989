@@ -5,7 +5,7 @@
 > **身份**：Baidu && Alibaba && DiDi && Huawei | Beijing
 > **简介**：I like share！
 @prometheus & @agentgateway & @kubernetes-sigs team member. @ai-dynamo contributor
-> **公开仓库数**：270 | **Followers**：108 | **Following**：33
+> **公开仓库数**：270 | **Followers**：110 | **Following**：33
 
 ---
 
@@ -15,17 +15,17 @@
 
 | 维度 | 数值 |
 |------|------|
-| 涉及组织数 | **30** 个 |
-| 涉及仓库数 | **38** 个 |
+| 涉及组织数 | **31** 个 |
+| 涉及仓库数 | **39** 个 |
 | Pull Request 数 | **31** 个（已合并 29，开放 2） |
 | Issue 数 | **8** 个 |
-| Commit 数 | **62** 次 |
-| 总活动量 | **101** |
+| Commit 数 | **64** 次 |
+| 总活动量 | **103** |
 
 ### 🎯 工作重心分布
 
 ```
-iflytek                        ██████               33%
+iflytek                        ██████               32%
 kubernetes-sigs                ███                  16%
 2033276091                     █                    9%
 agentgateway                   █                    9%
@@ -34,6 +34,7 @@ e2bgateway                     █                    2%
 openclaw                       █                    2%
 BRIDGE-ALLAH                   █                    2%
 yumaitau                       █                    2%
+rickmwas                       █                    2%
 johan-sellstrom                █                    2%
 sara-dev12                     █                    2%
 prometheus                     █                    1%
@@ -59,12 +60,12 @@ yatfa-ai                       █                    1%
 
 ### 💡 核心总结
 
-1. **iflytek** 是最大贡献方向（33%），涉及 4 个仓库，共 33 次活动。
+1. **iflytek** 是最大贡献方向（32%），涉及 4 个仓库，共 33 次活动。
 2. 共 **29** 个 PR 已合并，覆盖 14 个仓库。
 3. **2** 个 PR 仍在开放/Review 中。
 4. 活跃高峰出现在 **2026-08-03**（22 次活动），展现了高强度的工作节奏。
 5. 创建了 **8** 个 Issue，涉及项目规划、Bug 追踪和社区互动。
-6. 在 32 个仓库提交了 **62** 次代码。
+6. 在 33 个仓库提交了 **64** 次代码。
 
 ### 📊 与上一个双周对比
 
@@ -72,10 +73,10 @@ yatfa-ai                       █                    1%
 
 | 指标 | 上双周 | 本双周 | 变化 | 趋势 |
 |------|--------|--------|------|------|
-| **总活动量** | 109 | **101** | -7% | 📉 -8 |
+| **总活动量** | 111 | **103** | -7% | 📉 -8 |
 | Pull Request | 39 | 31 | -21% | 📉 -8 |
 | Issue | 5 | 8 | +60% | 📈 +3 |
-| Commit | 65 | 62 | -5% | 📉 -3 |
+| Commit | 67 | 64 | -4% | 📉 -3 |
 
 - 🆕 **新增活跃仓库**：`2033276091/dolphin-mcp-pilot`, `CN-ComplianceCow/goose`, `HanMarry/modelforge`, `aaif-goose/goose`, `agentgateway/community`, `arbutuslabs/goose-dyslexia`, `ashleemikeyoung/elroi`, `blissito/ghosty-lite`, `codyno-dev-org/Codyno-Desktop`, `colinpthomson1/Obelus`, `dongjiang1989/community-agentgateway`, `farijarifriyanto-debug/BotConnector-Core`, `gachon-star-want/pleumcode`, `iflytek/.github`, `iflytek/community`, `iflytek/dolphin-mcp-pilot`, `kineticquant/achilles-harness`, `openclaw/openclaw`, `prometheus/procfs`, `ruykin/dogwatch`, `sara-dev12/A2A`, `sara-dev12/goose`, `shicancan/goose`, `taostat/saygm-desktop`, `yatfa-ai/goose`
 - ❌ **不再活跃的仓库**：`Sanjaykumar2-creator/aispm-test-33`, `a2aproject/a2a-go`, `avelino/awesome-go`, `demogxp-mig/prometheus`, `demogxp-mig2/prometheus`, `e2b-dev/awesome-mcp-gateways`, `e2b-dev/runtime`, `embryo-zero/embryo-monitor`, `grafana/mimir-prometheus`, `iflytek/astron-agent`, `iflytek/memflywheel`, `jacobsee/usr-kubernetes-sigs-controller-tools`, `kaicontext-lab/replay-prometheus-operator-0y1j6b`, `langfuse/langfuse`, `luxi233/astron-agent`, `modelcontextprotocol/go-sdk`, `modelcontextprotocol/python-sdk`, `prometheus/alertmanager`, `prometheus/governance`, `prometheus/node_exporter`, `prometheus/prometheus`, `ramitsurana/awesome-kubernetes`, `shawnlinator/beryl-seal`, `skirubak/agentgateway`, `ynyyzyrf/astron`
@@ -87,10 +88,10 @@ yatfa-ai                       █                    1%
 
 | 指标 | 数量 | 说明 |
 |------|------|------|
-| 📊 **总活动** | **101** | PR + Issue + Commit |
+| 📊 **总活动** | **103** | PR + Issue + Commit |
 | 📝 **Pull Request** | 31 | 已合并 29，开放 2 |
 | 📋 **Issue** | 8 | 创建 Issue |
-| 💻 **Commit** | 62 | 代码提交 |
+| 💻 **Commit** | 64 | 代码提交 |
 
 ---
 
@@ -98,18 +99,18 @@ yatfa-ai                       █                    1%
 
 | 日期 | 活动数 | 活跃度 | 主要工作 |
 |------|--------|--------|----------|
-| **2026-08-03（一）** | **22** | ████████████████████ | 22 项活动（farijarifriyanto-debug/BotConnector-Core, gachon-star-want/pleumcode, sara-dev12/goose） |
+| **2026-08-03（一）** | **22** | ████████████████████ | 22 项活动（aaif-goose/goose, blissito/ghosty-lite, iflytek/website） |
 | 2026-08-04（二） | 3 | ███░░ | PR #119319 (openclaw/openclaw); Issue #119294; prometheus-operator/prometheus-operator: lint go h |
-| **2026-08-05（三）** | **7** | ███████ | 7 项活动（prometheus-operator/prometheus-operator), kubernetes-sigs/controller-tools), yumaitau/magpie-gateway） |
+| **2026-08-05（三）** | **8** | ████████ | 8 项活动（agentgateway/agentgateway, prometheus-operator/prometheus-operator), BRIDGE-ALLAH/MW-GATEWAY） |
 | 2026-08-06（四） | 1 | █░░░░ | kubernetes-sigs/agent-sandbox: lint: add goheader  |
-| **2026-08-07（五）** | **17** | █████████████████ | 17 项活动（iflytek/dolphin-mcp-pilot, 2033276091/dolphin-mcp-pilot, iflytek/.github） |
+| **2026-08-07（五）** | **17** | █████████████████ | 17 项活动（iflytek/.github, 2033276091/dolphin-mcp-pilot, iflytek/dolphin-mcp-pilot） |
 | 2026-08-08（六） | 0 | ░░░░░ | — |
 | 2026-08-09（日） | 0 | ░░░░░ | — |
-| **2026-08-10（一）** | **15** | ███████████████ | 15 项活动（iflytek/dolphin-mcp-pilot, iflytek/website), 2033276091/dolphin-mcp-pilot） |
-| **2026-08-11（二）** | **8** | ████████ | 8 项活动（iflytek/dolphin-mcp-pilot, iflytek/website), agentgateway/website)） |
-| **2026-08-12（三）** | **5** | █████ | 5 项活动（a2aproject/A2A, agentgateway/agentgateway), agentgateway/website） |
-| **2026-08-13（四）** | **14** | ██████████████ | 14 项活动（prometheus/procfs), e2bgateway/e2bgateway, agentgateway/community)） |
-| **2026-08-14（五）** | **8** | ████████ | 8 项活动（yumaitau/magpie-gateway, BRIDGE-ALLAH/MW-GATEWAY, johan-sellstrom/agentgateway） |
+| **2026-08-10（一）** | **15** | ███████████████ | 15 项活动（iflytek/website), iflytek/dolphin-mcp-pilot, iflytek/website） |
+| **2026-08-11（二）** | **8** | ████████ | 8 项活动（iflytek/website), agentgateway/website, 2033276091/dolphin-mcp-pilot） |
+| **2026-08-12（三）** | **5** | █████ | 5 项活动（agentgateway/website, iflytek/dolphin-mcp-pilot), sara-dev12/A2A） |
+| **2026-08-13（四）** | **14** | ██████████████ | 14 项活动（e2bgateway/e2bgateway, agentgateway/community, iflytek/community） |
+| **2026-08-14（五）** | **9** | █████████ | 9 项活动（yumaitau/magpie-gateway, agentgateway/agentgateway, BRIDGE-ALLAH/MW-GATEWAY） |
 | 2026-08-15（六） | 1 | █░░░░ | kubernetes-sigs/agent-sandbox: examples(pi-code-ag |
 | 2026-08-16（日） | 0 | ░░░░░ | — |
 
@@ -123,17 +124,18 @@ yatfa-ai                       █                    1%
 
 | 组织 | 活动数 | 占比 | 核心仓库 | 贡献类型 |
 |------|--------|------|----------|----------|
-| **iflytek** | 33 | 32.7% | iflytek/dolphin-mcp-pilot(22), iflytek/website(8), iflytek/community(2) | Issue, PR, Push |
-| kubernetes-sigs | 16 | 15.8% | kubernetes-sigs/agent-sandbox(13), kubernetes-sigs/controller-tools(2), kubernetes-sigs/controller-runtime(1) | Issue, PR, Push |
-| 2033276091 | 9 | 8.9% | 2033276091/dolphin-mcp-pilot(9) | Push |
-| agentgateway | 9 | 8.9% | agentgateway/agentgateway(4), agentgateway/website(3), agentgateway/community(2) | PR, Push |
-| prometheus-operator | 3 | 3.0% | prometheus-operator/prometheus-operator(3) | PR, Push |
-| e2bgateway | 2 | 2.0% | e2bgateway/e2bgateway(2) | PR, Push |
-| openclaw | 2 | 2.0% | openclaw/openclaw(2) | Issue, PR |
-| BRIDGE-ALLAH | 2 | 2.0% | BRIDGE-ALLAH/MW-GATEWAY(2) | Push |
-| yumaitau | 2 | 2.0% | yumaitau/magpie-gateway(2) | Push |
-| johan-sellstrom | 2 | 2.0% | johan-sellstrom/agentgateway(2) | Push |
-| sara-dev12 | 2 | 2.0% | sara-dev12/goose(1), sara-dev12/A2A(1) | Push |
+| **iflytek** | 33 | 32.0% | iflytek/dolphin-mcp-pilot(22), iflytek/website(8), iflytek/community(2) | Issue, PR, Push |
+| kubernetes-sigs | 16 | 15.5% | kubernetes-sigs/agent-sandbox(13), kubernetes-sigs/controller-tools(2), kubernetes-sigs/controller-runtime(1) | Issue, PR, Push |
+| 2033276091 | 9 | 8.7% | 2033276091/dolphin-mcp-pilot(9) | Push |
+| agentgateway | 9 | 8.7% | agentgateway/agentgateway(4), agentgateway/website(3), agentgateway/community(2) | PR, Push |
+| prometheus-operator | 3 | 2.9% | prometheus-operator/prometheus-operator(3) | PR, Push |
+| e2bgateway | 2 | 1.9% | e2bgateway/e2bgateway(2) | PR, Push |
+| openclaw | 2 | 1.9% | openclaw/openclaw(2) | Issue, PR |
+| BRIDGE-ALLAH | 2 | 1.9% | BRIDGE-ALLAH/MW-GATEWAY(2) | Push |
+| yumaitau | 2 | 1.9% | yumaitau/magpie-gateway(2) | Push |
+| rickmwas | 2 | 1.9% | rickmwas/t-aegis(2) | Push |
+| johan-sellstrom | 2 | 1.9% | johan-sellstrom/agentgateway(2) | Push |
+| sara-dev12 | 2 | 1.9% | sara-dev12/goose(1), sara-dev12/A2A(1) | Push |
 | prometheus | 1 | 1.0% | prometheus/procfs(1) | PR |
 | dongjiang1989 | 1 | 1.0% | dongjiang1989/community-agentgateway(1) | PR |
 | NousResearch | 1 | 1.0% | NousResearch/hermes-agent(1) | PR |
@@ -302,6 +304,7 @@ yatfa-ai                       █                    1%
 | agentgateway/website | 2 | 2026-08-12 | change image; Add iFLYTEK journey blog post |
 | BRIDGE-ALLAH/MW-GATEWAY | 2 | 2026-08-14 | fix(a2a): correct interface URL rewriting when pat; chore(api): convert PolicyConditionType/Reason to  |
 | yumaitau/magpie-gateway | 2 | 2026-08-14 | fix(a2a): correct interface URL rewriting when pat; chore(api): convert PolicyConditionType/Reason to  |
+| rickmwas/t-aegis | 2 | 2026-08-14 | fix(a2a): correct interface URL rewriting when pat; chore(api): convert PolicyConditionType/Reason to  |
 | johan-sellstrom/agentgateway | 2 | 2026-08-14 | fix(a2a): correct interface URL rewriting when pat; chore(api): convert PolicyConditionType/Reason to  |
 | agentgateway/community | 1 | 2026-08-13 | add dongjiang1989 to reviewers |
 | ruykin/dogwatch | 1 | 2026-08-03 | fall back to static model list only for non-models |
@@ -344,4 +347,4 @@ yatfa-ai                       █                    1%
 
 ---
 
-*报告生成时间：2026-12-14 | 数据来源：GitHub Search API, Events API*
+*报告生成时间：2026-12-21 | 数据来源：GitHub Search API, Events API*

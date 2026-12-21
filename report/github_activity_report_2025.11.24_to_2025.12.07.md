@@ -5,7 +5,7 @@
 > **身份**：Baidu && Alibaba && DiDi && Huawei | Beijing
 > **简介**：I like share！
 @prometheus & @agentgateway & @kubernetes-sigs team member. @ai-dynamo contributor
-> **公开仓库数**：270 | **Followers**：108 | **Following**：33
+> **公开仓库数**：270 | **Followers**：110 | **Following**：33
 
 ---
 
@@ -97,7 +97,7 @@ guilhermerossoni7-commits      █                    2%
 | 日期 | 活动数 | 活跃度 | 主要工作 |
 |------|--------|--------|----------|
 | 2025-11-24（一） | 3 | ███░░ | PR #12772 (apache/apisix); Issue #631; Issue #629 |
-| **2025-11-25（二）** | **6** | ██████ | 6 项活动（kubernetes-sigs/metrics-server), kubernetes-sigs/metrics-server, kaicontext-lab/replay-prometheus-operator-dwi1in） |
+| **2025-11-25（二）** | **6** | ██████ | 6 项活动（kubernetes-sigs/metrics-server, prometheus-operator/prometheus-operator, kaicontext-lab/replay-prometheus-operator-0y1j6b） |
 | 2025-11-26（三） | 0 | ░░░░░ | — |
 | 2025-11-27（四） | 0 | ░░░░░ | — |
 | 2025-11-28（五） | 0 | ░░░░░ | — |
@@ -106,8 +106,8 @@ guilhermerossoni7-commits      █                    2%
 | **2025-12-01（一）** | **5** | █████ | 5 项活动（kubernetes-sigs/controller-tools), jacobsee/usr-kubernetes-sigs-controller-tools, kubernetes-sigs/controller-tools） |
 | 2025-12-02（二） | 0 | ░░░░░ | — |
 | 2025-12-03（三） | 1 | █░░░░ | PR #17640 (prometheus/prometheus) |
-| **2025-12-04（四）** | **20** | ████████████████████ | 20 项活动（erauner12/kagent-detached, kaicontext-lab/replay-kagent-41a0ju, velocityX-br/veloxity-trainings） |
-| **2025-12-05（五）** | **19** | ███████████████████ | 19 项活动（jacobsee/usr-kubernetes-sigs-controller-tools, demogxp-mig/prometheus, SINDEKARHAS/Prometheus） |
+| **2025-12-04（四）** | **20** | ████████████████████ | 20 项活动（tmohanvamsi/kagent, erauner12/kagent-detached, pukacho/kagent） |
+| **2025-12-05（五）** | **19** | ███████████████████ | 19 项活动（demogxp-mig2/prometheus, SINDEKARHAS/Prometheus, prometheus/prometheus） |
 | 2025-12-06（六） | 0 | ░░░░░ | — |
 | 2025-12-07（日） | 0 | ░░░░░ | — |
 
@@ -301,4 +301,4 @@ guilhermerossoni7-commits      █                    2%
 
 ---
 
-*报告生成时间：2026-12-14 | 数据来源：GitHub Search API, Events API*
+*报告生成时间：2026-12-21 | 数据来源：GitHub Search API, Events API*

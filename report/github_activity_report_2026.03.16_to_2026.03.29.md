@@ -5,7 +5,7 @@
 > **身份**：Baidu && Alibaba && DiDi && Huawei | Beijing
 > **简介**：I like share！
 @prometheus & @agentgateway & @kubernetes-sigs team member. @ai-dynamo contributor
-> **公开仓库数**：270 | **Followers**：108 | **Following**：33
+> **公开仓库数**：270 | **Followers**：110 | **Following**：33
 
 ---
 
@@ -79,15 +79,15 @@ shrutiyam-glitch               █                    3%
 |------|--------|--------|----------|
 | 2026-03-16（一） | 1 | █░░░░ | PR #421 (kubernetes-sigs/agent-sandbox) |
 | 2026-03-17（二） | 0 | ░░░░░ | — |
-| **2026-03-18（三）** | **15** | ███████████████ | 15 项活动（jacobsee/usr-kubernetes-sigs-controller-tools, Arry8/openclaw-edge, prometheus-operator/prometheus-operator)） |
-| **2026-03-19（四）** | **5** | █████ | 5 项活动（kubernetes/test-infra, kubernetes-sigs/agent-sandbox, shrutiyam-glitch/agent-sandbox-trial） |
+| **2026-03-18（三）** | **15** | ███████████████ | 15 项活动（openclaw/openclaw), kubernetes-sigs/controller-runtime), Arry8/openclaw-edge） |
+| **2026-03-19（四）** | **5** | █████ | 5 项活动（kubernetes/test-infra, shrutiyam-glitch/agent-sandbox-trial, kubernetes-sigs/agent-sandbox)） |
 | 2026-03-20（五） | 0 | ░░░░░ | — |
 | 2026-03-21（六） | 3 | ███░░ | PR #458 (kubernetes-sigs/agent-sandbox); PR #457 (kubernetes-sigs/agent-sandbox); PR #456 (kubernetes-sigs/agent-sandbox) |
 | 2026-03-22（日） | 0 | ░░░░░ | — |
 | 2026-03-23（一） | 0 | ░░░░░ | — |
 | 2026-03-24（二） | 0 | ░░░░░ | — |
 | 2026-03-25（三） | 1 | █░░░░ | PR #1370 (kubernetes-sigs/controller-tools) |
-| **2026-03-26（四）** | **6** | ██████ | 6 项活动（prometheus-operator/prometheus-operator), kaicontext-lab/replay-prometheus-operator-dwi1in, anomalyco/opencode)） |
+| **2026-03-26（四）** | **6** | ██████ | 6 项活动（prometheus-operator/prometheus-operator, kaicontext-lab/replay-prometheus-operator-0y1j6b, prometheus-operator/prometheus-operator)） |
 | 2026-03-27（五） | 4 | ████░ | 4 项活动（kubeservice-stack/modelx), kubegems/modelx), dongjiang1989/api-server） |
 | 2026-03-28（六） | 0 | ░░░░░ | — |
 | 2026-03-29（日） | 1 | █░░░░ | PR #486 (kubernetes-sigs/agent-sandbox) |
@@ -254,4 +254,4 @@ shrutiyam-glitch               █                    3%
 
 ---
 
-*报告生成时间：2026-12-14 | 数据来源：GitHub Search API, Events API*
+*报告生成时间：2026-12-21 | 数据来源：GitHub Search API, Events API*

@@ -5,7 +5,7 @@
 > **身份**：Baidu && Alibaba && DiDi && Huawei | Beijing
 > **简介**：I like share！
 @prometheus & @agentgateway & @kubernetes-sigs team member. @ai-dynamo contributor
-> **公开仓库数**：270 | **Followers**：108 | **Following**：33
+> **公开仓库数**：270 | **Followers**：110 | **Following**：33
 
 ---
 
@@ -87,18 +87,18 @@ kev1N916                       █                    2%
 
 | 日期 | 活动数 | 活跃度 | 主要工作 |
 |------|--------|--------|----------|
-| **2025-03-31（一）** | **9** | █████████ | 9 项活动（kubeservice-stack/lxcfs-webhook), kubeservice-stack/lxcfs-webhook, kaicontext-lab/replay-prometheus-operator-dwi1in） |
-| **2025-04-01（二）** | **6** | ██████ | 6 项活动（kubeservice-stack/lxcfs-webhook, kaicontext-lab/replay-prometheus-operator-dwi1in, prometheus-operator/prometheus-operator） |
-| **2025-04-02（三）** | **13** | █████████████ | 13 项活动（bhcoder23/volcano, koordinator-sh/koordinator), volcano-sh/volcano） |
-| 2025-04-03（四） | 4 | ████░ | 4 项活动（kubernetes-sigs/kubebuilder, kubernetes-sigs/kubebuilder), koordinator-sh/koordinator） |
+| **2025-03-31（一）** | **9** | █████████ | 9 项活动（kubeservice-stack/lxcfs-webhook, kubeservice-stack/lxcfs-webhook), prometheus-operator/prometheus-operator） |
+| **2025-04-01（二）** | **6** | ██████ | 6 项活动（kubeservice-stack/lxcfs-webhook, prometheus-operator/prometheus-operator, kaicontext-lab/replay-prometheus-operator-0y1j6b） |
+| **2025-04-02（三）** | **13** | █████████████ | 13 项活动（kubernetes-sigs/controller-runtime), volcano-sh/volcano, bhcoder23/volcano） |
+| 2025-04-03（四） | 4 | ████░ | 4 项活动（n2h9/fork-kubernetes-sigs-kubebuilder-debug-00, kubernetes-sigs/kubebuilder, koordinator-sh/koordinator） |
 | 2025-04-04（五） | 0 | ░░░░░ | — |
 | 2025-04-05（六） | 0 | ░░░░░ | — |
 | 2025-04-06（日） | 0 | ░░░░░ | — |
 | 2025-04-07（一） | 0 | ░░░░░ | — |
 | 2025-04-08（二） | 3 | ███░░ | PR #2396 (koordinator-sh/koordinator); PR #131207 (kubernetes/kubernetes); PR #2395 (koordinator-sh/koordinator) |
 | 2025-04-09（三） | 0 | ░░░░░ | — |
-| 2025-04-10（四） | 4 | ████░ | 4 项活动（kubernetes-sigs/kubebuilder), koordinator-sh/koordinator, kubeservice-stack/lxcfs-webhook） |
-| **2025-04-11（五）** | **6** | ██████ | 6 项活动（kubernetes-sigs/kubebuilder), n2h9/fork-kubernetes-sigs-kubebuilder-debug-00, punith1006/LaaS-Hami） |
+| 2025-04-10（四） | 4 | ████░ | 4 项活动（kubeservice-stack/lxcfs-webhook, koordinator-sh/koordinator, kubernetes-sigs/kubebuilder)） |
+| **2025-04-11（五）** | **6** | ██████ | 6 项活动（kubernetes-sigs/kubebuilder), Project-HAMi/HAMi-core), kubernetes-sigs/kubebuilder） |
 | 2025-04-12（六） | 0 | ░░░░░ | — |
 | 2025-04-13（日） | 0 | ░░░░░ | — |
 
@@ -276,4 +276,4 @@ kev1N916                       █                    2%
 
 ---
 
-*报告生成时间：2026-12-14 | 数据来源：GitHub Search API, Events API*
+*报告生成时间：2026-12-21 | 数据来源：GitHub Search API, Events API*

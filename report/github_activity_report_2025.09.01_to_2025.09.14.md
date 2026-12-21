@@ -5,7 +5,7 @@
 > **身份**：Baidu && Alibaba && DiDi && Huawei | Beijing
 > **简介**：I like share！
 @prometheus & @agentgateway & @kubernetes-sigs team member. @ai-dynamo contributor
-> **公开仓库数**：270 | **Followers**：108 | **Following**：33
+> **公开仓库数**：270 | **Followers**：110 | **Following**：33
 
 ---
 
@@ -77,16 +77,16 @@ brianlallen                    █                    3%
 |------|--------|--------|----------|
 | 2025-09-01（一） | 0 | ░░░░░ | — |
 | 2025-09-02（二） | 0 | ░░░░░ | — |
-| **2025-09-03（三）** | **9** | █████████ | 9 项活动（prometheus-operator/prometheus-operator), kaicontext-lab/replay-prometheus-operator-dwi1in, kagent-dev/kagent)） |
+| **2025-09-03（三）** | **9** | █████████ | 9 项活动（prometheus-operator/prometheus-operator, kaicontext-lab/replay-prometheus-operator-0y1j6b, kagent-dev/kagent)） |
 | 2025-09-04（四） | 0 | ░░░░░ | — |
 | 2025-09-05（五） | 0 | ░░░░░ | — |
 | 2025-09-06（六） | 0 | ░░░░░ | — |
 | 2025-09-07（日） | 0 | ░░░░░ | — |
 | 2025-09-08（一） | 0 | ░░░░░ | — |
-| **2025-09-09（二）** | **5** | █████ | 5 项活动（bwplotka/mdox, prometheus-operator/prometheus-operator), kaicontext-lab/replay-prometheus-operator-dwi1in） |
+| **2025-09-09（二）** | **5** | █████ | 5 项活动（bwplotka/mdox, prometheus-operator/prometheus-operator, kaicontext-lab/replay-prometheus-operator-0y1j6b） |
 | 2025-09-10（三） | 0 | ░░░░░ | — |
-| **2025-09-11（四）** | **9** | █████████ | 9 项活动（jacobsee/usr-kubernetes-sigs-controller-tools, kubernetes-sigs/controller-runtime), kubernetes-sigs/controller-tools)） |
-| **2025-09-12（五）** | **8** | ████████ | 8 项活动（jacobsee/usr-kubernetes-sigs-controller-tools, kubernetes-sigs/controller-tools), kubernetes-sigs/controller-runtime)） |
+| **2025-09-11（四）** | **9** | █████████ | 9 项活动（kubernetes-sigs/controller-runtime), kubernetes-sigs/controller-tools, jacobsee/usr-kubernetes-sigs-controller-tools） |
+| **2025-09-12（五）** | **8** | ████████ | 8 项活动（kubernetes-sigs/controller-runtime), weedgit/bytebase, jacobsee/usr-kubernetes-sigs-controller-tools） |
 | 2025-09-13（六） | 0 | ░░░░░ | — |
 | 2025-09-14（日） | 0 | ░░░░░ | — |
 
@@ -240,4 +240,4 @@ brianlallen                    █                    3%
 
 ---
 
-*报告生成时间：2026-12-14 | 数据来源：GitHub Search API, Events API*
+*报告生成时间：2026-12-21 | 数据来源：GitHub Search API, Events API*

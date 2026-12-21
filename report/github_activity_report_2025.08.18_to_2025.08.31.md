@@ -5,7 +5,7 @@
 > **身份**：Baidu && Alibaba && DiDi && Huawei | Beijing
 > **简介**：I like share！
 @prometheus & @agentgateway & @kubernetes-sigs team member. @ai-dynamo contributor
-> **公开仓库数**：270 | **Followers**：108 | **Following**：33
+> **公开仓库数**：270 | **Followers**：110 | **Following**：33
 
 ---
 
@@ -86,9 +86,9 @@ jimmidyson                     █                    4%
 | 2025-08-23（六） | 0 | ░░░░░ | — |
 | 2025-08-24（日） | 0 | ░░░░░ | — |
 | 2025-08-25（一） | 0 | ░░░░░ | — |
-| **2025-08-26（二）** | **6** | ██████ | 6 项活动（bytebase/bytebase, bytebase/clabot-config), bytebase/clabot-config） |
+| **2025-08-26（二）** | **6** | ██████ | 6 项活动（bytebase/clabot-config, weedgit/bytebase, bytebase/clabot-config)） |
 | 2025-08-27（三） | 1 | █░░░░ | PR #7840 (prometheus-operator/prometheus-operator) |
-| **2025-08-28（四）** | **10** | ██████████ | 10 项活动（prometheus-operator/prometheus-operator), kaicontext-lab/replay-cluster-api-oyyhgh, jimmidyson/kcp-cluster-api） |
+| **2025-08-28（四）** | **10** | ██████████ | 10 项活动（jimmidyson/kcp-cluster-api, Caiovsk10/testeclone, prometheus-operator/prometheus-operator） |
 | 2025-08-29（五） | 0 | ░░░░░ | — |
 | 2025-08-30（六） | 0 | ░░░░░ | — |
 | 2025-08-31（日） | 0 | ░░░░░ | — |
@@ -243,4 +243,4 @@ jimmidyson                     █                    4%
 
 ---
 
-*报告生成时间：2026-12-14 | 数据来源：GitHub Search API, Events API*
+*报告生成时间：2026-12-21 | 数据来源：GitHub Search API, Events API*

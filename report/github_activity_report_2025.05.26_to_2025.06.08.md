@@ -5,7 +5,7 @@
 > **身份**：Baidu && Alibaba && DiDi && Huawei | Beijing
 > **简介**：I like share！
 @prometheus & @agentgateway & @kubernetes-sigs team member. @ai-dynamo contributor
-> **公开仓库数**：270 | **Followers**：108 | **Following**：33
+> **公开仓库数**：270 | **Followers**：110 | **Following**：33
 
 ---
 
@@ -85,7 +85,7 @@ vpuhoff                        █                    7%
 | 2025-06-04（三） | 0 | ░░░░░ | — |
 | 2025-06-05（四） | 0 | ░░░░░ | — |
 | 2025-06-06（五） | 0 | ░░░░░ | — |
-| **2025-06-07（六）** | **12** | ████████████ | 12 项活动（oliver006/redis_exporter, prometheus-operator/prometheus-operator), kaicontext-lab/replay-prometheus-operator-dwi1in） |
+| **2025-06-07（六）** | **12** | ████████████ | 12 项活动（prometheus-operator/prometheus-operator, vpuhoff/redis-exporter, kaicontext-lab/replay-prometheus-operator-0y1j6b） |
 | 2025-06-08（日） | 0 | ░░░░░ | — |
 
 > **活跃高峰**：2025-06-07（12 次活动）为最高峰。
@@ -209,4 +209,4 @@ vpuhoff                        █                    7%
 
 ---
 
-*报告生成时间：2026-12-14 | 数据来源：GitHub Search API, Events API*
+*报告生成时间：2026-12-21 | 数据来源：GitHub Search API, Events API*

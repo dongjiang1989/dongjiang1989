@@ -5,7 +5,7 @@
 > **身份**：Baidu && Alibaba && DiDi && Huawei | Beijing
 > **简介**：I like share！
 @prometheus & @agentgateway & @kubernetes-sigs team member. @ai-dynamo contributor
-> **公开仓库数**：270 | **Followers**：108 | **Following**：33
+> **公开仓库数**：270 | **Followers**：110 | **Following**：33
 
 ---
 
@@ -15,25 +15,26 @@
 
 | 维度 | 数值 |
 |------|------|
-| 涉及组织数 | **18** 个 |
-| 涉及仓库数 | **23** 个 |
-| Pull Request 数 | **41** 个（已合并 29，开放 12） |
+| 涉及组织数 | **19** 个 |
+| 涉及仓库数 | **24** 个 |
+| Pull Request 数 | **41** 个（已合并 30，开放 11） |
 | Issue 数 | **7** 个 |
-| Commit 数 | **37** 次 |
-| 总活动量 | **85** |
+| Commit 数 | **41** 次 |
+| 总活动量 | **89** |
 
 ### 🎯 工作重心分布
 
 ```
-kubernetes-sigs                ████                 20%
+kubernetes-sigs                ███                  19%
 ai-dynamo                      ███                  16%
-prometheus-operator            ███                  15%
-agentgateway                   ██                   11%
+prometheus-operator            ██                   15%
+agentgateway                   ██                   10%
 a2aproject                     █                    6%
-prometheus-community           █                    5%
-BRIDGE-ALLAH                   █                    5%
-openenv                        █                    4%
-a-ghorbani                     █                    4%
+prometheus-community           █                    4%
+BRIDGE-ALLAH                   █                    4%
+rickmwas                       █                    4%
+openenv                        █                    3%
+a-ghorbani                     █                    3%
 mybigday                       █                    2%
 pytorch                        █                    2%
 agent-substrate                █                    2%
@@ -47,12 +48,12 @@ XHToken                        █                    1%
 
 ### 💡 核心总结
 
-1. **kubernetes-sigs** 是最大贡献方向（20%），涉及 4 个仓库，共 17 次活动。
-2. 共 **29** 个 PR 已合并，覆盖 13 个仓库。
-3. **12** 个 PR 仍在开放/Review 中。
+1. **kubernetes-sigs** 是最大贡献方向（19%），涉及 4 个仓库，共 17 次活动。
+2. 共 **30** 个 PR 已合并，覆盖 13 个仓库。
+3. **11** 个 PR 仍在开放/Review 中。
 4. 活跃高峰出现在 **2026-11-05**（17 次活动），展现了高强度的工作节奏。
 5. 创建了 **7** 个 Issue，涉及项目规划、Bug 追踪和社区互动。
-6. 在 18 个仓库提交了 **37** 次代码。
+6. 在 19 个仓库提交了 **41** 次代码。
 
 ### 📊 与上一个双周对比
 
@@ -60,13 +61,13 @@ XHToken                        █                    1%
 
 | 指标 | 上双周 | 本双周 | 变化 | 趋势 |
 |------|--------|--------|------|------|
-| **总活动量** | 35 | **85** | +143% | 📈 +50 |
+| **总活动量** | 37 | **89** | +141% | 📈 +52 |
 | Pull Request | 12 | 41 | +242% | 📈 +29 |
 | Issue | 3 | 7 | +133% | 📈 +4 |
-| Commit | 20 | 37 | +85% | 📈 +17 |
+| Commit | 22 | 41 | +86% | 📈 +19 |
 
 - 🆕 **新增活跃仓库**：`NVIDIA/TensorRT-LLM`, `a-ghorbani/pocketpal-ai`, `a-ghorbani/pocketpal-device-rules`, `a2aproject/a2a-go`, `agent-substrate/substrate`, `ai-dynamo/grove`, `kubernetes-sigs/controller-runtime`, `kubernetes-sigs/kubebuilder`, `mybigday/llama.rn`, `openenv/OpenEnv`, `prometheus-community/prom-label-proxy`, `prometheus/prometheus`, `pytorch/executorch`
-- ❌ **不再活跃的仓库**：`XHToken/dsh-intelligent-router`, `agentgateway/website`, `aiagentdeveloper-algo/kube-ai`, `kubeai-project/kubeai`, `meta-pytorch/tokenizers`, `vllm-project/aibrix`
+- ❌ **不再活跃的仓库**：`XHToken/dsh-intelligent-router`, `agentgateway/website`, `aiagentdeveloper-algo/kube-ai`, `kubeai-project/kubeai`, `meta-pytorch/tokenizers`, `softwaredev-algo/kube-ai`, `vllm-project/aibrix`
 - ✅ **工作重心稳定**：继续聚焦 **kubernetes-sigs**
 
 ---
@@ -75,10 +76,10 @@ XHToken                        █                    1%
 
 | 指标 | 数量 | 说明 |
 |------|------|------|
-| 📊 **总活动** | **85** | PR + Issue + Commit |
-| 📝 **Pull Request** | 41 | 已合并 29，开放 12 |
+| 📊 **总活动** | **89** | PR + Issue + Commit |
+| 📝 **Pull Request** | 41 | 已合并 30，开放 11 |
 | 📋 **Issue** | 7 | 创建 Issue |
-| 💻 **Commit** | 37 | 代码提交 |
+| 💻 **Commit** | 41 | 代码提交 |
 
 ---
 
@@ -86,18 +87,18 @@ XHToken                        █                    1%
 
 | 日期 | 活动数 | 活跃度 | 主要工作 |
 |------|--------|--------|----------|
-| **2026-10-26（一）** | **12** | ████████████ | 12 项活动（dongjiang1989/dongjiang1989, kubernetes-sigs/controller-runtime), kubernetes-sigs/controller-tools)） |
-| **2026-10-27（二）** | **8** | ████████ | 8 项活动（agent-substrate/substrate), a2aproject/a2a-go), agentgateway/agentgateway)） |
-| **2026-10-28（三）** | **6** | ██████ | 6 项活动（XHToken/Spark-X2.6, prometheus-operator/prometheus-operator), a-ghorbani/pocketpal-device-rules)） |
-| **2026-10-29（四）** | **9** | █████████ | 9 项活动（prometheus-operator/prometheus-operator), prometheus-operator/prometheus-operator, BRIDGE-ALLAH/MW-GATEWAY） |
+| **2026-10-26（一）** | **13** | █████████████ | 13 项活动（kubernetes-sigs/controller-runtime), kubernetes-sigs/controller-tools, agentgateway/agentgateway） |
+| **2026-10-27（二）** | **8** | ████████ | 8 项活动（a2aproject/a2a-go), kubernetes-sigs/agent-sandbox), agent-substrate/substrate)） |
+| **2026-10-28（三）** | **6** | ██████ | 6 项活动（a-ghorbani/pocketpal-device-rules, prometheus-operator/prometheus-operator, a-ghorbani/pocketpal-device-rules)） |
+| **2026-10-29（四）** | **10** | ██████████ | 10 项活动（mybigday/llama.rn), prometheus-operator/prometheus-operator, agentgateway/agentgateway） |
 | 2026-10-30（五） | 2 | ██░░░ | mybigday/llama.rn: feat: sync llama.cpp to v0.8.0 ; kubernetes-sigs/agent-sandbox: examples: Add an ex |
 | 2026-10-31（六） | 1 | █░░░░ | pytorch/executorch: feat(example): Add Spark-X2.6  |
 | 2026-11-01（日） | 0 | ░░░░░ | — |
-| **2026-11-02（一）** | **11** | ███████████ | 11 项活动（prometheus-operator/prometheus-operator), goodfire-ai/dynamo-goodfire, agentgateway/agentgateway)） |
-| 2026-11-03（二） | 4 | ████░ | 4 项活动（BRIDGE-ALLAH/MW-GATEWAY, agentgateway/agentgateway） |
-| **2026-11-04（三）** | **7** | ███████ | 7 项活动（openenv/OpenEnv), kubernetes-sigs/kubebuilder), NVIDIA/TensorRT-LLM)） |
-| **2026-11-05（四）** | **17** | █████████████████ | 17 项活动（prometheus-operator/prometheus-operator), a2aproject/a2a-go), openenv/OpenEnv） |
-| **2026-11-06（五）** | **7** | ███████ | 7 项活动（prometheus-community/prom-label-proxy, prometheus-operator/prometheus-operator), prometheus-community/prom-label-proxy)） |
+| **2026-11-02（一）** | **11** | ███████████ | 11 项活动（ai-dynamo/dynamo, prometheus-operator/prometheus-operator, goodfire-ai/dynamo-goodfire） |
+| **2026-11-03（二）** | **6** | ██████ | 6 项活动（BRIDGE-ALLAH/MW-GATEWAY, agentgateway/agentgateway, rickmwas/t-aegis） |
+| **2026-11-04（三）** | **7** | ███████ | 7 项活动（openenv/OpenEnv), kubernetes-sigs/kubebuilder), ai-dynamo/dynamo)） |
+| **2026-11-05（四）** | **17** | █████████████████ | 17 项活动（openenv/OpenEnv, a2aproject/a2a-go, prometheus/prometheus)） |
+| **2026-11-06（五）** | **7** | ███████ | 7 项活动（prometheus-operator/prometheus-operator, prometheus-community/prom-label-proxy, prometheus-operator/prometheus-operator)） |
 | 2026-11-07（六） | 1 | █░░░░ | kubernetes-sigs/agent-sandbox: fix(sandbox-router) |
 | 2026-11-08（日） | 0 | ░░░░░ | — |
 
@@ -111,24 +112,25 @@ XHToken                        █                    1%
 
 | 组织 | 活动数 | 占比 | 核心仓库 | 贡献类型 |
 |------|--------|------|----------|----------|
-| kubernetes-sigs | 17 | 20.0% | kubernetes-sigs/agent-sandbox(11), kubernetes-sigs/kubebuilder(2), kubernetes-sigs/controller-runtime(2) | PR, Push |
-| ai-dynamo | 14 | 16.5% | ai-dynamo/dynamo(8), ai-dynamo/grove(6) | Issue, PR, Push |
-| prometheus-operator | 13 | 15.3% | prometheus-operator/prometheus-operator(13) | PR, Push |
-| agentgateway | 9 | 10.6% | agentgateway/agentgateway(9) | PR, Push |
-| a2aproject | 5 | 5.9% | a2aproject/a2a-go(5) | PR, Push |
-| prometheus-community | 4 | 4.7% | prometheus-community/prom-label-proxy(4) | PR, Push |
-| BRIDGE-ALLAH | 4 | 4.7% | BRIDGE-ALLAH/MW-GATEWAY(4) | Push |
-| openenv | 3 | 3.5% | openenv/OpenEnv(3) | PR, Push |
-| a-ghorbani | 3 | 3.5% | a-ghorbani/pocketpal-device-rules(2), a-ghorbani/pocketpal-ai(1) | Issue, PR, Push |
-| mybigday | 2 | 2.4% | mybigday/llama.rn(2) | PR, Push |
-| pytorch | 2 | 2.4% | pytorch/executorch(2) | PR, Push |
-| agent-substrate | 2 | 2.4% | agent-substrate/substrate(2) | PR |
-| dongjiang1989 | 2 | 2.4% | dongjiang1989/dongjiang1989(2) | Push |
-| prometheus | 1 | 1.2% | prometheus/prometheus(1) | PR |
-| NVIDIA | 1 | 1.2% | NVIDIA/TensorRT-LLM(1) | PR |
-| selectriclee | 1 | 1.2% | selectriclee/dynamo-duru(1) | Push |
-| goodfire-ai | 1 | 1.2% | goodfire-ai/dynamo-goodfire(1) | Push |
-| XHToken | 1 | 1.2% | XHToken/Spark-X2.6(1) | Push |
+| kubernetes-sigs | 17 | 19.1% | kubernetes-sigs/agent-sandbox(11), kubernetes-sigs/kubebuilder(2), kubernetes-sigs/controller-runtime(2) | PR, Push |
+| ai-dynamo | 14 | 15.7% | ai-dynamo/dynamo(8), ai-dynamo/grove(6) | Issue, PR, Push |
+| prometheus-operator | 13 | 14.6% | prometheus-operator/prometheus-operator(13) | PR, Push |
+| agentgateway | 9 | 10.1% | agentgateway/agentgateway(9) | PR, Push |
+| a2aproject | 5 | 5.6% | a2aproject/a2a-go(5) | PR, Push |
+| prometheus-community | 4 | 4.5% | prometheus-community/prom-label-proxy(4) | PR, Push |
+| BRIDGE-ALLAH | 4 | 4.5% | BRIDGE-ALLAH/MW-GATEWAY(4) | Push |
+| rickmwas | 4 | 4.5% | rickmwas/t-aegis(4) | Push |
+| openenv | 3 | 3.4% | openenv/OpenEnv(3) | PR, Push |
+| a-ghorbani | 3 | 3.4% | a-ghorbani/pocketpal-device-rules(2), a-ghorbani/pocketpal-ai(1) | Issue, PR, Push |
+| mybigday | 2 | 2.2% | mybigday/llama.rn(2) | PR, Push |
+| pytorch | 2 | 2.2% | pytorch/executorch(2) | PR, Push |
+| agent-substrate | 2 | 2.2% | agent-substrate/substrate(2) | PR |
+| dongjiang1989 | 2 | 2.2% | dongjiang1989/dongjiang1989(2) | Push |
+| prometheus | 1 | 1.1% | prometheus/prometheus(1) | PR |
+| NVIDIA | 1 | 1.1% | NVIDIA/TensorRT-LLM(1) | PR |
+| selectriclee | 1 | 1.1% | selectriclee/dynamo-duru(1) | Push |
+| goodfire-ai | 1 | 1.1% | goodfire-ai/dynamo-goodfire(1) | Push |
+| XHToken | 1 | 1.1% | XHToken/Spark-X2.6(1) | Push |
 
 ### 4.2 仓库详细 Top 10
 
@@ -142,8 +144,8 @@ XHToken                        █                    1%
 | 6 | **a2aproject/a2a-go** | 5 | 3 | 0 | 2 | PR #531: feat(a2aclient): announce A2A-Version on ; PR #497: fix(a2aclient): honor API key security sc; PR #496: feat(a2asrv): agent card HTTP caching (ET |
 | 7 | **prometheus-community/prom-label-proxy** | 4 | 2 | 0 | 2 | PR #455: chore: switch gomod dependabot schedule t; PR #454: build: support Prometheus v0.316.0; Commit: chore: switch gomod dependabot schedule to |
 | 8 | **BRIDGE-ALLAH/MW-GATEWAY** | 4 | 0 | 0 | 4 | Commit: feat(llm): support the ultrafast pricing t; Commit: cel-fork: add missing README.md symlink ta; Commit: llm: send thinkingLevel instead of thinkin |
-| 9 | **openenv/OpenEnv** | 3 | 2 | 0 | 1 | PR #1558: fix: harden HFSandboxProvider local auth; PR #1556: feat: add AgentSandboxProvider for kuber; Commit: fix: harden HFSandboxProvider local auth p |
-| 10 | **kubernetes-sigs/kubebuilder** | 2 | 1 | 0 | 1 | PR #6156: ✨ (go/v4): upgrade golangci-lint to v2.1; Commit: ✨ (go/v4): upgrade golangci-lint to v2.15. |
+| 9 | **rickmwas/t-aegis** | 4 | 0 | 0 | 4 | Commit: feat(llm): support the ultrafast pricing t; Commit: cel-fork: add missing README.md symlink ta; Commit: llm: send thinkingLevel instead of thinkin |
+| 10 | **openenv/OpenEnv** | 3 | 2 | 0 | 1 | PR #1558: fix: harden HFSandboxProvider local auth; PR #1556: feat: add AgentSandboxProvider for kuber; Commit: fix: harden HFSandboxProvider local auth p |
 
 ---
 
@@ -170,18 +172,19 @@ XHToken                        █                    1%
 | 15 | kubernetes-sigs/agent-sandbox | [#2100](https://github.com/kubernetes-sigs/agent-sandbox/pull/2100) | examples: Add an example that runs the OpenCode coding agent in a sand | ✅ 已合并 |
 | 16 | prometheus-operator/prometheus-operator | [#8924](https://github.com/prometheus-operator/prometheus-operator/pull/8924) | Bump thanos version to v0.42.5 | ✅ 已合并 |
 | 17 | mybigday/llama.rn | [#423](https://github.com/mybigday/llama.rn/pull/423) | feat: sync llama.cpp to v0.8.0 & port its new decision models | ✅ 已合并 |
-| 18 | pytorch/executorch | [#24271](https://github.com/pytorch/executorch/pull/24271) | feat(example): Add Spark-X2.6 1.7B and 4B model support | ✅ 已合并 |
-| 19 | prometheus-operator/prometheus-operator | [#8923](https://github.com/prometheus-operator/prometheus-operator/pull/8923) | Bump prometheus lts version to v3.13.5 | ✅ 已合并 |
-| 20 | a-ghorbani/pocketpal-device-rules | [#11](https://github.com/a-ghorbani/pocketpal-device-rules/pull/11) | feat: Spark-X2.6 in iOS/Android v2 (mid/high 1.7B, flagship 4B), gated | ✅ 已合并 |
-| 21 | a2aproject/a2a-go | [#497](https://github.com/a2aproject/a2a-go/pull/497) | fix(a2aclient): honor API key security scheme Location | ✅ 已合并 |
-| 22 | a2aproject/a2a-go | [#496](https://github.com/a2aproject/a2a-go/pull/496) | feat(a2asrv): agent card HTTP caching (ETag/304, opt-in Cache-Control) | ✅ 已合并 |
-| 23 | kubernetes-sigs/agent-sandbox | [#2073](https://github.com/kubernetes-sigs/agent-sandbox/pull/2073) | Add dongjiang1989 to internal/metrics and packages/sandboxd OWNERS | 🔒 已关闭 |
-| 24 | agentgateway/agentgateway | [#4172](https://github.com/agentgateway/agentgateway/pull/4172) | config: keep the hybrid Postgres LISTEN connection alive to bound conf | ✅ 已合并 |
-| 25 | agentgateway/agentgateway | [#4151](https://github.com/agentgateway/agentgateway/pull/4151) | llm: send thinkingLevel instead of thinkingBudget for gemma-4 and gemi | ✅ 已合并 |
-| 26 | ai-dynamo/dynamo | [#17304](https://github.com/ai-dynamo/dynamo/pull/17304) | feat(operator): add dynamo_operator_build_info metric | ✅ 已合并 |
-| 27 | kubernetes-sigs/controller-runtime | [#3626](https://github.com/kubernetes-sigs/controller-runtime/pull/3626) | 🌱 Update golangci-lint to v2.15.0 | ✅ 已合并 |
-| 28 | kubernetes-sigs/controller-tools | [#1496](https://github.com/kubernetes-sigs/controller-tools/pull/1496) | 🌱 Upgrade golangci-lint to v2.15.0 | ✅ 已合并 |
-| 29 | kubernetes-sigs/agent-sandbox | [#2064](https://github.com/kubernetes-sigs/agent-sandbox/pull/2064) | feat(examples): add deepagents example | ✅ 已合并 |
+| 18 | ai-dynamo/dynamo | [#17571](https://github.com/ai-dynamo/dynamo/pull/17571) | docs(examples): add out-of-tree vLLM plugin deployment recipe (e.g. Sp | 🔒 已关闭 |
+| 19 | pytorch/executorch | [#24271](https://github.com/pytorch/executorch/pull/24271) | feat(example): Add Spark-X2.6 1.7B and 4B model support | ✅ 已合并 |
+| 20 | prometheus-operator/prometheus-operator | [#8923](https://github.com/prometheus-operator/prometheus-operator/pull/8923) | Bump prometheus lts version to v3.13.5 | ✅ 已合并 |
+| 21 | a-ghorbani/pocketpal-device-rules | [#11](https://github.com/a-ghorbani/pocketpal-device-rules/pull/11) | feat: Spark-X2.6 in iOS/Android v2 (mid/high 1.7B, flagship 4B), gated | ✅ 已合并 |
+| 22 | a2aproject/a2a-go | [#497](https://github.com/a2aproject/a2a-go/pull/497) | fix(a2aclient): honor API key security scheme Location | ✅ 已合并 |
+| 23 | a2aproject/a2a-go | [#496](https://github.com/a2aproject/a2a-go/pull/496) | feat(a2asrv): agent card HTTP caching (ETag/304, opt-in Cache-Control) | ✅ 已合并 |
+| 24 | kubernetes-sigs/agent-sandbox | [#2073](https://github.com/kubernetes-sigs/agent-sandbox/pull/2073) | Add dongjiang1989 to internal/metrics and packages/sandboxd OWNERS | 🔒 已关闭 |
+| 25 | agentgateway/agentgateway | [#4172](https://github.com/agentgateway/agentgateway/pull/4172) | config: keep the hybrid Postgres LISTEN connection alive to bound conf | ✅ 已合并 |
+| 26 | agentgateway/agentgateway | [#4151](https://github.com/agentgateway/agentgateway/pull/4151) | llm: send thinkingLevel instead of thinkingBudget for gemma-4 and gemi | ✅ 已合并 |
+| 27 | ai-dynamo/dynamo | [#17304](https://github.com/ai-dynamo/dynamo/pull/17304) | feat(operator): add dynamo_operator_build_info metric | ✅ 已合并 |
+| 28 | kubernetes-sigs/controller-runtime | [#3626](https://github.com/kubernetes-sigs/controller-runtime/pull/3626) | 🌱 Update golangci-lint to v2.15.0 | ✅ 已合并 |
+| 29 | kubernetes-sigs/controller-tools | [#1496](https://github.com/kubernetes-sigs/controller-tools/pull/1496) | 🌱 Upgrade golangci-lint to v2.15.0 | ✅ 已合并 |
+| 30 | kubernetes-sigs/agent-sandbox | [#2064](https://github.com/kubernetes-sigs/agent-sandbox/pull/2064) | feat(examples): add deepagents example | ✅ 已合并 |
 
 ### 5.2 进行中 / 开放的 PR 🔄
 
@@ -195,10 +198,9 @@ XHToken                        █                    1%
 | 6 | ai-dynamo/grove | [#976](https://github.com/ai-dynamo/grove/pull/976) | Bump k8s.io/* to v0.37.2 and regenerate CRDs | 🔄 开放 |
 | 7 | NVIDIA/TensorRT-LLM | [#21630](https://github.com/NVIDIA/TensorRT-LLM/pull/21630) | [None][feat] Support Spark-X2.5/X2.6 (Spark2_5ForCausalLM) in PyTorch  | 🔄 开放 |
 | 8 | openenv/OpenEnv | [#1556](https://github.com/openenv/OpenEnv/pull/1556) | feat: add AgentSandboxProvider for kubernetes-sigs agent-sandbox | 🔄 开放 |
-| 9 | ai-dynamo/dynamo | [#17571](https://github.com/ai-dynamo/dynamo/pull/17571) | docs(examples): add out-of-tree vLLM plugin deployment recipe (e.g. Sp | 🔄 开放 |
-| 10 | agent-substrate/substrate | [#3305](https://github.com/agent-substrate/substrate/pull/3305) | ateapi: reject policy members that exceed OpenFGA's 512-byte user limi | 🔄 开放 |
-| 11 | agent-substrate/substrate | [#3304](https://github.com/agent-substrate/substrate/pull/3304) | ateapi: fix name the target template UID in the source Tag mismatch er | 🔄 开放 |
-| 12 | kubernetes-sigs/agent-sandbox | [#2072](https://github.com/kubernetes-sigs/agent-sandbox/pull/2072) | docs(kep-539.2): add exit event retention, Wait RPC, and detached proc | 🔄 开放 |
+| 9 | agent-substrate/substrate | [#3305](https://github.com/agent-substrate/substrate/pull/3305) | ateapi: reject policy members that exceed OpenFGA's 512-byte user limi | 🔄 开放 |
+| 10 | agent-substrate/substrate | [#3304](https://github.com/agent-substrate/substrate/pull/3304) | CreateActor names the requested template UID when the source tag does  | 🔄 开放 |
+| 11 | kubernetes-sigs/agent-sandbox | [#2072](https://github.com/kubernetes-sigs/agent-sandbox/pull/2072) | docs(kep-539.2): add exit event retention, Wait RPC, and detached proc | 🔄 开放 |
 
 ---
 
@@ -285,6 +287,7 @@ XHToken                        █                    1%
 | kubernetes-sigs/agent-sandbox | 5 | 2026-10-27 | feat(sandboxd): add FileWatcherService for real-ti; feat(sandbox-router): transcode gRPC-Web for brows; examples: Add an example that runs the OpenCode co |
 | agentgateway/agentgateway | 4 | 2026-11-03 | feat(llm): support the ultrafast pricing tier for ; cel-fork: add missing README.md symlink target (#4; build: update golangci-lint to v2.15.0 and kube-ap |
 | BRIDGE-ALLAH/MW-GATEWAY | 4 | 2026-11-03 | feat(llm): support the ultrafast pricing tier for ; cel-fork: add missing README.md symlink target (#4; llm: send thinkingLevel instead of thinkingBudget  |
+| rickmwas/t-aegis | 4 | 2026-11-03 | feat(llm): support the ultrafast pricing tier for ; cel-fork: add missing README.md symlink target (#4; llm: send thinkingLevel instead of thinkingBudget  |
 | prometheus-community/prom-label-proxy | 2 | 2026-11-06 | chore: switch gomod dependabot schedule to weekly ; build: support Prometheus v0.316.0 |
 | a2aproject/a2a-go | 2 | 2026-11-05 | feat(a2asrv): agent card HTTP caching (ETag/304, o; fix(a2aclient): honor API key security scheme Loca |
 | dongjiang1989/dongjiang1989 | 2 | 2026-10-26 | feat: add auto-updating CNCF DevStats badge; Update README.md |
@@ -323,4 +326,4 @@ XHToken                        █                    1%
 
 ---
 
-*报告生成时间：2026-12-14 | 数据来源：GitHub Search API, Events API*
+*报告生成时间：2026-12-21 | 数据来源：GitHub Search API, Events API*

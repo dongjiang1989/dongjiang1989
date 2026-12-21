@@ -5,7 +5,7 @@
 > **身份**：Baidu && Alibaba && DiDi && Huawei | Beijing
 > **简介**：I like share！
 @prometheus & @agentgateway & @kubernetes-sigs team member. @ai-dynamo contributor
-> **公开仓库数**：270 | **Followers**：108 | **Following**：33
+> **公开仓库数**：270 | **Followers**：110 | **Following**：33
 
 ---
 
@@ -71,11 +71,11 @@ shrutiyam-glitch               █                    4%
 
 | 日期 | 活动数 | 活跃度 | 主要工作 |
 |------|--------|--------|----------|
-| **2026-03-02（一）** | **5** | █████ | 5 项活动（kaicontext-lab/replay-prometheus-operator-0y1j6b, prometheus-operator/prometheus-operator), prometheus-operator/prometheus-operator） |
+| **2026-03-02（一）** | **5** | █████ | 5 项活动（prometheus-operator/prometheus-operator), kaicontext-lab/replay-prometheus-operator-dwi1in, kaicontext-lab/replay-prometheus-operator-0y1j6b） |
 | 2026-03-03（二） | 4 | ████░ | 4 项活动（prometheus-operator/prometheus-operator, kaicontext-lab/replay-prometheus-operator-dwi1in, kaicontext-lab/replay-prometheus-operator-0y1j6b） |
 | 2026-03-04（三） | 0 | ░░░░░ | — |
-| 2026-03-05（四） | 4 | ████░ | 4 项活动（kaicontext-lab/replay-prometheus-operator-0y1j6b, prometheus-operator/prometheus-operator), prometheus-operator/prometheus-operator） |
-| **2026-03-06（五）** | **8** | ████████ | 8 项活动（jacobsee/usr-kubernetes-sigs-controller-tools, kubernetes-sigs/controller-runtime), kubernetes-sigs/controller-tools)） |
+| 2026-03-05（四） | 4 | ████░ | 4 项活动（prometheus-operator/prometheus-operator), kaicontext-lab/replay-prometheus-operator-dwi1in, kaicontext-lab/replay-prometheus-operator-0y1j6b） |
+| **2026-03-06（五）** | **8** | ████████ | 8 项活动（kubernetes-sigs/controller-runtime), jacobsee/usr-kubernetes-sigs-controller-tools, kubernetes-sigs/controller-tools） |
 | 2026-03-07（六） | 0 | ░░░░░ | — |
 | 2026-03-08（日） | 0 | ░░░░░ | — |
 | 2026-03-09（一） | 2 | ██░░░ | kubernetes-sigs/controller-runtime: update fix lin; kubernetes-sigs/controller-runtime: fix by coderev |
@@ -220,4 +220,4 @@ shrutiyam-glitch               █                    4%
 
 ---
 
-*报告生成时间：2026-12-14 | 数据来源：GitHub Search API, Events API*
+*报告生成时间：2026-12-21 | 数据来源：GitHub Search API, Events API*

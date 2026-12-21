@@ -5,7 +5,7 @@
 > **身份**：Baidu && Alibaba && DiDi && Huawei | Beijing
 > **简介**：I like share！
 @prometheus & @agentgateway & @kubernetes-sigs team member. @ai-dynamo contributor
-> **公开仓库数**：270 | **Followers**：108 | **Following**：33
+> **公开仓库数**：270 | **Followers**：110 | **Following**：33
 
 ---
 
@@ -76,13 +76,13 @@ dongjiang1989                  █                    3%
 | 2025-06-24（二） | 2 | ██░░░ | PR #1746 (apecloud/kubeblocks-addons); PR #1743 (apecloud/kubeblocks-addons) |
 | 2025-06-25（三） | 2 | ██░░░ | PR #3243 (kubernetes-sigs/controller-runtime); kubernetes-sigs/controller-runtime: fix priority q |
 | 2025-06-26（四） | 0 | ░░░░░ | — |
-| **2025-06-27（五）** | **6** | ██████ | 6 项活动（jacobsee/usr-kubernetes-sigs-controller-tools, kubernetes-sigs/controller-tools), apecloud/kubeblocks-addons)） |
+| **2025-06-27（五）** | **6** | ██████ | 6 项活动（jacobsee/usr-kubernetes-sigs-controller-tools, kubernetes-sigs/controller-tools, apecloud/kubeblocks-addons)） |
 | 2025-06-28（六） | 0 | ░░░░░ | — |
 | 2025-06-29（日） | 0 | ░░░░░ | — |
-| 2025-06-30（一） | 4 | ████░ | 4 项活动（kaicontext-lab/replay-prometheus-operator-0y1j6b, prometheus-operator/prometheus-operator), prometheus-operator/prometheus-operator） |
-| 2025-07-01（二） | 4 | ████░ | 4 项活动（kaicontext-lab/replay-prometheus-operator-0y1j6b, prometheus-operator/prometheus-operator), prometheus-operator/prometheus-operator） |
-| **2025-07-02（三）** | **7** | ███████ | 7 项活动（solution156/kubeblocks-addons, apecloud/kubeblocks-addons), apecloud/kubeblocks-addons） |
-| 2025-07-03（四） | 4 | ████░ | 4 项活动（kaicontext-lab/replay-prometheus-operator-0y1j6b, prometheus-operator/prometheus-operator), prometheus-operator/prometheus-operator） |
+| 2025-06-30（一） | 4 | ████░ | 4 项活动（prometheus-operator/prometheus-operator), kaicontext-lab/replay-prometheus-operator-dwi1in, kaicontext-lab/replay-prometheus-operator-0y1j6b） |
+| 2025-07-01（二） | 4 | ████░ | 4 项活动（prometheus-operator/prometheus-operator), kaicontext-lab/replay-prometheus-operator-dwi1in, kaicontext-lab/replay-prometheus-operator-0y1j6b） |
+| **2025-07-02（三）** | **7** | ███████ | 7 项活动（apecloud/kubeblocks-addons), solution156/kubeblocks-addons, apecloud/kubeblocks-addons） |
+| 2025-07-03（四） | 4 | ████░ | 4 项活动（prometheus-operator/prometheus-operator), kaicontext-lab/replay-prometheus-operator-dwi1in, kaicontext-lab/replay-prometheus-operator-0y1j6b） |
 | 2025-07-04（五） | 0 | ░░░░░ | — |
 | 2025-07-05（六） | 0 | ░░░░░ | — |
 | 2025-07-06（日） | 0 | ░░░░░ | — |
@@ -229,4 +229,4 @@ dongjiang1989                  █                    3%
 
 ---
 
-*报告生成时间：2026-12-14 | 数据来源：GitHub Search API, Events API*
+*报告生成时间：2026-12-21 | 数据来源：GitHub Search API, Events API*

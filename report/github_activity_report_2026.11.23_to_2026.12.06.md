@@ -5,7 +5,7 @@
 > **身份**：Baidu && Alibaba && DiDi && Huawei | Beijing
 > **简介**：I like share！
 @prometheus & @agentgateway & @kubernetes-sigs team member. @ai-dynamo contributor
-> **公开仓库数**：270 | **Followers**：108 | **Following**：33
+> **公开仓库数**：270 | **Followers**：110 | **Following**：33
 
 ---
 
@@ -15,22 +15,23 @@
 
 | 维度 | 数值 |
 |------|------|
-| 涉及组织数 | **9** 个 |
-| 涉及仓库数 | **10** 个 |
+| 涉及组织数 | **10** 个 |
+| 涉及仓库数 | **11** 个 |
 | Pull Request 数 | **18** 个（已合并 15，开放 3） |
 | Issue 数 | **2** 个 |
-| Commit 数 | **49** 次 |
-| 总活动量 | **69** |
+| Commit 数 | **51** 次 |
+| 总活动量 | **71** |
 
 ### 🎯 工作重心分布
 
 ```
-e2bgateway                     █████████████        68%
-kubernetes-sigs                █                    9%
+e2bgateway                     █████████████        66%
+kubernetes-sigs                █                    8%
 agentgateway                   █                    6%
 prometheus-operator            █                    6%
 ai-dynamo                      █                    4%
 prometheus                     █                    3%
+rickmwas                       █                    3%
 iflytek                        █                    1%
 goodfire-ai                    █                    1%
 dongjiang1989                  █                    1%
@@ -38,12 +39,12 @@ dongjiang1989                  █                    1%
 
 ### 💡 核心总结
 
-1. **e2bgateway** 是最大贡献方向（68%），涉及 2 个仓库，共 47 次活动。
+1. **e2bgateway** 是最大贡献方向（66%），涉及 2 个仓库，共 47 次活动。
 2. 共 **15** 个 PR 已合并，覆盖 6 个仓库。
 3. **3** 个 PR 仍在开放/Review 中。
 4. 活跃高峰出现在 **2026-12-03**（15 次活动），展现了高强度的工作节奏。
 5. 创建了 **2** 个 Issue，涉及项目规划、Bug 追踪和社区互动。
-6. 在 10 个仓库提交了 **49** 次代码。
+6. 在 11 个仓库提交了 **51** 次代码。
 
 ### 📊 与上一个双周对比
 
@@ -51,10 +52,10 @@ dongjiang1989                  █                    1%
 
 | 指标 | 上双周 | 本双周 | 变化 | 趋势 |
 |------|--------|--------|------|------|
-| **总活动量** | 111 | **69** | -38% | 📉 -42 |
+| **总活动量** | 113 | **71** | -37% | 📉 -42 |
 | Pull Request | 35 | 18 | -49% | 📉 -17 |
 | Issue | 31 | 2 | -94% | 📉 -29 |
-| Commit | 45 | 49 | +9% | 📈 +4 |
+| Commit | 47 | 51 | +9% | 📈 +4 |
 
 - 🆕 **新增活跃仓库**：`e2bgateway/agent-operator`, `prometheus/alertmanager`
 - ❌ **不再活跃的仓库**：`agent-substrate/claude-managed-agents`, `e2bgateway/community`, `iflytek/website`, `kubernetes-sigs/controller-tools`, `prometheus-operator/website`, `selectriclee/dynamo-duru`
@@ -66,10 +67,10 @@ dongjiang1989                  █                    1%
 
 | 指标 | 数量 | 说明 |
 |------|------|------|
-| 📊 **总活动** | **69** | PR + Issue + Commit |
+| 📊 **总活动** | **71** | PR + Issue + Commit |
 | 📝 **Pull Request** | 18 | 已合并 15，开放 3 |
 | 📋 **Issue** | 2 | 创建 Issue |
-| 💻 **Commit** | 49 | 代码提交 |
+| 💻 **Commit** | 51 | 代码提交 |
 
 ---
 
@@ -85,12 +86,12 @@ dongjiang1989                  █                    1%
 | 2026-11-28（六） | 0 | ░░░░░ | — |
 | 2026-11-29（日） | 0 | ░░░░░ | — |
 | 2026-11-30（一） | 4 | ████░ | 4 项活动（agentgateway/agentgateway), e2bgateway/e2bgateway, prometheus-operator/prometheus-operator)） |
-| **2026-12-01（二）** | **11** | ███████████ | 11 项活动（kubernetes-sigs/agent-sandbox), e2bgateway/e2bgateway, kubernetes-sigs/agent-sandbox） |
-| **2026-12-02（三）** | **14** | ██████████████ | 14 项活动（e2bgateway/agent-operator, iflytek/Kernel_OpenSource, e2bgateway/agent-operator)） |
-| **2026-12-03（四）** | **15** | ███████████████ | 15 项活动（e2bgateway/agent-operator, e2bgateway/agent-operator)） |
+| **2026-12-01（二）** | **11** | ███████████ | 11 项活动（ai-dynamo/dynamo, e2bgateway/e2bgateway, e2bgateway/agent-operator） |
+| **2026-12-02（三）** | **14** | ██████████████ | 14 项活动（iflytek/Kernel_OpenSource, e2bgateway/agent-operator), e2bgateway/agent-operator） |
+| **2026-12-03（四）** | **15** | ███████████████ | 15 项活动（e2bgateway/agent-operator), e2bgateway/agent-operator） |
 | 2026-12-04（五） | 4 | ████░ | 4 项活动（agentgateway/agentgateway), prometheus-operator/prometheus-operator), prometheus-operator/prometheus-operator） |
-| 2026-12-05（六） | 2 | ██░░░ | agentgateway/agentgateway: fix(mcp): keep upstream; agentgateway/agentgateway: feat(guardrails): per-c |
-| 2026-12-06（日） | 4 | ████░ | 4 项活动（e2bgateway/agent-operator, e2bgateway/agent-operator)） |
+| 2026-12-05（六） | 4 | ████░ | 4 项活动（rickmwas/t-aegis, agentgateway/agentgateway） |
+| 2026-12-06（日） | 4 | ████░ | 4 项活动（e2bgateway/agent-operator), e2bgateway/agent-operator） |
 
 > **活跃高峰**：2026-12-03（15 次活动）为最高峰。
 
@@ -102,12 +103,13 @@ dongjiang1989                  █                    1%
 
 | 组织 | 活动数 | 占比 | 核心仓库 | 贡献类型 |
 |------|--------|------|----------|----------|
-| **e2bgateway** | 47 | 68.1% | e2bgateway/agent-operator(37), e2bgateway/e2bgateway(10) | Issue, PR, Push |
-| kubernetes-sigs | 6 | 8.7% | kubernetes-sigs/agent-sandbox(6) | Issue, PR, Push |
-| agentgateway | 4 | 5.8% | agentgateway/agentgateway(4) | PR, Push |
-| prometheus-operator | 4 | 5.8% | prometheus-operator/prometheus-operator(4) | PR, Push |
-| ai-dynamo | 3 | 4.3% | ai-dynamo/dynamo(3) | PR, Push |
-| prometheus | 2 | 2.9% | prometheus/alertmanager(2) | PR, Push |
+| **e2bgateway** | 47 | 66.2% | e2bgateway/agent-operator(37), e2bgateway/e2bgateway(10) | Issue, PR, Push |
+| kubernetes-sigs | 6 | 8.5% | kubernetes-sigs/agent-sandbox(6) | Issue, PR, Push |
+| agentgateway | 4 | 5.6% | agentgateway/agentgateway(4) | PR, Push |
+| prometheus-operator | 4 | 5.6% | prometheus-operator/prometheus-operator(4) | PR, Push |
+| ai-dynamo | 3 | 4.2% | ai-dynamo/dynamo(3) | PR, Push |
+| prometheus | 2 | 2.8% | prometheus/alertmanager(2) | PR, Push |
+| rickmwas | 2 | 2.8% | rickmwas/t-aegis(2) | Push |
 | iflytek | 1 | 1.4% | iflytek/Kernel_OpenSource(1) | Push |
 | goodfire-ai | 1 | 1.4% | goodfire-ai/dynamo-goodfire(1) | Push |
 | dongjiang1989 | 1 | 1.4% | dongjiang1989/dongjiang1989(1) | Push |
@@ -123,9 +125,9 @@ dongjiang1989                  █                    1%
 | 5 | **prometheus-operator/prometheus-operator** | 4 | 2 | 0 | 2 | PR #9054: chore: Support prometheus LTS version v3; PR #9036: chore: bump alertmanager to v0.35.1; Commit: chore: bump alertmanager to v0.35.1 (#9036 |
 | 6 | **ai-dynamo/dynamo** | 3 | 1 | 0 | 2 | PR #19465: fix(operator): reject compilationCache ; Commit: feat(operator): bump controller-runtime to; Commit: fix(operator): reject compilationCache wit |
 | 7 | **prometheus/alertmanager** | 2 | 1 | 0 | 1 | PR #5762: notify/sns: add support for sigv4 servic; Commit: sns: upgrade sigv4 to v0.5.0 and support S |
-| 8 | **iflytek/Kernel_OpenSource** | 1 | 0 | 0 | 1 | Commit: docs: note that source for other device mo |
-| 9 | **goodfire-ai/dynamo-goodfire** | 1 | 0 | 0 | 1 | Commit: feat(operator): bump controller-runtime to |
-| 10 | **dongjiang1989/dongjiang1989** | 1 | 0 | 0 | 1 | Commit: Update README.md |
+| 8 | **rickmwas/t-aegis** | 2 | 0 | 0 | 2 | Commit: fix(mcp): keep upstream transport failures; Commit: feat(guardrails): per-category severity th |
+| 9 | **iflytek/Kernel_OpenSource** | 1 | 0 | 0 | 1 | Commit: docs: note that source for other device mo |
+| 10 | **goodfire-ai/dynamo-goodfire** | 1 | 0 | 0 | 1 | Commit: feat(operator): bump controller-runtime to |
 
 ---
 
@@ -240,6 +242,7 @@ dongjiang1989                  █                    1%
 | kubernetes-sigs/agent-sandbox | 2 | 2026-11-24 | feat(examples): add openai-managed-agents bridge f; feat(ts-sdk): record discovery, suspend, and resum |
 | ai-dynamo/dynamo | 2 | 2026-11-25 | feat(operator): bump controller-runtime to v0.25.2; fix(operator): reject compilationCache without mou |
 | prometheus-operator/prometheus-operator | 2 | 2026-11-30 | chore: bump alertmanager to v0.35.1 (#9036); chore: add Prometheus v3.13.6 to compatibility mat |
+| rickmwas/t-aegis | 2 | 2026-12-05 | fix(mcp): keep upstream transport failures retryab; feat(guardrails): per-category severity thresholds |
 | prometheus/alertmanager | 1 | 2026-11-27 | sns: upgrade sigv4 to v0.5.0 and support SessionNa |
 | iflytek/Kernel_OpenSource | 1 | 2026-12-02 | docs: note that source for other device models wil |
 | goodfire-ai/dynamo-goodfire | 1 | 2026-11-25 | feat(operator): bump controller-runtime to v0.25.2 |
@@ -264,4 +267,4 @@ dongjiang1989                  █                    1%
 
 ---
 
-*报告生成时间：2026-12-14 | 数据来源：GitHub Search API, Events API*
+*报告生成时间：2026-12-21 | 数据来源：GitHub Search API, Events API*

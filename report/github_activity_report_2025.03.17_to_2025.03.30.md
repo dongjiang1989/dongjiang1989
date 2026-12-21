@@ -5,7 +5,7 @@
 > **身份**：Baidu && Alibaba && DiDi && Huawei | Beijing
 > **简介**：I like share！
 @prometheus & @agentgateway & @kubernetes-sigs team member. @ai-dynamo contributor
-> **公开仓库数**：270 | **Followers**：108 | **Following**：33
+> **公开仓库数**：270 | **Followers**：110 | **Following**：33
 
 ---
 
@@ -93,17 +93,17 @@ cnloxiaoteng-ship-it           █                    1%
 
 | 日期 | 活动数 | 活跃度 | 主要工作 |
 |------|--------|--------|----------|
-| **2025-03-17（一）** | **8** | ████████ | 8 项活动（helm/helm), manisha5986/HELM1, Sanjaykumar2-creator/aispm-test-28） |
-| **2025-03-18（二）** | **23** | ████████████████████ | 23 项活动（manisha5986/HELM1, Sanjaykumar2-creator/aispm-test-28, bhcoder23/volcano） |
-| **2025-03-19（三）** | **8** | ████████ | 8 项活动（Sanjaykumar2-creator/aispm-test-28, sg-scale/helm--v4.0.4, helm/helm） |
-| **2025-03-20（四）** | **11** | ███████████ | 11 项活动（karmada-io/karmada, bhcoder23/volcano, volcano-sh/volcano） |
-| **2025-03-21（五）** | **20** | ████████████████████ | 20 项活动（bhcoder23/volcano, volcano-sh/volcano, GsonZhao/volcano） |
+| **2025-03-17（一）** | **8** | ████████ | 8 项活动（sg-scale/helm--v4.0.4, hoppipolla-dev/helm, helm/helm） |
+| **2025-03-18（二）** | **23** | ████████████████████ | 23 项活动（sg-scale/helm--v4.0.4, volcano-sh/volcano, hoppipolla-dev/helm） |
+| **2025-03-19（三）** | **8** | ████████ | 8 项活动（sg-scale/helm--v4.0.4, hoppipolla-dev/helm, helm/helm） |
+| **2025-03-20（四）** | **11** | ███████████ | 11 项活动（volcano-sh/volcano, bhcoder23/volcano, GsonZhao/volcano） |
+| **2025-03-21（五）** | **20** | ████████████████████ | 20 项活动（volcano-sh/volcano, bhcoder23/volcano, handan-yxh/volcano-old-test） |
 | 2025-03-22（六） | 0 | ░░░░░ | — |
 | 2025-03-23（日） | 0 | ░░░░░ | — |
-| **2025-03-24（一）** | **11** | ███████████ | 11 项活动（kubeservice-stack/network-doctor, prometheus-operator/prometheus-operator), kubeservice-stack/docker-image） |
+| **2025-03-24（一）** | **11** | ███████████ | 11 项活动（prometheus-operator/prometheus-operator), kubeservice-stack/docker-image, kubeservice-stack/network-doctor） |
 | 2025-03-25（二） | 1 | █░░░░ | Issue #532 |
-| **2025-03-26（三）** | **18** | ██████████████████ | 18 项活动（manisha5986/HELM1, Sanjaykumar2-creator/aispm-test-28, kubeservice-stack/echo)） |
-| **2025-03-27（四）** | **6** | ██████ | 6 项活动（kubeservice-stack/lxcfs-webhook), kubeservice-stack/lxcfs-webhook） |
+| **2025-03-26（三）** | **18** | ██████████████████ | 18 项活动（sg-scale/helm--v4.0.4, hoppipolla-dev/helm, Scaling-Smart/prometheus-helm-charts） |
+| **2025-03-27（四）** | **6** | ██████ | 6 项活动（kubeservice-stack/lxcfs-webhook, kubeservice-stack/lxcfs-webhook)） |
 | 2025-03-28（五） | 0 | ░░░░░ | — |
 | 2025-03-29（六） | 0 | ░░░░░ | — |
 | 2025-03-30（日） | 0 | ░░░░░ | — |
@@ -306,4 +306,4 @@ cnloxiaoteng-ship-it           █                    1%
 
 ---
 
-*报告生成时间：2026-12-14 | 数据来源：GitHub Search API, Events API*
+*报告生成时间：2026-12-21 | 数据来源：GitHub Search API, Events API*

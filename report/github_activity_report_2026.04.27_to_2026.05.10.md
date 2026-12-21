@@ -5,7 +5,7 @@
 > **身份**：Baidu && Alibaba && DiDi && Huawei | Beijing
 > **简介**：I like share！
 @prometheus & @agentgateway & @kubernetes-sigs team member. @ai-dynamo contributor
-> **公开仓库数**：270 | **Followers**：108 | **Following**：33
+> **公开仓库数**：270 | **Followers**：110 | **Following**：33
 
 ---
 
@@ -15,12 +15,12 @@
 
 | 维度 | 数值 |
 |------|------|
-| 涉及组织数 | **27** 个 |
-| 涉及仓库数 | **35** 个 |
+| 涉及组织数 | **26** 个 |
+| 涉及仓库数 | **34** 个 |
 | Pull Request 数 | **24** 个（已合并 21，开放 3） |
 | Issue 数 | **3** 个 |
-| Commit 数 | **60** 次 |
-| 总活动量 | **87** |
+| Commit 数 | **59** 次 |
+| 总活动量 | **86** |
 
 ### 🎯 工作重心分布
 
@@ -39,7 +39,6 @@ brandonfang06                  █                    2%
 volcano-sh                     █                    1%
 sunxuewen-rush                 █                    1%
 yyyyhhhh                       █                    1%
-Remedios123                    █                    1%
 tellbom                        █                    1%
 jacobsee                       █                    1%
 guanglechen                    █                    1%
@@ -59,9 +58,9 @@ kubeservice-stack              █                    1%
 1. **prometheus-operator** 是最大贡献方向（14%），涉及 1 个仓库，共 12 次活动。
 2. 共 **21** 个 PR 已合并，覆盖 9 个仓库。
 3. **3** 个 PR 仍在开放/Review 中。
-4. 活跃高峰出现在 **2026-05-07**（32 次活动），展现了高强度的工作节奏。
+4. 活跃高峰出现在 **2026-05-07**（31 次活动），展现了高强度的工作节奏。
 5. 创建了 **3** 个 Issue，涉及项目规划、Bug 追踪和社区互动。
-6. 在 29 个仓库提交了 **60** 次代码。
+6. 在 28 个仓库提交了 **59** 次代码。
 
 ### 📊 与上一个双周对比
 
@@ -69,12 +68,12 @@ kubeservice-stack              █                    1%
 
 | 指标 | 上双周 | 本双周 | 变化 | 趋势 |
 |------|--------|--------|------|------|
-| **总活动量** | 86 | **87** | +1% | 📈 +1 |
+| **总活动量** | 86 | **86** | 0% | ➡️ 持平 |
 | Pull Request | 21 | 24 | +14% | 📈 +3 |
 | Issue | 2 | 3 | +50% | 📈 +1 |
-| Commit | 63 | 60 | -5% | 📉 -3 |
+| Commit | 63 | 59 | -6% | 📉 -4 |
 
-- 🆕 **新增活跃仓库**：`Remedios123/skillhub`, `Wionerlol/SkillHub`, `bohe1026/skillhub`, `brandonfang06/skillhub`, `brandonfang06/skillhub-security`, `erauner12/kagent-detached`, `guanglechen/agenthub-enterprise`, `hnxtcloud/astronhub`, `iflytek/skillhub`, `kagent-dev/kagent`, `kaicontext-lab/replay-kagent-41a0ju`, `kaicontext-lab/replay-kagent-lo52db`, `kubernetes-sigs/controller-runtime`, `kubeservice-stack/echo`, `pingping-nb/skillhub`, `prometheus/alertmanager`, `prometheus/node_exporter`, `prometheus/procfs`, `pukacho/kagent`, `sunxuewen-rush/skillhub`, `tellbom/skillhub`, `velocityX-br/veloxity-trainings`, `volcano-sh/volcano`, `wei-shon/skillhub_delete`, `xiaoyaosanshi/skillhub`, `yun-zhi-ztl/yunzhi-skillhub`, `yyyyhhhh/tianma-skillhub`, `zhangjun123400/skillhub`
+- 🆕 **新增活跃仓库**：`Wionerlol/SkillHub`, `bohe1026/skillhub`, `brandonfang06/skillhub`, `brandonfang06/skillhub-security`, `erauner12/kagent-detached`, `guanglechen/agenthub-enterprise`, `hnxtcloud/astronhub`, `iflytek/skillhub`, `kagent-dev/kagent`, `kaicontext-lab/replay-kagent-41a0ju`, `kaicontext-lab/replay-kagent-lo52db`, `kubernetes-sigs/controller-runtime`, `kubeservice-stack/echo`, `pingping-nb/skillhub`, `prometheus/alertmanager`, `prometheus/node_exporter`, `prometheus/procfs`, `pukacho/kagent`, `sunxuewen-rush/skillhub`, `tellbom/skillhub`, `velocityX-br/veloxity-trainings`, `volcano-sh/volcano`, `wei-shon/skillhub_delete`, `xiaoyaosanshi/skillhub`, `yun-zhi-ztl/yunzhi-skillhub`, `yyyyhhhh/tianma-skillhub`, `zhangjun123400/skillhub`
 - ❌ **不再活跃的仓库**：`Twigpine/openclaude`, `dongjiang1989/dongjiang1989`, `dongjiang1989/myclawbot`, `dongjiang1989/scumbag`, `iflytek/astron-agent`, `kaicontext-lab/replay-prometheus-operator-dwi1in`, `luxi233/astron-agent`, `shrutiyam-glitch/agent-sandbox-trial`, `ynyyzyrf/astron`
 - 🔄 **工作重心转移**：从 **kubernetes-sigs** 转向 **prometheus-operator**
 
@@ -84,10 +83,10 @@ kubeservice-stack              █                    1%
 
 | 指标 | 数量 | 说明 |
 |------|------|------|
-| 📊 **总活动** | **87** | PR + Issue + Commit |
+| 📊 **总活动** | **86** | PR + Issue + Commit |
 | 📝 **Pull Request** | 24 | 已合并 21，开放 3 |
 | 📋 **Issue** | 3 | 创建 Issue |
-| 💻 **Commit** | 60 | 代码提交 |
+| 💻 **Commit** | 59 | 代码提交 |
 
 ---
 
@@ -97,20 +96,20 @@ kubeservice-stack              █                    1%
 |------|--------|--------|----------|
 | 2026-04-27（一） | 2 | ██░░░ | PR #810 (prometheus/procfs); PR #1759 (kagent-dev/kagent) |
 | 2026-04-28（二） | 3 | ███░░ | PR #706 (kubernetes-sigs/agent-sandbox); PR #705 (kubernetes-sigs/agent-sandbox); PR #704 (kubernetes-sigs/agent-sandbox) |
-| **2026-04-29（三）** | **6** | ██████ | 6 项活动（dongjiang1989/opensearch-api, kubeservice-stack/echo, kaicontext-lab/replay-prometheus-operator-0y1j6b） |
+| **2026-04-29（三）** | **6** | ██████ | 6 项活动（kubeservice-stack/echo, dongjiang1989/opensearch-api, kaicontext-lab/replay-prometheus-operator-0y1j6b） |
 | 2026-04-30（四） | 0 | ░░░░░ | — |
 | 2026-05-01（五） | 0 | ░░░░░ | — |
 | 2026-05-02（六） | 0 | ░░░░░ | — |
 | 2026-05-03（日） | 0 | ░░░░░ | — |
 | 2026-05-04（一） | 2 | ██░░░ | kaicontext-lab/replay-prometheus-operator-0y1j6b: ; prometheus-operator/prometheus-operator: feat: add |
 | 2026-05-05（二） | 3 | ███░░ | PR #8553 (prometheus-operator/prometheus-operator); kaicontext-lab/replay-prometheus-operator-0y1j6b: ; prometheus-operator/prometheus-operator: update go |
-| **2026-05-06（三）** | **10** | ██████████ | 10 项活动（jacobsee/usr-kubernetes-sigs-controller-tools, kubernetes-sigs/kubebuilder), prometheus-operator/prometheus-operator)） |
-| **2026-05-07（四）** | **32** | ████████████████████ | 32 项活动（brandonfang06/skillhub-security, hnxtcloud/astronhub, pingping-nb/skillhub） |
-| **2026-05-08（五）** | **17** | █████████████████ | 17 项活动（erauner12/kagent-detached, kaicontext-lab/replay-kagent-41a0ju, velocityX-br/veloxity-trainings） |
-| **2026-05-09（六）** | **12** | ████████████ | 12 项活动（erauner12/kagent-detached, kaicontext-lab/replay-kagent-41a0ju, velocityX-br/veloxity-trainings） |
+| **2026-05-06（三）** | **10** | ██████████ | 10 项活动（kubernetes-sigs/controller-runtime), kubernetes-sigs/kubebuilder), kubernetes-sigs/controller-tools） |
+| **2026-05-07（四）** | **31** | ████████████████████ | 31 项活动（hnxtcloud/astronhub, xiaoyaosanshi/skillhub, kagent-dev/kagent)） |
+| **2026-05-08（五）** | **17** | █████████████████ | 17 项活动（erauner12/kagent-detached, pukacho/kagent, kagent-dev/kagent） |
+| **2026-05-09（六）** | **12** | ████████████ | 12 项活动（erauner12/kagent-detached, pukacho/kagent, prometheus-operator/prometheus-operator） |
 | 2026-05-10（日） | 0 | ░░░░░ | — |
 
-> **活跃高峰**：2026-05-07（32 次活动）为最高峰。
+> **活跃高峰**：2026-05-07（31 次活动）为最高峰。
 
 ---
 
@@ -120,33 +119,32 @@ kubeservice-stack              █                    1%
 
 | 组织 | 活动数 | 占比 | 核心仓库 | 贡献类型 |
 |------|--------|------|----------|----------|
-| prometheus-operator | 12 | 13.8% | prometheus-operator/prometheus-operator(12) | PR, Push |
-| dongjiang1989 | 12 | 13.8% | dongjiang1989/opensearch-api(12) | Issue, Push |
-| kaicontext-lab | 12 | 13.8% | kaicontext-lab/replay-prometheus-operator-0y1j6b(6), kaicontext-lab/replay-kagent-lo52db(3), kaicontext-lab/replay-kagent-41a0ju(3) | Push |
-| kubernetes-sigs | 9 | 10.3% | kubernetes-sigs/agent-sandbox(4), kubernetes-sigs/controller-tools(2), kubernetes-sigs/controller-runtime(2) | PR, Push |
-| kagent-dev | 8 | 9.2% | kagent-dev/kagent(8) | PR, Push |
-| iflytek | 4 | 4.6% | iflytek/skillhub(4) | Issue, PR, Push |
-| pukacho | 3 | 3.4% | pukacho/kagent(3) | Push |
-| velocityX-br | 3 | 3.4% | velocityX-br/veloxity-trainings(3) | Push |
-| erauner12 | 3 | 3.4% | erauner12/kagent-detached(3) | Push |
-| prometheus | 3 | 3.4% | prometheus/node_exporter(1), prometheus/alertmanager(1), prometheus/procfs(1) | PR |
+| prometheus-operator | 12 | 14.0% | prometheus-operator/prometheus-operator(12) | PR, Push |
+| dongjiang1989 | 12 | 14.0% | dongjiang1989/opensearch-api(12) | Issue, Push |
+| kaicontext-lab | 12 | 14.0% | kaicontext-lab/replay-prometheus-operator-0y1j6b(6), kaicontext-lab/replay-kagent-lo52db(3), kaicontext-lab/replay-kagent-41a0ju(3) | Push |
+| kubernetes-sigs | 9 | 10.5% | kubernetes-sigs/agent-sandbox(4), kubernetes-sigs/controller-tools(2), kubernetes-sigs/controller-runtime(2) | PR, Push |
+| kagent-dev | 8 | 9.3% | kagent-dev/kagent(8) | PR, Push |
+| iflytek | 4 | 4.7% | iflytek/skillhub(4) | Issue, PR, Push |
+| pukacho | 3 | 3.5% | pukacho/kagent(3) | Push |
+| velocityX-br | 3 | 3.5% | velocityX-br/veloxity-trainings(3) | Push |
+| erauner12 | 3 | 3.5% | erauner12/kagent-detached(3) | Push |
+| prometheus | 3 | 3.5% | prometheus/node_exporter(1), prometheus/alertmanager(1), prometheus/procfs(1) | PR |
 | brandonfang06 | 2 | 2.3% | brandonfang06/skillhub(1), brandonfang06/skillhub-security(1) | Push |
-| volcano-sh | 1 | 1.1% | volcano-sh/volcano(1) | PR |
-| sunxuewen-rush | 1 | 1.1% | sunxuewen-rush/skillhub(1) | Push |
-| yyyyhhhh | 1 | 1.1% | yyyyhhhh/tianma-skillhub(1) | Push |
-| Remedios123 | 1 | 1.1% | Remedios123/skillhub(1) | Push |
-| tellbom | 1 | 1.1% | tellbom/skillhub(1) | Push |
-| jacobsee | 1 | 1.1% | jacobsee/usr-kubernetes-sigs-controller-tools(1) | Push |
-| guanglechen | 1 | 1.1% | guanglechen/agenthub-enterprise(1) | Push |
-| pingping-nb | 1 | 1.1% | pingping-nb/skillhub(1) | Push |
-| zhangjun123400 | 1 | 1.1% | zhangjun123400/skillhub(1) | Push |
-| yun-zhi-ztl | 1 | 1.1% | yun-zhi-ztl/yunzhi-skillhub(1) | Push |
-| Wionerlol | 1 | 1.1% | Wionerlol/SkillHub(1) | Push |
-| wei-shon | 1 | 1.1% | wei-shon/skillhub_delete(1) | Push |
-| bohe1026 | 1 | 1.1% | bohe1026/skillhub(1) | Push |
-| xiaoyaosanshi | 1 | 1.1% | xiaoyaosanshi/skillhub(1) | Push |
-| hnxtcloud | 1 | 1.1% | hnxtcloud/astronhub(1) | Push |
-| kubeservice-stack | 1 | 1.1% | kubeservice-stack/echo(1) | Push |
+| volcano-sh | 1 | 1.2% | volcano-sh/volcano(1) | PR |
+| sunxuewen-rush | 1 | 1.2% | sunxuewen-rush/skillhub(1) | Push |
+| yyyyhhhh | 1 | 1.2% | yyyyhhhh/tianma-skillhub(1) | Push |
+| tellbom | 1 | 1.2% | tellbom/skillhub(1) | Push |
+| jacobsee | 1 | 1.2% | jacobsee/usr-kubernetes-sigs-controller-tools(1) | Push |
+| guanglechen | 1 | 1.2% | guanglechen/agenthub-enterprise(1) | Push |
+| pingping-nb | 1 | 1.2% | pingping-nb/skillhub(1) | Push |
+| zhangjun123400 | 1 | 1.2% | zhangjun123400/skillhub(1) | Push |
+| yun-zhi-ztl | 1 | 1.2% | yun-zhi-ztl/yunzhi-skillhub(1) | Push |
+| Wionerlol | 1 | 1.2% | Wionerlol/SkillHub(1) | Push |
+| wei-shon | 1 | 1.2% | wei-shon/skillhub_delete(1) | Push |
+| bohe1026 | 1 | 1.2% | bohe1026/skillhub(1) | Push |
+| xiaoyaosanshi | 1 | 1.2% | xiaoyaosanshi/skillhub(1) | Push |
+| hnxtcloud | 1 | 1.2% | hnxtcloud/astronhub(1) | Push |
+| kubeservice-stack | 1 | 1.2% | kubeservice-stack/echo(1) | Push |
 
 ### 4.2 仓库详细 Top 10
 
@@ -287,7 +285,6 @@ kubeservice-stack              █                    1%
 | kubernetes-sigs/controller-tools | 1 | 2026-05-06 | update golangci-lint to v2.12.1 |
 | iflytek/skillhub | 1 | 2026-05-07 | Merge pull request #391 from dongjiang1989/add-gem |
 | yyyyhhhh/tianma-skillhub | 1 | 2026-05-07 | Merge pull request #391 from dongjiang1989/add-gem |
-| Remedios123/skillhub | 1 | 2026-05-07 | Merge pull request #391 from dongjiang1989/add-gem |
 | tellbom/skillhub | 1 | 2026-05-07 | Merge pull request #391 from dongjiang1989/add-gem |
 | kubernetes-sigs/controller-runtime | 1 | 2026-05-06 | update golangci linter to v2.12.1 |
 | jacobsee/usr-kubernetes-sigs-controller-tools | 1 | 2026-05-06 | update golangci-lint to v2.12.1 |
@@ -318,4 +315,4 @@ kubeservice-stack              █                    1%
 
 ---
 
-*报告生成时间：2026-12-14 | 数据来源：GitHub Search API, Events API*
+*报告生成时间：2026-12-21 | 数据来源：GitHub Search API, Events API*

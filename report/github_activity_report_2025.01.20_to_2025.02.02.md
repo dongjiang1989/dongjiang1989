@@ -5,7 +5,7 @@
 > **身份**：Baidu && Alibaba && DiDi && Huawei | Beijing
 > **简介**：I like share！
 @prometheus & @agentgateway & @kubernetes-sigs team member. @ai-dynamo contributor
-> **公开仓库数**：270 | **Followers**：108 | **Following**：33
+> **公开仓库数**：270 | **Followers**：110 | **Following**：33
 
 ---
 
@@ -76,17 +76,17 @@ jacobsee                       █                    3%
 
 | 日期 | 活动数 | 活跃度 | 主要工作 |
 |------|--------|--------|----------|
-| **2025-01-20（一）** | **5** | █████ | 5 项活动（prometheus-operator/prometheus-operator), kubeflow/mpi-operator), kaicontext-lab/replay-prometheus-operator-dwi1in） |
-| **2025-01-21（二）** | **6** | ██████ | 6 项活动（kubeservice-stack/node-metrics, kubeservice-stack/custom-limit-range, prometheus-operator/prometheus-operator)） |
-| **2025-01-22（三）** | **12** | ████████████ | 12 项活动（jacobsee/usr-kubernetes-sigs-controller-tools, prometheus-operator/prometheus-operator), kubernetes/kubernetes)） |
-| **2025-01-23（四）** | **5** | █████ | 5 项活动（kubernetes-sigs/controller-tools), kubeservice-stack/common, dongjiang1989/customapis） |
+| **2025-01-20（一）** | **5** | █████ | 5 项活动（prometheus-operator/prometheus-operator, kaicontext-lab/replay-prometheus-operator-0y1j6b, kubeflow/mpi-operator)） |
+| **2025-01-21（二）** | **6** | ██████ | 6 项活动（kubeservice-stack/lxcfs-webhook, kubeservice-stack/custom-limit-range, prometheus-operator/prometheus-operator)） |
+| **2025-01-22（三）** | **12** | ████████████ | 12 项活动（kubernetes-sigs/controller-tools, jacobsee/usr-kubernetes-sigs-controller-tools, prometheus-operator/prometheus-operator） |
+| **2025-01-23（四）** | **5** | █████ | 5 项活动（dongjiang1989/customapis, kubeservice-stack/common, kubernetes-sigs/controller-tools)） |
 | 2025-01-24（五） | 0 | ░░░░░ | — |
 | 2025-01-25（六） | 0 | ░░░░░ | — |
 | 2025-01-26（日） | 0 | ░░░░░ | — |
 | 2025-01-27（一） | 0 | ░░░░░ | — |
 | 2025-01-28（二） | 0 | ░░░░░ | — |
 | 2025-01-29（三） | 0 | ░░░░░ | — |
-| **2025-01-30（四）** | **6** | ██████ | 6 项活动（prometheus-operator/prometheus-operator, kaicontext-lab/replay-prometheus-operator-0y1j6b, kaicontext-lab/replay-prometheus-operator-dwi1in） |
+| **2025-01-30（四）** | **6** | ██████ | 6 项活动（kaicontext-lab/replay-prometheus-operator-dwi1in, kaicontext-lab/replay-prometheus-operator-0y1j6b, prometheus-operator/prometheus-operator） |
 | 2025-01-31（五） | 0 | ░░░░░ | — |
 | 2025-02-01（六） | 3 | ███░░ | kaicontext-lab/replay-prometheus-operator-0y1j6b: ; prometheus-operator/prometheus-operator: feat: Add; kaicontext-lab/replay-prometheus-operator-dwi1in:  |
 | 2025-02-02（日） | 0 | ░░░░░ | — |
@@ -246,4 +246,4 @@ jacobsee                       █                    3%
 
 ---
 
-*报告生成时间：2026-12-14 | 数据来源：GitHub Search API, Events API*
+*报告生成时间：2026-12-21 | 数据来源：GitHub Search API, Events API*

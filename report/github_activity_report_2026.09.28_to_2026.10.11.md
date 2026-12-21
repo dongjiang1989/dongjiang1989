@@ -5,7 +5,7 @@
 > **身份**：Baidu && Alibaba && DiDi && Huawei | Beijing
 > **简介**：I like share！
 @prometheus & @agentgateway & @kubernetes-sigs team member. @ai-dynamo contributor
-> **公开仓库数**：270 | **Followers**：108 | **Following**：33
+> **公开仓库数**：270 | **Followers**：110 | **Following**：33
 
 ---
 
@@ -85,10 +85,10 @@ TejasweeSulekh                 █                    3%
 | 2026-10-04（日） | 0 | ░░░░░ | — |
 | 2026-10-05（一） | 0 | ░░░░░ | — |
 | 2026-10-06（二） | 0 | ░░░░░ | — |
-| 2026-10-07（三） | 4 | ████░ | 4 项活动（pytorch/executorch), iflytek/website, iflytek/website)） |
+| 2026-10-07（三） | 4 | ████░ | 4 项活动（iflytek/website), pytorch/executorch), iflytek/website） |
 | 2026-10-08（四） | 2 | ██░░░ | PR #8871 (prometheus-operator/prometheus-operator); prometheus-operator/prometheus-operator: update pr |
-| **2026-10-09（五）** | **8** | ████████ | 8 项活动（e2bgateway/e2bgateway, prometheus-operator/prometheus-operator), agentgateway/agentgateway)） |
-| **2026-10-10（六）** | **21** | ████████████████████ | 21 项活动（e2bgateway/e2bgateway, iflytek/website), kubernetes-sigs/controller-runtime)） |
+| **2026-10-09（五）** | **8** | ████████ | 8 项活动（e2bgateway/e2bgateway, prometheus-operator/prometheus-operator, prometheus-operator/prometheus-operator)） |
+| **2026-10-10（六）** | **21** | ████████████████████ | 21 项活动（iflytek/website), agentgateway/website, kubernetes-sigs/controller-runtime)） |
 | 2026-10-11（日） | 0 | ░░░░░ | — |
 
 > **活跃高峰**：2026-10-10（21 次活动）为最高峰。
@@ -258,4 +258,4 @@ TejasweeSulekh                 █                    3%
 
 ---
 
-*报告生成时间：2026-12-14 | 数据来源：GitHub Search API, Events API*
+*报告生成时间：2026-12-21 | 数据来源：GitHub Search API, Events API*

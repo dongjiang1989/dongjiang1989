@@ -5,7 +5,7 @@
 > **身份**：Baidu && Alibaba && DiDi && Huawei | Beijing
 > **简介**：I like share！
 @prometheus & @agentgateway & @kubernetes-sigs team member. @ai-dynamo contributor
-> **公开仓库数**：270 | **Followers**：108 | **Following**：33
+> **公开仓库数**：270 | **Followers**：110 | **Following**：33
 
 ---
 
@@ -94,16 +94,16 @@ kev1N916                       █                    1%
 | 日期 | 活动数 | 活跃度 | 主要工作 |
 |------|--------|--------|----------|
 | 2025-04-14（一） | 2 | ██░░░ | PR #2833 (apache/dubbo-go); PR #2831 (apache/dubbo-go) |
-| **2025-04-15（二）** | **5** | █████ | 5 项活动（kubeservice-stack/node-metrics), kubeservice-stack/node-metrics, NVIDIA/k8s-device-plugin)） |
-| **2025-04-16（三）** | **8** | ████████ | 8 项活动（kubeservice-stack/kubservice-charts, kubegems/modelx), kubeservice-stack/custom-limit-range） |
-| **2025-04-17（四）** | **13** | █████████████ | 13 项活动（kubeservice-stack/kubservice-charts, manisha5986/HELM1, Sanjaykumar2-creator/aispm-test-28） |
-| **2025-04-18（五）** | **19** | ███████████████████ | 19 项活动（helm/helm), manisha5986/HELM1, Sanjaykumar2-creator/aispm-test-28） |
+| **2025-04-15（二）** | **5** | █████ | 5 项活动（kubeservice-stack/node-metrics, NVIDIA/k8s-device-plugin), kubeservice-stack/node-metrics)） |
+| **2025-04-16（三）** | **8** | ████████ | 8 项活动（kubeservice-stack/modelx), kubegems/modelx), kubeservice-stack/custom-limit-range） |
+| **2025-04-17（四）** | **13** | █████████████ | 13 项活动（sg-scale/helm--v4.0.4, hoppipolla-dev/helm, helm/helm） |
+| **2025-04-18（五）** | **19** | ███████████████████ | 19 项活动（sg-scale/helm--v4.0.4, volcano-sh/volcano, hoppipolla-dev/helm） |
 | 2025-04-19（六） | 0 | ░░░░░ | — |
 | 2025-04-20（日） | 0 | ░░░░░ | — |
-| **2025-04-21（一）** | **9** | █████████ | 9 项活动（kubeservice-stack/kubservice-charts, prometheus-operator/prometheus-operator), kaicontext-lab/replay-prometheus-operator-dwi1in） |
+| **2025-04-21（一）** | **9** | █████████ | 9 项活动（prometheus-operator/prometheus-operator, kaicontext-lab/replay-prometheus-operator-0y1j6b, prometheus-operator/prometheus-operator)） |
 | 2025-04-22（二） | 1 | █░░░░ | PR #7478 (prometheus-operator/prometheus-operator) |
 | 2025-04-23（三） | 1 | █░░░░ | PR #7480 (prometheus-operator/prometheus-operator) |
-| **2025-04-24（四）** | **11** | ███████████ | 11 项活动（prometheus-operator/prometheus-operator), thanos-io/thanos), kaicontext-lab/replay-prometheus-operator-dwi1in） |
+| **2025-04-24（四）** | **11** | ███████████ | 11 项活动（prometheus-operator/prometheus-operator, thanos-io/thanos), kaicontext-lab/replay-prometheus-operator-0y1j6b） |
 | 2025-04-25（五） | 0 | ░░░░░ | — |
 | 2025-04-26（六） | 0 | ░░░░░ | — |
 | 2025-04-27（日） | 0 | ░░░░░ | — |
@@ -308,4 +308,4 @@ kev1N916                       █                    1%
 
 ---
 
-*报告生成时间：2026-12-14 | 数据来源：GitHub Search API, Events API*
+*报告生成时间：2026-12-21 | 数据来源：GitHub Search API, Events API*

@@ -5,7 +5,7 @@
 > **身份**：Baidu && Alibaba && DiDi && Huawei | Beijing
 > **简介**：I like share！
 @prometheus & @agentgateway & @kubernetes-sigs team member. @ai-dynamo contributor
-> **公开仓库数**：270 | **Followers**：108 | **Following**：33
+> **公开仓库数**：270 | **Followers**：110 | **Following**：33
 
 ---
 
@@ -81,15 +81,15 @@ Annie-Summer                   █                    4%
 |------|--------|--------|----------|
 | 2026-01-05（一） | 0 | ░░░░░ | — |
 | 2026-01-06（二） | 0 | ░░░░░ | — |
-| 2026-01-07（三） | 4 | ████░ | 4 项活动（grafana/grafana), kubeservice-stack/lxcfs-webhook), kubeservice-stack/lxcfs-webhook） |
+| 2026-01-07（三） | 4 | ████░ | 4 项活动（kubeservice-stack/lxcfs-webhook, kubeservice-stack/lxcfs-webhook), grafana/grafana)） |
 | 2026-01-08（四） | 1 | █░░░░ | kubeservice-stack/lxcfs-webhook: Update release.ya |
-| **2026-01-09（五）** | **5** | █████ | 5 项活动（prometheus/procfs), prometheus-operator/prometheus-operator), kaicontext-lab/replay-prometheus-operator-dwi1in） |
+| **2026-01-09（五）** | **5** | █████ | 5 项活动（prometheus-operator/prometheus-operator, kaicontext-lab/replay-prometheus-operator-0y1j6b, prometheus-operator/prometheus-operator)） |
 | 2026-01-10（六） | 0 | ░░░░░ | — |
 | 2026-01-11（日） | 0 | ░░░░░ | — |
 | 2026-01-12（一） | 1 | █░░░░ | PR #1578 (Project-HAMi/HAMi) |
 | 2026-01-13（二） | 1 | █░░░░ | PR #1581 (Project-HAMi/HAMi) |
-| **2026-01-14（三）** | **6** | ██████ | 6 项活动（Dzkmobw/HAMi, Annie-Summer/HAMi-test, aniketpati1121/HAMi） |
-| **2026-01-15（四）** | **8** | ████████ | 8 项活动（prometheus-operator/prometheus-operator), prometheus-operator/website), kaicontext-lab/replay-prometheus-operator-dwi1in） |
+| **2026-01-14（三）** | **6** | ██████ | 6 项活动（Annie-Summer/HAMi-test, Dzkmobw/HAMi, lsj-x/HAMi） |
+| **2026-01-15（四）** | **8** | ████████ | 8 项活动（prometheus-operator/prometheus-operator, kaicontext-lab/replay-prometheus-operator-0y1j6b, prometheus-operator/prometheus-operator)） |
 | 2026-01-16（五） | 0 | ░░░░░ | — |
 | 2026-01-17（六） | 0 | ░░░░░ | — |
 | 2026-01-18（日） | 0 | ░░░░░ | — |
@@ -247,4 +247,4 @@ Annie-Summer                   █                    4%
 
 ---
 
-*报告生成时间：2026-12-14 | 数据来源：GitHub Search API, Events API*
+*报告生成时间：2026-12-21 | 数据来源：GitHub Search API, Events API*

@@ -5,7 +5,7 @@
 > **身份**：Baidu && Alibaba && DiDi && Huawei | Beijing
 > **简介**：I like share！
 @prometheus & @agentgateway & @kubernetes-sigs team member. @ai-dynamo contributor
-> **公开仓库数**：270 | **Followers**：108 | **Following**：33
+> **公开仓库数**：270 | **Followers**：110 | **Following**：33
 
 ---
 
@@ -62,13 +62,13 @@ raihanakbr                     █                    2%
 
 | 指标 | 上双周 | 本双周 | 变化 | 趋势 |
 |------|--------|--------|------|------|
-| **总活动量** | 47 | **58** | +23% | 📈 +11 |
+| **总活动量** | 48 | **58** | +21% | 📈 +10 |
 | Pull Request | 13 | 13 | 0% | ➡️ 持平 |
 | Issue | 3 | 4 | +33% | 📈 +1 |
-| Commit | 31 | 41 | +32% | 📈 +10 |
+| Commit | 32 | 41 | +28% | 📈 +9 |
 
 - 🆕 **新增活跃仓库**：`AhmaadKaleeem/volcano`, `GsonZhao/volcano`, `Scaling-Smart/prometheus-helm-charts`, `bhcoder23/volcano`, `ckyuto/volcano-upstream`, `cnloxiaoteng-ship-it/helm-charts`, `handan-yxh/volcano-old-test`, `helloworldjhb/volcano`, `idadmin007/prometheus`, `karmada-io/karmada`, `kev1N916/volcano`, `kubernetes-sigs/controller-runtime`, `kubernetes-sigs/descheduler`, `prometheus-community/helm-charts`, `psharma0905/Prometheus-and-Grafana-helm-charts`, `raihanakbr/descheduler-custom`, `volcano-sh/apis`, `volcano-sh/community`, `volcano-sh/volcano`, `web38444/descheduler`, `yunshenliu92/prometheus`
-- ❌ **不再活跃的仓库**：`CodeLinaro-mirror/yocto-mirrors_github_prometheus_client_golang`, `barajeel/golang`, `chromium-full-mirror/external_github.com_prometheus_client_golang`, `cloudflare/ebpf_exporter`, `dongjiang1989/mirror-action`, `kubernetes-sigs/kubebuilder`, `kubernetes/test-infra`, `kubeservice-stack/common`, `kubeservice-stack/modelx`, `kubeservice-stack/repos-mirror-action`, `n2h9/fork-kubernetes-sigs-kubebuilder-debug-00`, `prometheus/client_golang`, `rmathena79/lsp-eval-prometheus`
+- ❌ **不再活跃的仓库**：`CodeLinaro-mirror/yocto-mirrors_github_prometheus_client_golang`, `Manas-Sehgxl/client-golang-night-shift`, `barajeel/golang`, `chromium-full-mirror/external_github.com_prometheus_client_golang`, `cloudflare/ebpf_exporter`, `dongjiang1989/mirror-action`, `kubernetes-sigs/kubebuilder`, `kubernetes/test-infra`, `kubeservice-stack/common`, `kubeservice-stack/modelx`, `kubeservice-stack/repos-mirror-action`, `n2h9/fork-kubernetes-sigs-kubebuilder-debug-00`, `prometheus/client_golang`, `rmathena79/lsp-eval-prometheus`
 - 🔄 **工作重心转移**：从 **prometheus-operator** 转向 **volcano-sh**
 
 ---
@@ -89,17 +89,17 @@ raihanakbr                     █                    2%
 | 日期 | 活动数 | 活跃度 | 主要工作 |
 |------|--------|--------|----------|
 | 2025-03-03（一） | 0 | ░░░░░ | — |
-| **2025-03-04（二）** | **7** | ███████ | 7 项活动（idadmin007/prometheus, prometheus-community/helm-charts, yunshenliu92/prometheus） |
-| 2025-03-05（三） | 4 | ████░ | 4 项活动（kaicontext-lab/replay-prometheus-operator-0y1j6b, prometheus-operator/prometheus-operator), prometheus-operator/prometheus-operator） |
-| **2025-03-06（四）** | **8** | ████████ | 8 项活动（volcano-sh/community), volcano-sh/apis), karmada-io/karmada） |
+| **2025-03-04（二）** | **7** | ███████ | 7 项活动（Scaling-Smart/prometheus-helm-charts, psharma0905/Prometheus-and-Grafana-helm-charts, cnloxiaoteng-ship-it/helm-charts） |
+| 2025-03-05（三） | 4 | ████░ | 4 项活动（prometheus-operator/prometheus-operator), kaicontext-lab/replay-prometheus-operator-dwi1in, kaicontext-lab/replay-prometheus-operator-0y1j6b） |
+| **2025-03-06（四）** | **8** | ████████ | 8 项活动（volcano-sh/apis, volcano-sh/community, volcano-sh/community)） |
 | 2025-03-07（五） | 0 | ░░░░░ | — |
 | 2025-03-08（六） | 0 | ░░░░░ | — |
 | 2025-03-09（日） | 0 | ░░░░░ | — |
-| **2025-03-10（一）** | **14** | ██████████████ | 14 项活动（volcano-sh/community), jacobsee/usr-kubernetes-sigs-controller-tools, bhcoder23/volcano） |
-| 2025-03-11（二） | 4 | ████░ | 4 项活动（kaicontext-lab/replay-prometheus-operator-0y1j6b, prometheus-operator/prometheus-operator), prometheus-operator/prometheus-operator） |
-| 2025-03-12（三） | 4 | ████░ | 4 项活动（raihanakbr/descheduler-custom, web38444/descheduler, kubernetes-sigs/descheduler)） |
-| **2025-03-13（四）** | **10** | ██████████ | 10 项活动（bhcoder23/volcano, volcano-sh/volcano, GsonZhao/volcano） |
-| **2025-03-14（五）** | **7** | ███████ | 7 项活动（prometheus-operator/prometheus-operator), kaicontext-lab/replay-prometheus-operator-dwi1in, volcano-sh/volcano)） |
+| **2025-03-10（一）** | **14** | ██████████████ | 14 项活动（volcano-sh/volcano, volcano-sh/community, bhcoder23/volcano） |
+| 2025-03-11（二） | 4 | ████░ | 4 项活动（prometheus-operator/prometheus-operator), kaicontext-lab/replay-prometheus-operator-dwi1in, kaicontext-lab/replay-prometheus-operator-0y1j6b） |
+| 2025-03-12（三） | 4 | ████░ | 4 项活动（kubernetes-sigs/descheduler, kubernetes-sigs/descheduler), web38444/descheduler） |
+| **2025-03-13（四）** | **10** | ██████████ | 10 项活动（volcano-sh/volcano, bhcoder23/volcano, handan-yxh/volcano-old-test） |
+| **2025-03-14（五）** | **7** | ███████ | 7 项活动（prometheus-operator/prometheus-operator, kaicontext-lab/replay-prometheus-operator-0y1j6b, prometheus-operator/prometheus-operator)） |
 | 2025-03-15（六） | 0 | ░░░░░ | — |
 | 2025-03-16（日） | 0 | ░░░░░ | — |
 
@@ -295,4 +295,4 @@ raihanakbr                     █                    2%
 
 ---
 
-*报告生成时间：2026-12-14 | 数据来源：GitHub Search API, Events API*
+*报告生成时间：2026-12-21 | 数据来源：GitHub Search API, Events API*

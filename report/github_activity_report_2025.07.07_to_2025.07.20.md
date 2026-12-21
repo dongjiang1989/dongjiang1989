@@ -5,7 +5,7 @@
 > **身份**：Baidu && Alibaba && DiDi && Huawei | Beijing
 > **简介**：I like share！
 @prometheus & @agentgateway & @kubernetes-sigs team member. @ai-dynamo contributor
-> **公开仓库数**：270 | **Followers**：108 | **Following**：33
+> **公开仓库数**：270 | **Followers**：110 | **Following**：33
 
 ---
 
@@ -82,7 +82,7 @@ kev1N916                       █                    5%
 |------|--------|--------|----------|
 | 2025-07-07（一） | 2 | ██░░░ | solution156/kubeblocks-addons: Fix: add redis shar; apecloud/kubeblocks-addons: Fix: add redis shardin |
 | 2025-07-08（二） | 0 | ░░░░░ | — |
-| **2025-07-09（三）** | **11** | ███████████ | 11 项活动（bhcoder23/volcano, prometheus-operator/prometheus-operator), volcano-sh/volcano） |
+| **2025-07-09（三）** | **11** | ███████████ | 11 项活动（volcano-sh/volcano, bhcoder23/volcano, GsonZhao/volcano） |
 | 2025-07-10（四） | 3 | ███░░ | kaicontext-lab/replay-prometheus-operator-0y1j6b: ; prometheus-operator/prometheus-operator: update go; kaicontext-lab/replay-prometheus-operator-dwi1in:  |
 | 2025-07-11（五） | 0 | ░░░░░ | — |
 | 2025-07-12（六） | 0 | ░░░░░ | — |
@@ -244,4 +244,4 @@ kev1N916                       █                    5%
 
 ---
 
-*报告生成时间：2026-12-14 | 数据来源：GitHub Search API, Events API*
+*报告生成时间：2026-12-21 | 数据来源：GitHub Search API, Events API*
