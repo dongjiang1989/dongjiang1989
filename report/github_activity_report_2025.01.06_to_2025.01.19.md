@@ -2,10 +2,10 @@
 
 > **统计周期**：2025年1月6日 — 2025年1月19日
 > **用户**：[dongjiang1989](https://github.com/dongjiang1989)（dongjiang）
-> **身份**：Baidu && Alibaba && DiDi && Huawei | Beijing
+> **身份**：Baidu && Alibaba && DiDi && Huawei | Beijing, World
 > **简介**：I like share！
 @prometheus & @agentgateway & @kubernetes-sigs team member. @ai-dynamo contributor
-> **公开仓库数**：270 | **Followers**：110 | **Following**：33
+> **公开仓库数**：272 | **Followers**：110 | **Following**：33
 
 ---
 
@@ -15,12 +15,12 @@
 
 | 维度 | 数值 |
 |------|------|
-| 涉及组织数 | **40** 个 |
-| 涉及仓库数 | **50** 个 |
+| 涉及组织数 | **41** 个 |
+| 涉及仓库数 | **51** 个 |
 | Pull Request 数 | **13** 个（已合并 11，开放 2） |
 | Issue 数 | **1** 个 |
-| Commit 数 | **74** 次 |
-| 总活动量 | **88** |
+| Commit 数 | **76** 次 |
+| 总活动量 | **90** |
 
 ### 🎯 工作重心分布
 
@@ -29,13 +29,14 @@ kubeservice-stack              ███                  17%
 kaicontext-lab                 ██                   11%
 prometheus-operator            ██                   10%
 prometheus                     █                    7%
-aimultiple-benchmark           █                    5%
+aimultiple-benchmark           █                    4%
 karmada-io                     █                    3%
 thockin                        █                    2%
 Carson-Ax                      █                    2%
 nallagondu                     █                    2%
 tennisleng                     █                    2%
 muhammedalimalik901-code       █                    2%
+alfanick                       █                    2%
 dongjiang1989                  █                    2%
 Benqacemsalah                  █                    2%
 kubernetes-sigs                █                    1%
@@ -74,7 +75,7 @@ guilhermerossoni7-commits      █                    1%
 3. **2** 个 PR 仍在开放/Review 中。
 4. 活跃高峰出现在 **2025-01-15**（34 次活动），展现了高强度的工作节奏。
 5. 创建了 **1** 个 Issue，涉及项目规划、Bug 追踪和社区互动。
-6. 在 47 个仓库提交了 **74** 次代码。
+6. 在 48 个仓库提交了 **76** 次代码。
 
 ---
 
@@ -82,10 +83,10 @@ guilhermerossoni7-commits      █                    1%
 
 | 指标 | 数量 | 说明 |
 |------|------|------|
-| 📊 **总活动** | **88** | PR + Issue + Commit |
+| 📊 **总活动** | **90** | PR + Issue + Commit |
 | 📝 **Pull Request** | 13 | 已合并 11，开放 2 |
 | 📋 **Issue** | 1 | 创建 Issue |
-| 💻 **Commit** | 74 | 代码提交 |
+| 💻 **Commit** | 76 | 代码提交 |
 
 ---
 
@@ -93,18 +94,18 @@ guilhermerossoni7-commits      █                    1%
 
 | 日期 | 活动数 | 活跃度 | 主要工作 |
 |------|--------|--------|----------|
-| **2025-01-06（一）** | **13** | █████████████ | 13 项活动（kubeservice-stack/lxcfs-webhook, kubeservice-stack/lxcfs-webhook), prometheus-operator/prometheus-operator） |
+| **2025-01-06（一）** | **13** | █████████████ | 13 项活动（kubeservice-stack/lxcfs-webhook, kubeservice-stack/kubservice-charts, kubeservice-stack/script_exporter） |
 | 2025-01-07（二） | 2 | ██░░░ | kubeservice-stack/script_exporter: update go.mod a; kubeservice-stack/script_exporter: add promu.yml f |
 | 2025-01-08（三） | 0 | ░░░░░ | — |
 | **2025-01-09（四）** | **6** | ██████ | 6 项活动（prometheus-operator/prometheus-operator, prometheus/prometheus), kaicontext-lab/replay-prometheus-operator-0y1j6b） |
-| **2025-01-10（五）** | **10** | ██████████ | 10 项活动（Carson-Ax/alertmanager, prometheus/alertmanager, prometheus-operator/prometheus-operator） |
+| **2025-01-10（五）** | **11** | ███████████ | 11 项活动（Carson-Ax/alertmanager, alfanick/alertmanager-ng, prometheus-operator/prometheus-operator） |
 | 2025-01-11（六） | 0 | ░░░░░ | — |
 | 2025-01-12（日） | 0 | ░░░░░ | — |
-| **2025-01-13（一）** | **7** | ███████ | 7 项活动（Carson-Ax/alertmanager, prometheus/alertmanager, tennisleng/alertmanager） |
-| **2025-01-14（二）** | **5** | █████ | 5 项活动（kubernetes-sigs/controller-runtime), karmada-io/karmada), dongjiang1989/dongjiang1989） |
-| **2025-01-15（三）** | **34** | ████████████████████ | 34 项活动（demogxp-mig/prometheus, aimultiple-benchmark/prometheus-bench-cur-2, mayhemheroes/prometheus） |
+| **2025-01-13（一）** | **8** | ████████ | 8 项活动（Carson-Ax/alertmanager, alfanick/alertmanager-ng, tennisleng/alertmanager） |
+| **2025-01-14（二）** | **5** | █████ | 5 项活动（dongjiang1989/dongjiang1989, kubernetes-sigs/controller-runtime), karmada-io/karmada)） |
+| **2025-01-15（三）** | **34** | ████████████████████ | 34 项活动（demogxp-mig2/prometheus, grafana/mimir-prometheus, demogxp-mig/prometheus） |
 | 2025-01-16（四） | 2 | ██░░░ | PR #6059 (karmada-io/karmada); PR #128 (thockin/go-build-template) |
-| **2025-01-17（五）** | **6** | ██████ | 6 项活动（prometheus-operator/prometheus-operator, kaicontext-lab/replay-prometheus-operator-0y1j6b, thockin/go-build-template） |
+| **2025-01-17（五）** | **6** | ██████ | 6 项活动（prometheus-operator/prometheus-operator, kaicontext-lab/replay-prometheus-operator-0y1j6b, prometheus-operator/prometheus-operator)） |
 | 2025-01-18（六） | 3 | ███░░ | chromium-full-mirror/external_github.com_prometheu; CodeLinaro-mirror/yocto-mirrors_github_prometheus_; prometheus/common: making this map a public variab |
 | 2025-01-19（日） | 0 | ░░░░░ | — |
 
@@ -118,19 +119,20 @@ guilhermerossoni7-commits      █                    1%
 
 | 组织 | 活动数 | 占比 | 核心仓库 | 贡献类型 |
 |------|--------|------|----------|----------|
-| kubeservice-stack | 15 | 17.0% | kubeservice-stack/lxcfs-webhook(6), kubeservice-stack/script_exporter(4), kubeservice-stack/kubservice-charts(2) | PR, Push |
-| kaicontext-lab | 10 | 11.4% | kaicontext-lab/replay-prometheus-operator-0y1j6b(5), kaicontext-lab/replay-prometheus-operator-dwi1in(5) | Push |
-| prometheus-operator | 9 | 10.2% | prometheus-operator/prometheus-operator(9) | PR, Push |
-| prometheus | 6 | 6.8% | prometheus/alertmanager(3), prometheus/prometheus(2), prometheus/common(1) | PR, Push |
-| aimultiple-benchmark | 4 | 4.5% | aimultiple-benchmark/prometheus-bench-cur-2(1), aimultiple-benchmark/prometheus-bench-cp-2(1), aimultiple-benchmark/prometheus-bench-cr-2(1) | Push |
-| karmada-io | 3 | 3.4% | karmada-io/karmada(3) | PR |
-| thockin | 2 | 2.3% | thockin/go-build-template(2) | PR, Push |
-| Carson-Ax | 2 | 2.3% | Carson-Ax/alertmanager(2) | Push |
-| nallagondu | 2 | 2.3% | nallagondu/kob-alertmanager-v12(2) | Push |
-| tennisleng | 2 | 2.3% | tennisleng/alertmanager(2) | Push |
-| muhammedalimalik901-code | 2 | 2.3% | muhammedalimalik901-code/Alert-Manager-Experiment(2) | Push |
-| dongjiang1989 | 2 | 2.3% | dongjiang1989/dongjiang1989(2) | Push |
-| Benqacemsalah | 2 | 2.3% | Benqacemsalah/alertmanager(2) | Push |
+| kubeservice-stack | 15 | 16.7% | kubeservice-stack/lxcfs-webhook(6), kubeservice-stack/script_exporter(4), kubeservice-stack/kubservice-charts(2) | PR, Push |
+| kaicontext-lab | 10 | 11.1% | kaicontext-lab/replay-prometheus-operator-0y1j6b(5), kaicontext-lab/replay-prometheus-operator-dwi1in(5) | Push |
+| prometheus-operator | 9 | 10.0% | prometheus-operator/prometheus-operator(9) | PR, Push |
+| prometheus | 6 | 6.7% | prometheus/alertmanager(3), prometheus/prometheus(2), prometheus/common(1) | PR, Push |
+| aimultiple-benchmark | 4 | 4.4% | aimultiple-benchmark/prometheus-bench-cur-2(1), aimultiple-benchmark/prometheus-bench-cp-2(1), aimultiple-benchmark/prometheus-bench-cr-2(1) | Push |
+| karmada-io | 3 | 3.3% | karmada-io/karmada(3) | PR |
+| thockin | 2 | 2.2% | thockin/go-build-template(2) | PR, Push |
+| Carson-Ax | 2 | 2.2% | Carson-Ax/alertmanager(2) | Push |
+| nallagondu | 2 | 2.2% | nallagondu/kob-alertmanager-v12(2) | Push |
+| tennisleng | 2 | 2.2% | tennisleng/alertmanager(2) | Push |
+| muhammedalimalik901-code | 2 | 2.2% | muhammedalimalik901-code/Alert-Manager-Experiment(2) | Push |
+| alfanick | 2 | 2.2% | alfanick/alertmanager-ng(2) | Push |
+| dongjiang1989 | 2 | 2.2% | dongjiang1989/dongjiang1989(2) | Push |
+| Benqacemsalah | 2 | 2.2% | Benqacemsalah/alertmanager(2) | Push |
 | kubernetes-sigs | 1 | 1.1% | kubernetes-sigs/controller-runtime(1) | PR |
 | golangci | 1 | 1.1% | golangci/golangci-lint(1) | Issue |
 | rhobs | 1 | 1.1% | rhobs/obo-prometheus(1) | Push |
@@ -281,6 +283,7 @@ guilhermerossoni7-commits      █                    1%
 | nallagondu/kob-alertmanager-v12 | 2 | 2025-01-13 | Merge branch 'main' into update-automemlimit-versi; changet automemlimit to v0.7.0 |
 | tennisleng/alertmanager | 2 | 2025-01-13 | Merge branch 'main' into update-automemlimit-versi; changet automemlimit to v0.7.0 |
 | muhammedalimalik901-code/Alert-Manager-Experiment | 2 | 2025-01-13 | Merge branch 'main' into update-automemlimit-versi; changet automemlimit to v0.7.0 |
+| alfanick/alertmanager-ng | 2 | 2025-01-13 | Merge branch 'main' into update-automemlimit-versi; changet automemlimit to v0.7.0 |
 | dongjiang1989/dongjiang1989 | 2 | 2025-01-14 | Update README.md; Update README.md |
 | Benqacemsalah/alertmanager | 2 | 2025-01-13 | Merge branch 'main' into update-automemlimit-versi; changet automemlimit to v0.7.0 |
 | kubeservice-stack/echo | 2 | 2025-01-15 | fix bug; Create dependabot.yml |
@@ -335,4 +338,4 @@ guilhermerossoni7-commits      █                    1%
 
 ---
 
-*报告生成时间：2026-12-21 | 数据来源：GitHub Search API, Events API*
+*报告生成时间：2026-12-28 | 数据来源：GitHub Search API, Events API*

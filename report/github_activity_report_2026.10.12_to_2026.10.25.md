@@ -2,10 +2,10 @@
 
 > **统计周期**：2026年10月12日 — 2026年10月25日
 > **用户**：[dongjiang1989](https://github.com/dongjiang1989)（dongjiang）
-> **身份**：Baidu && Alibaba && DiDi && Huawei | Beijing
+> **身份**：Baidu && Alibaba && DiDi && Huawei | Beijing, World
 > **简介**：I like share！
 @prometheus & @agentgateway & @kubernetes-sigs team member. @ai-dynamo contributor
-> **公开仓库数**：270 | **Followers**：110 | **Following**：33
+> **公开仓库数**：272 | **Followers**：110 | **Following**：33
 
 ---
 
@@ -39,7 +39,7 @@ aiagentdeveloper-algo          █                    3%
 BRIDGE-ALLAH                   █                    3%
 goodfire-ai                    █                    3%
 softwaredev-algo               █                    3%
-rickmwas                       █                    3%
+devmwangi                      █                    3%
 ```
 
 ### 💡 核心总结
@@ -61,7 +61,7 @@ rickmwas                       █                    3%
 | Issue | 2 | 3 | +50% | 📈 +1 |
 | Commit | 17 | 22 | +29% | 📈 +5 |
 
-- 🆕 **新增活跃仓库**：`BRIDGE-ALLAH/MW-GATEWAY`, `XHToken/Spark-X2.6`, `XHToken/dsh-intelligent-router`, `ai-dynamo/dynamo`, `aiagentdeveloper-algo/kube-ai`, `dongjiang1989/dongjiang1989`, `goodfire-ai/dynamo-goodfire`, `kubernetes-sigs/controller-tools`, `meta-pytorch/tokenizers`, `rickmwas/t-aegis`, `selectriclee/dynamo-duru`, `softwaredev-algo/kube-ai`, `vllm-project/aibrix`
+- 🆕 **新增活跃仓库**：`BRIDGE-ALLAH/MW-GATEWAY`, `XHToken/Spark-X2.6`, `XHToken/dsh-intelligent-router`, `ai-dynamo/dynamo`, `aiagentdeveloper-algo/kube-ai`, `devmwangi/t-aegis`, `dongjiang1989/dongjiang1989`, `goodfire-ai/dynamo-goodfire`, `kubernetes-sigs/controller-tools`, `meta-pytorch/tokenizers`, `selectriclee/dynamo-duru`, `softwaredev-algo/kube-ai`, `vllm-project/aibrix`
 - ❌ **不再活跃的仓库**：`TejasweeSulekh/executorch-dev`, `e2bgateway/e2bgateway`, `iflytek/.github`, `iflytek/website`, `kubernetes-sigs/controller-runtime`, `pytorch/executorch`
 - 🔄 **工作重心转移**：从 **e2bgateway** 转向 **kubernetes-sigs**
 
@@ -82,20 +82,20 @@ rickmwas                       █                    3%
 
 | 日期 | 活动数 | 活跃度 | 主要工作 |
 |------|--------|--------|----------|
-| 2026-10-12（一） | 4 | ████░ | 4 项活动（kubeai-project/kubeai, aiagentdeveloper-algo/kube-ai, kubernetes-sigs/agent-sandbox)） |
-| 2026-10-13（二） | 4 | ████░ | 4 项活动（rickmwas/t-aegis, agentgateway/agentgateway, kubernetes-sigs/agent-sandbox)） |
+| 2026-10-12（一） | 4 | ████░ | 4 项活动（softwaredev-algo/kube-ai, kubernetes-sigs/agent-sandbox), aiagentdeveloper-algo/kube-ai） |
+| 2026-10-13（二） | 4 | ████░ | 4 项活动（BRIDGE-ALLAH/MW-GATEWAY, kubernetes-sigs/agent-sandbox), devmwangi/t-aegis） |
 | 2026-10-14（三） | 3 | ███░░ | PR #1488 (kubernetes-sigs/controller-tools); kubernetes-sigs/controller-tools: Upgrade golangci; kubernetes-sigs/agent-sandbox: Bump golangci-linte |
 | 2026-10-15（四） | 1 | █░░░░ | PR #225 (meta-pytorch/tokenizers) |
 | 2026-10-16（五） | 1 | █░░░░ | PR #3119 (vllm-project/aibrix) |
 | 2026-10-17（六） | 3 | ███░░ | agentgateway/website: Fix PR review comments for b; vllm-project/aibrix: [Bug] Always download small r; XHToken/dsh-intelligent-router: feat: initial rele |
 | 2026-10-18（日） | 0 | ░░░░░ | — |
 | 2026-10-19（一） | 3 | ███░░ | PR #16771 (ai-dynamo/dynamo); Issue #16770; dongjiang1989/dongjiang1989: docs: add GOPS 2026 S |
-| **2026-10-20（二）** | **6** | ██████ | 6 项活动（prometheus-operator/prometheus-operator, meta-pytorch/tokenizers, prometheus-operator/prometheus-operator)） |
+| **2026-10-20（二）** | **6** | ██████ | 6 项活动（kubernetes-sigs/agent-sandbox), meta-pytorch/tokenizers, prometheus-operator/prometheus-operator） |
 | 2026-10-21（三） | 3 | ███░░ | XHToken/Spark-X2.6: Release Spark X2.6
 
 Signed-off; kubernetes-sigs/agent-sandbox: examples: add claud; kubernetes-sigs/agent-sandbox: Bump: Update golang |
 | 2026-10-22（四） | 0 | ░░░░░ | — |
-| **2026-10-23（五）** | **8** | ████████ | 8 项活动（ai-dynamo/dynamo, goodfire-ai/dynamo-goodfire, selectriclee/dynamo-duru） |
+| **2026-10-23（五）** | **8** | ████████ | 8 项活动（ai-dynamo/dynamo, kubernetes-sigs/agent-sandbox), ai-dynamo/dynamo)） |
 | 2026-10-24（六） | 1 | █░░░░ | kubernetes-sigs/agent-sandbox: examples: add deer- |
 | 2026-10-25（日） | 0 | ░░░░░ | — |
 
@@ -123,7 +123,7 @@ Signed-off; kubernetes-sigs/agent-sandbox: examples: add claud; kubernetes-sigs/
 | BRIDGE-ALLAH | 1 | 2.7% | BRIDGE-ALLAH/MW-GATEWAY(1) | Push |
 | goodfire-ai | 1 | 2.7% | goodfire-ai/dynamo-goodfire(1) | Push |
 | softwaredev-algo | 1 | 2.7% | softwaredev-algo/kube-ai(1) | Push |
-| rickmwas | 1 | 2.7% | rickmwas/t-aegis(1) | Push |
+| devmwangi | 1 | 2.7% | devmwangi/t-aegis(1) | Push |
 
 ### 4.2 仓库详细 Top 10
 
@@ -249,7 +249,7 @@ Signed-off; kubernetes-sigs/agent-sandbox: examples: add claud; kubernetes-sigs/
 | vllm-project/aibrix | 1 | 2026-10-17 | [Bug] Always download small runtime-critical files |
 | prometheus-operator/prometheus-operator | 1 | 2026-10-20 | chore: Update golangci-linter version to v2.15.0 |
 | XHToken/dsh-intelligent-router | 1 | 2026-10-17 | feat: initial release — intelligent LLM routing pl |
-| rickmwas/t-aegis | 1 | 2026-10-13 | refactor(http): extract shared strip_path_prefix f |
+| devmwangi/t-aegis | 1 | 2026-10-13 | refactor(http): extract shared strip_path_prefix f |
 | meta-pytorch/tokenizers | 1 | 2026-10-20 | Fix loading of HF tokenizers with no-op normalizer |
 
 ---
@@ -269,4 +269,4 @@ Signed-off; kubernetes-sigs/agent-sandbox: examples: add claud; kubernetes-sigs/
 
 ---
 
-*报告生成时间：2026-12-21 | 数据来源：GitHub Search API, Events API*
+*报告生成时间：2026-12-28 | 数据来源：GitHub Search API, Events API*

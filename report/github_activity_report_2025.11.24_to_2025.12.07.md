@@ -2,10 +2,10 @@
 
 > **统计周期**：2025年11月24日 — 2025年12月7日
 > **用户**：[dongjiang1989](https://github.com/dongjiang1989)（dongjiang）
-> **身份**：Baidu && Alibaba && DiDi && Huawei | Beijing
+> **身份**：Baidu && Alibaba && DiDi && Huawei | Beijing, World
 > **简介**：I like share！
 @prometheus & @agentgateway & @kubernetes-sigs team member. @ai-dynamo contributor
-> **公开仓库数**：270 | **Followers**：110 | **Following**：33
+> **公开仓库数**：272 | **Followers**：110 | **Following**：33
 
 ---
 
@@ -70,13 +70,13 @@ guilhermerossoni7-commits      █                    2%
 
 | 指标 | 上双周 | 本双周 | 变化 | 趋势 |
 |------|--------|--------|------|------|
-| **总活动量** | 40 | **54** | +35% | 📈 +14 |
+| **总活动量** | 41 | **54** | +32% | 📈 +13 |
 | Pull Request | 10 | 7 | -30% | 📉 -3 |
 | Issue | 4 | 5 | +25% | 📈 +1 |
-| Commit | 26 | 42 | +62% | 📈 +16 |
+| Commit | 27 | 42 | +56% | 📈 +15 |
 
 - 🆕 **新增活跃仓库**：`SINDEKARHAS/Prometheus`, `Sanjaykumar2-creator/aispm-test-33`, `apache/apisix`, `aperturerobotics/prometheus-lite`, `demogxp-mig/prometheus`, `demogxp-mig2/prometheus`, `elouafi-abderrahmane-2002/prometheus`, `embryo-zero/embryo-monitor`, `erauner12/kagent-detached`, `grafana/grafana`, `grafana/mimir-prometheus`, `guilhermerossoni7-commits/finding-dory-prometheus-typed-label-sorting`, `jacobsee/usr-kubernetes-sigs-controller-tools`, `kagent-dev/kagent`, `kaicontext-lab/replay-kagent-41a0ju`, `kaicontext-lab/replay-kagent-lo52db`, `kubernetes-sigs/controller-tools`, `kubernetes-sigs/metrics-server`, `kubernetes/org`, `niksingla/finding-dory-prometheus-typed-label-sorting`, `priyapaanchoco-boop/vcode-prometheus-typed-label-sorting`, `prometheus/prometheus`, `pukacho/kagent`, `rajendra-k10200/prometheus`, `rhobs/obo-prometheus`, `shawnlinator/beryl-seal`, `tmohanvamsi/kagent`, `velocityX-br/veloxity-trainings`
-- ❌ **不再活跃的仓库**：`QQGoblin/node_exporter`, `asama-ai/node_exporter`, `jicki/node_exporter`, `kaicontext-lab/replay-node_exporter-ot048w`, `kubernetes-sigs/controller-runtime`, `kubernetes-sigs/karpenter`, `kubernetes-sigs/kueue`, `kubeservice-stack/common`, `kubeservice-stack/kspack-go`, `luxi233/astron-agent`, `prometheus/node_exporter`, `shawnlinator/indigo-zebu`, `srecloud20/nodeexporter`, `ynyyzyrf/astron`
+- ❌ **不再活跃的仓库**：`QQGoblin/node_exporter`, `asama-ai/node_exporter`, `chenwowo-2/astron-shy`, `jicki/node_exporter`, `kaicontext-lab/replay-node_exporter-ot048w`, `kubernetes-sigs/controller-runtime`, `kubernetes-sigs/karpenter`, `kubernetes-sigs/kueue`, `kubeservice-stack/common`, `kubeservice-stack/kspack-go`, `luxi233/astron-agent`, `prometheus/node_exporter`, `shawnlinator/indigo-zebu`, `srecloud20/nodeexporter`, `ynyyzyrf/astron`
 - 🔄 **工作重心转移**：从 **prometheus-operator** 转向 **kubernetes-sigs**
 
 ---
@@ -97,17 +97,17 @@ guilhermerossoni7-commits      █                    2%
 | 日期 | 活动数 | 活跃度 | 主要工作 |
 |------|--------|--------|----------|
 | 2025-11-24（一） | 3 | ███░░ | PR #12772 (apache/apisix); Issue #631; Issue #629 |
-| **2025-11-25（二）** | **6** | ██████ | 6 项活动（kubernetes-sigs/metrics-server, prometheus-operator/prometheus-operator, kaicontext-lab/replay-prometheus-operator-0y1j6b） |
+| **2025-11-25（二）** | **6** | ██████ | 6 项活动（prometheus-operator/prometheus-operator, kaicontext-lab/replay-prometheus-operator-0y1j6b, kubernetes-sigs/metrics-server） |
 | 2025-11-26（三） | 0 | ░░░░░ | — |
 | 2025-11-27（四） | 0 | ░░░░░ | — |
 | 2025-11-28（五） | 0 | ░░░░░ | — |
 | 2025-11-29（六） | 0 | ░░░░░ | — |
 | 2025-11-30（日） | 0 | ░░░░░ | — |
-| **2025-12-01（一）** | **5** | █████ | 5 项活动（kubernetes-sigs/controller-tools), jacobsee/usr-kubernetes-sigs-controller-tools, kubernetes-sigs/controller-tools） |
+| **2025-12-01（一）** | **5** | █████ | 5 项活动（dongjiang1989/dongjiang1989, kubernetes-sigs/controller-tools), kubernetes-sigs/controller-tools） |
 | 2025-12-02（二） | 0 | ░░░░░ | — |
 | 2025-12-03（三） | 1 | █░░░░ | PR #17640 (prometheus/prometheus) |
-| **2025-12-04（四）** | **20** | ████████████████████ | 20 项活动（tmohanvamsi/kagent, erauner12/kagent-detached, pukacho/kagent） |
-| **2025-12-05（五）** | **19** | ███████████████████ | 19 项活动（demogxp-mig2/prometheus, SINDEKARHAS/Prometheus, prometheus/prometheus） |
+| **2025-12-04（四）** | **20** | ████████████████████ | 20 项活动（erauner12/kagent-detached, kagent-dev/kagent, dongjiang1989/dongjiang1989） |
+| **2025-12-05（五）** | **19** | ███████████████████ | 19 项活动（rajendra-k10200/prometheus, embryo-zero/embryo-monitor, rhobs/obo-prometheus） |
 | 2025-12-06（六） | 0 | ░░░░░ | — |
 | 2025-12-07（日） | 0 | ░░░░░ | — |
 
@@ -301,4 +301,4 @@ guilhermerossoni7-commits      █                    2%
 
 ---
 
-*报告生成时间：2026-12-21 | 数据来源：GitHub Search API, Events API*
+*报告生成时间：2026-12-28 | 数据来源：GitHub Search API, Events API*

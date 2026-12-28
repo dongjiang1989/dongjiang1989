@@ -2,10 +2,10 @@
 
 > **统计周期**：2025年6月9日 — 2025年6月22日
 > **用户**：[dongjiang1989](https://github.com/dongjiang1989)（dongjiang）
-> **身份**：Baidu && Alibaba && DiDi && Huawei | Beijing
+> **身份**：Baidu && Alibaba && DiDi && Huawei | Beijing, World
 > **简介**：I like share！
 @prometheus & @agentgateway & @kubernetes-sigs team member. @ai-dynamo contributor
-> **公开仓库数**：270 | **Followers**：110 | **Following**：33
+> **公开仓库数**：272 | **Followers**：110 | **Following**：33
 
 ---
 
@@ -77,12 +77,12 @@ jacobsee                       █                    3%
 | 2025-06-10（二） | 1 | █░░░░ | dongjiang1989/dongjiang1989: Update README.md |
 | 2025-06-11（三） | 0 | ░░░░░ | — |
 | 2025-06-12（四） | 0 | ░░░░░ | — |
-| **2025-06-13（五）** | **13** | █████████████ | 13 项活动（kaicontext-lab/replay-prometheus-operator-dwi1in, kaicontext-lab/replay-prometheus-operator-0y1j6b, prometheus-operator/prometheus-operator） |
-| **2025-06-14（六）** | **6** | ██████ | 6 项活动（kaicontext-lab/replay-prometheus-operator-dwi1in, kaicontext-lab/replay-prometheus-operator-0y1j6b, prometheus-operator/prometheus-operator） |
+| **2025-06-13（五）** | **13** | █████████████ | 13 项活动（dongjiang1989/dongjiang1989, kaicontext-lab/replay-prometheus-operator-0y1j6b, prometheus-operator/prometheus-operator） |
+| **2025-06-14（六）** | **6** | ██████ | 6 项活动（kaicontext-lab/replay-prometheus-operator-0y1j6b, prometheus-operator/prometheus-operator, kaicontext-lab/replay-prometheus-operator-dwi1in） |
 | 2025-06-15（日） | 0 | ░░░░░ | — |
 | 2025-06-16（一） | 2 | ██░░░ | Issue #1712; dongjiang1989/dongjiang1989: Update README.md |
-| 2025-06-17（二） | 4 | ████░ | 4 项活动（prometheus-operator/prometheus-operator), kaicontext-lab/replay-prometheus-operator-dwi1in, kaicontext-lab/replay-prometheus-operator-0y1j6b） |
-| 2025-06-18（三） | 4 | ████░ | 4 项活动（kubernetes-sigs/controller-tools), jacobsee/usr-kubernetes-sigs-controller-tools, kubernetes-sigs/controller-tools） |
+| 2025-06-17（二） | 4 | ████░ | 4 项活动（kaicontext-lab/replay-prometheus-operator-dwi1in, kaicontext-lab/replay-prometheus-operator-0y1j6b, prometheus-operator/prometheus-operator)） |
+| 2025-06-18（三） | 4 | ████░ | 4 项活动（kubernetes-sigs/controller-tools), kubernetes-sigs/controller-tools, jacobsee/usr-kubernetes-sigs-controller-tools） |
 | 2025-06-19（四） | 0 | ░░░░░ | — |
 | 2025-06-20（五） | 0 | ░░░░░ | — |
 | 2025-06-21（六） | 0 | ░░░░░ | — |
@@ -221,4 +221,4 @@ jacobsee                       █                    3%
 
 ---
 
-*报告生成时间：2026-12-21 | 数据来源：GitHub Search API, Events API*
+*报告生成时间：2026-12-28 | 数据来源：GitHub Search API, Events API*

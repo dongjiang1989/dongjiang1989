@@ -2,10 +2,10 @@
 
 > **统计周期**：2025年9月29日 — 2025年10月12日
 > **用户**：[dongjiang1989](https://github.com/dongjiang1989)（dongjiang）
-> **身份**：Baidu && Alibaba && DiDi && Huawei | Beijing
+> **身份**：Baidu && Alibaba && DiDi && Huawei | Beijing, World
 > **简介**：I like share！
 @prometheus & @agentgateway & @kubernetes-sigs team member. @ai-dynamo contributor
-> **公开仓库数**：270 | **Followers**：110 | **Following**：33
+> **公开仓库数**：272 | **Followers**：110 | **Following**：33
 
 ---
 
@@ -80,7 +80,7 @@ kubernetes-sigs                ██                   11%
 | 2025-10-08（三） | 0 | ░░░░░ | — |
 | 2025-10-09（四） | 0 | ░░░░░ | — |
 | 2025-10-10（五） | 0 | ░░░░░ | — |
-| 2025-10-11（六） | 4 | ████░ | 4 项活动（prometheus-operator/prometheus-operator), kaicontext-lab/replay-prometheus-operator-dwi1in, kaicontext-lab/replay-prometheus-operator-0y1j6b） |
+| 2025-10-11（六） | 4 | ████░ | 4 项活动（kaicontext-lab/replay-prometheus-operator-dwi1in, kaicontext-lab/replay-prometheus-operator-0y1j6b, prometheus-operator/prometheus-operator)） |
 | 2025-10-12（日） | 0 | ░░░░░ | — |
 
 > **活跃高峰**：2025-10-11（4 次活动）为最高峰。
@@ -187,4 +187,4 @@ kubernetes-sigs                ██                   11%
 
 ---
 
-*报告生成时间：2026-12-21 | 数据来源：GitHub Search API, Events API*
+*报告生成时间：2026-12-28 | 数据来源：GitHub Search API, Events API*

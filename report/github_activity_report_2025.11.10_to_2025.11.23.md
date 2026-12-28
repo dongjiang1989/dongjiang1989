@@ -2,10 +2,10 @@
 
 > **统计周期**：2025年11月10日 — 2025年11月23日
 > **用户**：[dongjiang1989](https://github.com/dongjiang1989)（dongjiang）
-> **身份**：Baidu && Alibaba && DiDi && Huawei | Beijing
+> **身份**：Baidu && Alibaba && DiDi && Huawei | Beijing, World
 > **简介**：I like share！
 @prometheus & @agentgateway & @kubernetes-sigs team member. @ai-dynamo contributor
-> **公开仓库数**：270 | **Followers**：110 | **Following**：33
+> **公开仓库数**：272 | **Followers**：110 | **Following**：33
 
 ---
 
@@ -15,25 +15,26 @@
 
 | 维度 | 数值 |
 |------|------|
-| 涉及组织数 | **14** 个 |
-| 涉及仓库数 | **20** 个 |
+| 涉及组织数 | **15** 个 |
+| 涉及仓库数 | **21** 个 |
 | Pull Request 数 | **10** 个（已合并 10，开放 0） |
 | Issue 数 | **4** 个 |
-| Commit 数 | **26** 次 |
-| 总活动量 | **40** |
+| Commit 数 | **27** 次 |
+| 总活动量 | **41** |
 
 ### 🎯 工作重心分布
 
 ```
-prometheus-operator            ████                 20%
-kaicontext-lab                 ███                  18%
-iflytek                        ███                  15%
+prometheus-operator            ███                  20%
+kaicontext-lab                 ███                  17%
+iflytek                        ██                   15%
 kubernetes-sigs                ██                   12%
 kubeservice-stack              ██                   12%
 prometheus                     █                    2%
 jicki                          █                    2%
 srecloud20                     █                    2%
 asama-ai                       █                    2%
+chenwowo-2                     █                    2%
 shawnlinator                   █                    2%
 luxi233                        █                    2%
 dongjiang1989                  █                    2%
@@ -47,7 +48,7 @@ ynyyzyrf                       █                    2%
 2. 共 **10** 个 PR 已合并，覆盖 6 个仓库。
 3. 活跃高峰出现在 **2025-11-12**（15 次活动），展现了高强度的工作节奏。
 4. 创建了 **4** 个 Issue，涉及项目规划、Bug 追踪和社区互动。
-5. 在 19 个仓库提交了 **26** 次代码。
+5. 在 20 个仓库提交了 **27** 次代码。
 
 ### 📊 与上一个双周对比
 
@@ -55,12 +56,12 @@ ynyyzyrf                       █                    2%
 
 | 指标 | 上双周 | 本双周 | 变化 | 趋势 |
 |------|--------|--------|------|------|
-| **总活动量** | 25 | **40** | +60% | 📈 +15 |
+| **总活动量** | 25 | **41** | +64% | 📈 +16 |
 | Pull Request | 8 | 10 | +25% | 📈 +2 |
 | Issue | 0 | 4 | 🆕 新增 | 📈 +4 |
-| Commit | 17 | 26 | +53% | 📈 +9 |
+| Commit | 17 | 27 | +59% | 📈 +10 |
 
-- 🆕 **新增活跃仓库**：`QQGoblin/node_exporter`, `asama-ai/node_exporter`, `dongjiang1989/dongjiang1989`, `iflytek/astron-agent`, `jicki/node_exporter`, `kaicontext-lab/replay-node_exporter-ot048w`, `kubernetes-sigs/karpenter`, `kubernetes-sigs/kueue`, `kubeservice-stack/common`, `kubeservice-stack/echo`, `kubeservice-stack/kspack-go`, `luxi233/astron-agent`, `prometheus/node_exporter`, `shawnlinator/indigo-zebu`, `srecloud20/nodeexporter`, `ynyyzyrf/astron`
+- 🆕 **新增活跃仓库**：`QQGoblin/node_exporter`, `asama-ai/node_exporter`, `chenwowo-2/astron-shy`, `dongjiang1989/dongjiang1989`, `iflytek/astron-agent`, `jicki/node_exporter`, `kaicontext-lab/replay-node_exporter-ot048w`, `kubernetes-sigs/karpenter`, `kubernetes-sigs/kueue`, `kubeservice-stack/common`, `kubeservice-stack/echo`, `kubeservice-stack/kspack-go`, `luxi233/astron-agent`, `prometheus/node_exporter`, `shawnlinator/indigo-zebu`, `srecloud20/nodeexporter`, `ynyyzyrf/astron`
 - ❌ **不再活跃的仓库**：`ahmetb/gen-crd-api-reference-docs`, `jacobsee/usr-kubernetes-sigs-controller-tools`, `kubernetes-sigs/controller-tools`, `loggie-io/loggie`
 - ✅ **工作重心稳定**：继续聚焦 **prometheus-operator**
 
@@ -70,10 +71,10 @@ ynyyzyrf                       █                    2%
 
 | 指标 | 数量 | 说明 |
 |------|------|------|
-| 📊 **总活动** | **40** | PR + Issue + Commit |
+| 📊 **总活动** | **41** | PR + Issue + Commit |
 | 📝 **Pull Request** | 10 | 已合并 10，开放 0 |
 | 📋 **Issue** | 4 | 创建 Issue |
-| 💻 **Commit** | 26 | 代码提交 |
+| 💻 **Commit** | 27 | 代码提交 |
 
 ---
 
@@ -83,14 +84,14 @@ ynyyzyrf                       █                    2%
 |------|--------|--------|----------|
 | 2025-11-10（一） | 0 | ░░░░░ | — |
 | 2025-11-11（二） | 1 | █░░░░ | PR #8089 (prometheus-operator/prometheus-operator) |
-| **2025-11-12（三）** | **15** | ███████████████ | 15 项活动（kubernetes-sigs/controller-runtime), kaicontext-lab/replay-node_exporter-ot048w, prometheus-operator/prometheus-operator） |
-| **2025-11-13（四）** | **6** | ██████ | 6 项活动（kaicontext-lab/replay-prometheus-operator-dwi1in, kaicontext-lab/replay-prometheus-operator-0y1j6b, prometheus-operator/prometheus-operator） |
+| **2025-11-12（三）** | **15** | ███████████████ | 15 项活动（prometheus-operator/prometheus-operator, srecloud20/nodeexporter, prometheus/node_exporter） |
+| **2025-11-13（四）** | **6** | ██████ | 6 项活动（kaicontext-lab/replay-prometheus-operator-0y1j6b, prometheus-operator/prometheus-operator, kaicontext-lab/replay-prometheus-operator-dwi1in） |
 | 2025-11-14（五） | 0 | ░░░░░ | — |
 | 2025-11-15（六） | 2 | ██░░░ | PR #88 (kubeservice-stack/echo); kubeservice-stack/echo: add slices pkg (#88)
 
 Sign |
 | 2025-11-16（日） | 0 | ░░░░░ | — |
-| **2025-11-17（一）** | **5** | █████ | 5 项活动（kubernetes-sigs/kueue), prometheus-operator/prometheus-operator), kubeservice-stack/kspack-go） |
+| **2025-11-17（一）** | **5** | █████ | 5 项活动（kubeservice-stack/common, kubeservice-stack/kspack-go, prometheus-operator/prometheus-operator)） |
 | 2025-11-18（二） | 1 | █░░░░ | kubernetes-sigs/kueue: add modernize check (#7704) |
 | 2025-11-19（三） | 0 | ░░░░░ | — |
 | 2025-11-20（四） | 0 | ░░░░░ | — |
@@ -108,20 +109,21 @@ Sign |
 
 | 组织 | 活动数 | 占比 | 核心仓库 | 贡献类型 |
 |------|--------|------|----------|----------|
-| prometheus-operator | 8 | 20.0% | prometheus-operator/prometheus-operator(8) | PR, Push |
-| kaicontext-lab | 7 | 17.5% | kaicontext-lab/replay-prometheus-operator-0y1j6b(3), kaicontext-lab/replay-prometheus-operator-dwi1in(3), kaicontext-lab/replay-node_exporter-ot048w(1) | Push |
-| iflytek | 6 | 15.0% | iflytek/astron-agent(6) | Issue, PR, Push |
-| kubernetes-sigs | 5 | 12.5% | kubernetes-sigs/kueue(2), kubernetes-sigs/controller-runtime(2), kubernetes-sigs/karpenter(1) | PR, Push |
-| kubeservice-stack | 5 | 12.5% | kubeservice-stack/echo(2), kubeservice-stack/common(2), kubeservice-stack/kspack-go(1) | PR, Push |
-| prometheus | 1 | 2.5% | prometheus/node_exporter(1) | Push |
-| jicki | 1 | 2.5% | jicki/node_exporter(1) | Push |
-| srecloud20 | 1 | 2.5% | srecloud20/nodeexporter(1) | Push |
-| asama-ai | 1 | 2.5% | asama-ai/node_exporter(1) | Push |
-| shawnlinator | 1 | 2.5% | shawnlinator/indigo-zebu(1) | Push |
-| luxi233 | 1 | 2.5% | luxi233/astron-agent(1) | Push |
-| dongjiang1989 | 1 | 2.5% | dongjiang1989/dongjiang1989(1) | Push |
-| QQGoblin | 1 | 2.5% | QQGoblin/node_exporter(1) | Push |
-| ynyyzyrf | 1 | 2.5% | ynyyzyrf/astron(1) | Push |
+| prometheus-operator | 8 | 19.5% | prometheus-operator/prometheus-operator(8) | PR, Push |
+| kaicontext-lab | 7 | 17.1% | kaicontext-lab/replay-prometheus-operator-0y1j6b(3), kaicontext-lab/replay-prometheus-operator-dwi1in(3), kaicontext-lab/replay-node_exporter-ot048w(1) | Push |
+| iflytek | 6 | 14.6% | iflytek/astron-agent(6) | Issue, PR, Push |
+| kubernetes-sigs | 5 | 12.2% | kubernetes-sigs/kueue(2), kubernetes-sigs/controller-runtime(2), kubernetes-sigs/karpenter(1) | PR, Push |
+| kubeservice-stack | 5 | 12.2% | kubeservice-stack/echo(2), kubeservice-stack/common(2), kubeservice-stack/kspack-go(1) | PR, Push |
+| prometheus | 1 | 2.4% | prometheus/node_exporter(1) | Push |
+| jicki | 1 | 2.4% | jicki/node_exporter(1) | Push |
+| srecloud20 | 1 | 2.4% | srecloud20/nodeexporter(1) | Push |
+| asama-ai | 1 | 2.4% | asama-ai/node_exporter(1) | Push |
+| chenwowo-2 | 1 | 2.4% | chenwowo-2/astron-shy(1) | Push |
+| shawnlinator | 1 | 2.4% | shawnlinator/indigo-zebu(1) | Push |
+| luxi233 | 1 | 2.4% | luxi233/astron-agent(1) | Push |
+| dongjiang1989 | 1 | 2.4% | dongjiang1989/dongjiang1989(1) | Push |
+| QQGoblin | 1 | 2.4% | QQGoblin/node_exporter(1) | Push |
+| ynyyzyrf | 1 | 2.4% | ynyyzyrf/astron(1) | Push |
 
 ### 4.2 仓库详细 Top 10
 
@@ -241,6 +243,7 @@ Sign |
 | srecloud20/nodeexporter | 1 | 2025-11-12 | Add hw_counters  metrics for infiniband device. (# |
 | asama-ai/node_exporter | 1 | 2025-11-12 | Add hw_counters  metrics for infiniband device. (# |
 | iflytek/astron-agent | 1 | 2025-11-24 | add code assist for PR (#623) |
+| chenwowo-2/astron-shy | 1 | 2025-11-24 | add code assist for PR (#623) |
 | kaicontext-lab/replay-node_exporter-ot048w | 1 | 2025-11-12 | Add hw_counters  metrics for infiniband device. (# |
 | shawnlinator/indigo-zebu | 1 | 2025-11-12 | Add hw_counters  metrics for infiniband device. (# |
 | kubeservice-stack/kspack-go | 1 | 2025-11-17 | Update codacy-coverage-reporter.yaml |
@@ -264,4 +267,4 @@ Sign |
 
 ---
 
-*报告生成时间：2026-12-21 | 数据来源：GitHub Search API, Events API*
+*报告生成时间：2026-12-28 | 数据来源：GitHub Search API, Events API*

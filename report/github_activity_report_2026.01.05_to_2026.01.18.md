@@ -2,10 +2,10 @@
 
 > **统计周期**：2026年1月5日 — 2026年1月18日
 > **用户**：[dongjiang1989](https://github.com/dongjiang1989)（dongjiang）
-> **身份**：Baidu && Alibaba && DiDi && Huawei | Beijing
+> **身份**：Baidu && Alibaba && DiDi && Huawei | Beijing, World
 > **简介**：I like share！
 @prometheus & @agentgateway & @kubernetes-sigs team member. @ai-dynamo contributor
-> **公开仓库数**：270 | **Followers**：110 | **Following**：33
+> **公开仓库数**：272 | **Followers**：110 | **Following**：33
 
 ---
 
@@ -88,8 +88,8 @@ Annie-Summer                   █                    4%
 | 2026-01-11（日） | 0 | ░░░░░ | — |
 | 2026-01-12（一） | 1 | █░░░░ | PR #1578 (Project-HAMi/HAMi) |
 | 2026-01-13（二） | 1 | █░░░░ | PR #1581 (Project-HAMi/HAMi) |
-| **2026-01-14（三）** | **6** | ██████ | 6 项活动（Annie-Summer/HAMi-test, Dzkmobw/HAMi, lsj-x/HAMi） |
-| **2026-01-15（四）** | **8** | ████████ | 8 项活动（prometheus-operator/prometheus-operator, kaicontext-lab/replay-prometheus-operator-0y1j6b, prometheus-operator/prometheus-operator)） |
+| **2026-01-14（三）** | **6** | ██████ | 6 项活动（Dzkmobw/HAMi, helloworldjhb/HAMi, aniketpati1121/HAMi） |
+| **2026-01-15（四）** | **8** | ████████ | 8 项活动（prometheus-operator/prometheus-operator, dongjiang1989/dongjiang1989, kaicontext-lab/replay-prometheus-operator-0y1j6b） |
 | 2026-01-16（五） | 0 | ░░░░░ | — |
 | 2026-01-17（六） | 0 | ░░░░░ | — |
 | 2026-01-18（日） | 0 | ░░░░░ | — |
@@ -247,4 +247,4 @@ Annie-Summer                   █                    4%
 
 ---
 
-*报告生成时间：2026-12-21 | 数据来源：GitHub Search API, Events API*
+*报告生成时间：2026-12-28 | 数据来源：GitHub Search API, Events API*

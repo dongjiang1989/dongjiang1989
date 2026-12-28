@@ -2,10 +2,10 @@
 
 > **统计周期**：2026年5月25日 — 2026年6月7日
 > **用户**：[dongjiang1989](https://github.com/dongjiang1989)（dongjiang）
-> **身份**：Baidu && Alibaba && DiDi && Huawei | Beijing
+> **身份**：Baidu && Alibaba && DiDi && Huawei | Beijing, World
 > **简介**：I like share！
 @prometheus & @agentgateway & @kubernetes-sigs team member. @ai-dynamo contributor
-> **公开仓库数**：270 | **Followers**：110 | **Following**：33
+> **公开仓库数**：272 | **Followers**：110 | **Following**：33
 
 ---
 
@@ -49,13 +49,13 @@ jacobsee                       █                    1%
 
 | 指标 | 上双周 | 本双周 | 变化 | 趋势 |
 |------|--------|--------|------|------|
-| **总活动量** | 78 | **75** | -4% | 📉 -3 |
+| **总活动量** | 80 | **75** | -6% | 📉 -5 |
 | Pull Request | 23 | 15 | -35% | 📉 -8 |
 | Issue | 0 | 2 | 🆕 新增 | 📈 +2 |
-| Commit | 55 | 58 | +5% | 📈 +3 |
+| Commit | 57 | 58 | +2% | 📈 +1 |
 
 - 🆕 **新增活跃仓库**：`actions-marketplace-validations/kubeservice-stack_hf-sync-action`, `dongjiang1989/abc`, `dongjiang1989/mirror-action`, `jacobsee/usr-kubernetes-sigs-controller-tools`, `kubernetes-sigs/controller-tools`, `kubernetes-sigs/kueue`, `kubernetes-sigs/prow`, `kubeservice-stack/hf-sync-action`, `kubeservice-stack/repos-mirror-action`
-- ❌ **不再活跃的仓库**：`Annie-Summer/HAMi-test`, `Project-HAMi/HAMi`, `Wionerlol/SkillHub`, `aniketpati1121/HAMi`, `bohe1026/skillhub`, `brandonfang06/skillhub`, `brandonfang06/skillhub-security`, `dongjiang1989/opensearch-api`, `erauner12/kagent-detached`, `helloworldjhb/HAMi`, `hnxtcloud/astronhub`, `iflytek/astron-agent`, `iflytek/skillhub`, `kagent-dev/kagent`, `kaicontext-lab/replay-kagent-41a0ju`, `kaicontext-lab/replay-kagent-lo52db`, `kubernetes-sigs/agent-sandbox`, `kubernetes-sigs/controller-runtime`, `kubeservice-stack/common`, `kubeservice-stack/echo`, `kubeservice-stack/node-metrics`, `luxi233/astron-agent`, `pingping-nb/skillhub`, `pukacho/kagent`, `sunxuewen-rush/skillhub`, `tellbom/skillhub`, `velocityX-br/veloxity-trainings`, `wei-shon/skillhub_delete`, `xiaoyaosanshi/skillhub`, `ynyyzyrf/astron`, `yun-zhi-ztl/yunzhi-skillhub`, `yyyyhhhh/tianma-skillhub`, `zhangjun123400/skillhub`
+- ❌ **不再活跃的仓库**：`Annie-Summer/HAMi-test`, `Project-HAMi/HAMi`, `Wionerlol/SkillHub`, `aniketpati1121/HAMi`, `bohe1026/skillhub`, `brandonfang06/skillhub`, `brandonfang06/skillhub-security`, `chenwowo-2/astron-shy`, `dongjiang1989/opensearch-api`, `erauner12/kagent-detached`, `helloworldjhb/HAMi`, `hnxtcloud/astronhub`, `iflytek/astron-agent`, `iflytek/skillhub`, `kagent-dev/kagent`, `kaicontext-lab/replay-kagent-41a0ju`, `kaicontext-lab/replay-kagent-lo52db`, `kubernetes-sigs/agent-sandbox`, `kubernetes-sigs/controller-runtime`, `kubeservice-stack/common`, `kubeservice-stack/echo`, `kubeservice-stack/node-metrics`, `luxi233/astron-agent`, `pingping-nb/skillhub`, `pukacho/kagent`, `qiudl/kxbuddy-skillhub`, `sunxuewen-rush/skillhub`, `tellbom/skillhub`, `velocityX-br/veloxity-trainings`, `wei-shon/skillhub_delete`, `xiaoyaosanshi/skillhub`, `ynyyzyrf/astron`, `yun-zhi-ztl/yunzhi-skillhub`, `yyyyhhhh/tianma-skillhub`, `zhangjun123400/skillhub`
 - 🔄 **工作重心转移**：从 **iflytek** 转向 **kubeservice-stack**
 
 ---
@@ -76,10 +76,10 @@ jacobsee                       █                    1%
 | 日期 | 活动数 | 活跃度 | 主要工作 |
 |------|--------|--------|----------|
 | 2026-05-25（一） | 3 | ███░░ | PR #1418 (kubernetes-sigs/controller-tools); kubernetes-sigs/controller-tools: update k8s libs ; jacobsee/usr-kubernetes-sigs-controller-tools: upd |
-| **2026-05-26（二）** | **6** | ██████ | 6 项活动（kubernetes-sigs/kueue), kaicontext-lab/replay-prometheus-operator-0y1j6b, prometheus-operator/prometheus-operator） |
-| **2026-05-27（三）** | **11** | ███████████ | 11 项活动（prometheus-operator/prometheus-operator, kubernetes-sigs/prow), dongjiang1989/mirror-action） |
-| **2026-05-28（四）** | **8** | ████████ | 8 项活动（dongjiang1989/abc, prometheus-operator/prometheus-operator, iflytek/community） |
-| **2026-05-29（五）** | **46** | ████████████████████ | 46 项活动（kubeservice-stack/repos-mirror-action), kubeservice-stack/hf-sync-action), dongjiang1989/mirror-action） |
+| **2026-05-26（二）** | **6** | ██████ | 6 项活动（kaicontext-lab/replay-prometheus-operator-0y1j6b, prometheus-operator/prometheus-operator, kubernetes-sigs/kueue)） |
+| **2026-05-27（三）** | **11** | ███████████ | 11 项活动（prometheus-operator/prometheus-operator, kaicontext-lab/replay-prometheus-operator-0y1j6b, prometheus-operator/prometheus-operator)） |
+| **2026-05-28（四）** | **8** | ████████ | 8 项活动（prometheus-operator/prometheus-operator, kaicontext-lab/replay-prometheus-operator-0y1j6b, prometheus-operator/prometheus-operator)） |
+| **2026-05-29（五）** | **46** | ████████████████████ | 46 项活动（actions-marketplace-validations/kubeservice-stack_hf-sync-action, kubeservice-stack/hf-sync-action), kubeservice-stack/hf-sync-action） |
 | 2026-05-30（六） | 0 | ░░░░░ | — |
 | 2026-05-31（日） | 0 | ░░░░░ | — |
 | 2026-06-01（一） | 0 | ░░░░░ | — |
@@ -263,4 +263,4 @@ jacobsee                       █                    1%
 
 ---
 
-*报告生成时间：2026-12-21 | 数据来源：GitHub Search API, Events API*
+*报告生成时间：2026-12-28 | 数据来源：GitHub Search API, Events API*

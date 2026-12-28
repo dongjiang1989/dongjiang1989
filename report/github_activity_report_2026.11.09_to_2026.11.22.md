@@ -2,10 +2,10 @@
 
 > **统计周期**：2026年11月9日 — 2026年11月22日
 > **用户**：[dongjiang1989](https://github.com/dongjiang1989)（dongjiang）
-> **身份**：Baidu && Alibaba && DiDi && Huawei | Beijing
+> **身份**：Baidu && Alibaba && DiDi && Huawei | Beijing, World
 > **简介**：I like share！
 @prometheus & @agentgateway & @kubernetes-sigs team member. @ai-dynamo contributor
-> **公开仓库数**：270 | **Followers**：110 | **Following**：33
+> **公开仓库数**：272 | **Followers**：110 | **Following**：33
 
 ---
 
@@ -31,7 +31,7 @@ iflytek                        █                    8%
 agentgateway                   █                    6%
 prometheus-operator            █                    5%
 agent-substrate                █                    3%
-rickmwas                       █                    2%
+devmwangi                      █                    2%
 selectriclee                   █                    1%
 goodfire-ai                    █                    1%
 ai-dynamo                      █                    1%
@@ -79,18 +79,18 @@ dongjiang1989                  █                    1%
 
 | 日期 | 活动数 | 活跃度 | 主要工作 |
 |------|--------|--------|----------|
-| 2026-11-09（一） | 4 | ████░ | 4 项活动（agentgateway/agentgateway), prometheus-operator/prometheus-operator） |
+| 2026-11-09（一） | 4 | ████░ | 4 项活动（prometheus-operator/prometheus-operator, agentgateway/agentgateway)） |
 | 2026-11-10（二） | 1 | █░░░░ | PR #2241 (kubernetes-sigs/agent-sandbox) |
-| **2026-11-11（三）** | **11** | ███████████ | 11 项活动（iflytek/Kernel_OpenSource, ai-dynamo/dynamo, prometheus-operator/prometheus-operator） |
-| **2026-11-12（四）** | **10** | ██████████ | 10 项活动（iflytek/Kernel_OpenSource, e2bgateway/e2bgateway, e2bgateway/e2bgateway)） |
-| **2026-11-13（五）** | **15** | ███████████████ | 15 项活动（e2bgateway/e2bgateway, e2bgateway/e2bgateway), kubernetes-sigs/agent-sandbox） |
-| **2026-11-14（六）** | **5** | █████ | 5 项活动（e2bgateway/e2bgateway, kubernetes-sigs/controller-tools), agentgateway/agentgateway） |
+| **2026-11-11（三）** | **11** | ███████████ | 11 项活动（ai-dynamo/dynamo, kubernetes-sigs/agent-sandbox), iflytek/Kernel_OpenSource） |
+| **2026-11-12（四）** | **10** | ██████████ | 10 项活动（e2bgateway/e2bgateway, e2bgateway/e2bgateway), e2bgateway/community） |
+| **2026-11-13（五）** | **15** | ███████████████ | 15 项活动（kubernetes-sigs/agent-sandbox, kubernetes-sigs/agent-sandbox), e2bgateway/e2bgateway)） |
+| **2026-11-14（六）** | **5** | █████ | 5 项活动（e2bgateway/e2bgateway), devmwangi/t-aegis, agentgateway/agentgateway） |
 | 2026-11-15（日） | 0 | ░░░░░ | — |
-| **2026-11-16（一）** | **19** | ███████████████████ | 19 项活动（iflytek/website), e2bgateway/e2bgateway, agent-substrate/claude-managed-agents)） |
-| **2026-11-17（二）** | **8** | ████████ | 8 项活动（iflytek/website), e2bgateway/e2bgateway, e2bgateway/community） |
-| **2026-11-18（三）** | **27** | ████████████████████ | 27 项活动（e2bgateway/e2bgateway, agent-substrate/claude-managed-agents), kubernetes-sigs/agent-sandbox)） |
-| 2026-11-19（四） | 4 | ████░ | 4 项活动（e2bgateway/e2bgateway, e2bgateway/e2bgateway), kubernetes-sigs/controller-tools） |
-| **2026-11-20（五）** | **6** | ██████ | 6 项活动（kubernetes-sigs/agent-sandbox, agentgateway/agentgateway, kubernetes-sigs/agent-sandbox)） |
+| **2026-11-16（一）** | **19** | ███████████████████ | 19 项活动（iflytek/website, agentgateway/agentgateway), iflytek/website)） |
+| **2026-11-17（二）** | **8** | ████████ | 8 项活动（kubernetes-sigs/agent-sandbox), iflytek/website, iflytek/website)） |
+| **2026-11-18（三）** | **27** | ████████████████████ | 27 项活动（kubernetes-sigs/agent-sandbox), kubernetes-sigs/agent-sandbox, e2bgateway/e2bgateway)） |
+| 2026-11-19（四） | 4 | ████░ | 4 项活动（e2bgateway/e2bgateway, kubernetes-sigs/controller-tools, e2bgateway/e2bgateway)） |
+| **2026-11-20（五）** | **6** | ██████ | 6 项活动（kubernetes-sigs/agent-sandbox, kubernetes-sigs/agent-sandbox), devmwangi/t-aegis） |
 | 2026-11-21（六） | 1 | █░░░░ | prometheus-operator/prometheus-operator: feat: add |
 | 2026-11-22（日） | 2 | ██░░░ | PR #4512 (agentgateway/agentgateway); e2bgateway/e2bgateway: fix(api): persist template  |
 
@@ -110,7 +110,7 @@ dongjiang1989                  █                    1%
 | agentgateway | 7 | 6.2% | agentgateway/agentgateway(7) | Issue, PR, Push |
 | prometheus-operator | 6 | 5.3% | prometheus-operator/prometheus-operator(5), prometheus-operator/website(1) | PR, Push |
 | agent-substrate | 3 | 2.7% | agent-substrate/claude-managed-agents(3) | PR |
-| rickmwas | 2 | 1.8% | rickmwas/t-aegis(2) | Push |
+| devmwangi | 2 | 1.8% | devmwangi/t-aegis(2) | Push |
 | selectriclee | 1 | 0.9% | selectriclee/dynamo-duru(1) | Push |
 | goodfire-ai | 1 | 0.9% | goodfire-ai/dynamo-goodfire(1) | Push |
 | ai-dynamo | 1 | 0.9% | ai-dynamo/dynamo(1) | Push |
@@ -129,7 +129,7 @@ dongjiang1989                  █                    1%
 | 7 | **agent-substrate/claude-managed-agents** | 3 | 3 | 0 | 0 | PR #46: Let the example and loadgen agents take a ; PR #45: Re-queue capacity-starved resumes with a b; PR #44: Defer busy-actor suspends and delete ackno |
 | 8 | **iflytek/Kernel_OpenSource** | 3 | 0 | 0 | 3 | Commit: docs: complete README with project overvie; Commit: Update README.md; Commit: Create .gitignore |
 | 9 | **kubernetes-sigs/controller-tools** | 2 | 1 | 0 | 1 | PR #1521: 🌱 Bump k8s.io/* to v0.38.0-beta.0; Commit: 🌱 Bump k8s.io/* to v0.38.0-beta.0 (#1521) |
-| 10 | **rickmwas/t-aegis** | 2 | 0 | 0 | 2 | Commit: llm: send structured-output schemas to Gem; Commit: fix: report real ResolvedRefs on delegated |
+| 10 | **devmwangi/t-aegis** | 2 | 0 | 0 | 2 | Commit: llm: send structured-output schemas to Gem; Commit: fix: report real ResolvedRefs on delegated |
 
 ---
 
@@ -293,7 +293,7 @@ dongjiang1989                  █                    1%
 | iflytek/Kernel_OpenSource | 3 | 2026-11-12 | docs: complete README with project overview, downl; Update README.md; Create .gitignore |
 | prometheus-operator/prometheus-operator | 3 | 2026-11-21 | feat: add autoGomemlimit field to the Alertmanager; chore: bump prom-label-proxy to v0.16.2 and promet; chore: bump alertmanager to v0.35.0 |
 | agentgateway/agentgateway | 2 | 2026-11-14 | fix: report real ResolvedRefs on delegated child r; llm: send structured-output schemas to Gemini via  |
-| rickmwas/t-aegis | 2 | 2026-11-20 | llm: send structured-output schemas to Gemini via ; fix: report real ResolvedRefs on delegated child r |
+| devmwangi/t-aegis | 2 | 2026-11-20 | llm: send structured-output schemas to Gemini via ; fix: report real ResolvedRefs on delegated child r |
 | selectriclee/dynamo-duru | 1 | 2026-11-11 | build(operator): expand kube-api-linter to full AP |
 | kubernetes-sigs/controller-tools | 1 | 2026-11-19 | 🌱 Bump k8s.io/* to v0.38.0-beta.0 (#1521) |
 | goodfire-ai/dynamo-goodfire | 1 | 2026-11-11 | build(operator): expand kube-api-linter to full AP |
@@ -318,4 +318,4 @@ dongjiang1989                  █                    1%
 
 ---
 
-*报告生成时间：2026-12-21 | 数据来源：GitHub Search API, Events API*
+*报告生成时间：2026-12-28 | 数据来源：GitHub Search API, Events API*

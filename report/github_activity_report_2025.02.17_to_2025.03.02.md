@@ -2,10 +2,10 @@
 
 > **统计周期**：2025年2月17日 — 2025年3月2日
 > **用户**：[dongjiang1989](https://github.com/dongjiang1989)（dongjiang）
-> **身份**：Baidu && Alibaba && DiDi && Huawei | Beijing
+> **身份**：Baidu && Alibaba && DiDi && Huawei | Beijing, World
 > **简介**：I like share！
 @prometheus & @agentgateway & @kubernetes-sigs team member. @ai-dynamo contributor
-> **公开仓库数**：270 | **Followers**：110 | **Following**：33
+> **公开仓库数**：272 | **Followers**：110 | **Following**：33
 
 ---
 
@@ -82,9 +82,9 @@ n2h9                           █                    2%
 
 | 日期 | 活动数 | 活跃度 | 主要工作 |
 |------|--------|--------|----------|
-| 2025-02-17（一） | 4 | ████░ | 4 项活动（prometheus/client_golang), kubeservice-stack/common, prometheus-operator/prometheus-operator)） |
-| **2025-02-18（二）** | **6** | ██████ | 6 项活动（cloudflare/ebpf_exporter), kaicontext-lab/replay-prometheus-operator-dwi1in, kaicontext-lab/replay-prometheus-operator-0y1j6b） |
-| **2025-02-19（三）** | **8** | ████████ | 8 项活动（barajeel/golang, rmathena79/lsp-eval-prometheus, Manas-Sehgxl/client-golang-night-shift） |
+| 2025-02-17（一） | 4 | ████░ | 4 项活动（kubeservice-stack/common), prometheus/client_golang), prometheus-operator/prometheus-operator)） |
+| **2025-02-18（二）** | **6** | ██████ | 6 项活动（cloudflare/ebpf_exporter), kaicontext-lab/replay-prometheus-operator-0y1j6b, prometheus-operator/prometheus-operator） |
+| **2025-02-19（三）** | **8** | ████████ | 8 项活动（chromium-full-mirror/external_github.com_prometheus_client_golang, CodeLinaro-mirror/yocto-mirrors_github_prometheus_client_golang, prometheus-operator/prometheus-operator)） |
 | 2025-02-20（四） | 0 | ░░░░░ | — |
 | 2025-02-21（五） | 0 | ░░░░░ | — |
 | 2025-02-22（六） | 0 | ░░░░░ | — |
@@ -93,7 +93,7 @@ n2h9                           █                    2%
 | 2025-02-25（二） | 3 | ███░░ | PR #58 (kubeservice-stack/modelx); dongjiang1989/mirror-action: Update README.md; kubeservice-stack/repos-mirror-action: Update READ |
 | 2025-02-26（三） | 2 | ██░░░ | dongjiang1989/mirror-action: Update README.md; kubeservice-stack/repos-mirror-action: Update READ |
 | 2025-02-27（四） | 3 | ███░░ | kaicontext-lab/replay-prometheus-operator-0y1j6b: ; prometheus-operator/prometheus-operator: feat: Add; kaicontext-lab/replay-prometheus-operator-dwi1in:  |
-| **2025-02-28（五）** | **19** | ███████████████████ | 19 项活动（kubernetes-sigs/kubebuilder), kubernetes/test-infra, kubernetes-sigs/controller-tools） |
+| **2025-02-28（五）** | **19** | ███████████████████ | 19 项活动（prometheus-operator/prometheus-operator, kubernetes/test-infra, kubernetes-sigs/kubebuilder)） |
 | 2025-03-01（六） | 0 | ░░░░░ | — |
 | 2025-03-02（日） | 2 | ██░░░ | kubernetes-sigs/controller-tools: update v1.33.0-a; jacobsee/usr-kubernetes-sigs-controller-tools: upd |
 
@@ -270,4 +270,4 @@ n2h9                           █                    2%
 
 ---
 
-*报告生成时间：2026-12-21 | 数据来源：GitHub Search API, Events API*
+*报告生成时间：2026-12-28 | 数据来源：GitHub Search API, Events API*

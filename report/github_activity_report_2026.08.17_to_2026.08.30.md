@@ -2,10 +2,10 @@
 
 > **统计周期**：2026年8月17日 — 2026年8月30日
 > **用户**：[dongjiang1989](https://github.com/dongjiang1989)（dongjiang）
-> **身份**：Baidu && Alibaba && DiDi && Huawei | Beijing
+> **身份**：Baidu && Alibaba && DiDi && Huawei | Beijing, World
 > **简介**：I like share！
 @prometheus & @agentgateway & @kubernetes-sigs team member. @ai-dynamo contributor
-> **公开仓库数**：270 | **Followers**：110 | **Following**：33
+> **公开仓库数**：272 | **Followers**：110 | **Following**：33
 
 ---
 
@@ -43,7 +43,7 @@ zhcndoc                        █                    2%
 a2aproject                     █                    2%
 enclawed                       █                    2%
 yumaitau                       █                    2%
-rickmwas                       █                    2%
+devmwangi                      █                    2%
 johan-sellstrom                █                    2%
 ```
 
@@ -61,13 +61,13 @@ johan-sellstrom                █                    2%
 
 | 指标 | 上双周 | 本双周 | 变化 | 趋势 |
 |------|--------|--------|------|------|
-| **总活动量** | 103 | **65** | -37% | 📉 -38 |
+| **总活动量** | 114 | **65** | -43% | 📉 -49 |
 | Pull Request | 31 | 26 | -16% | 📉 -5 |
 | Issue | 8 | 0 | -100% | 📉 -8 |
-| Commit | 64 | 39 | -39% | 📉 -25 |
+| Commit | 75 | 39 | -48% | 📉 -36 |
 
 - 🆕 **新增活跃仓库**：`CodeLinaro-mirror/yocto-mirrors_github_prometheus_procfs`, `Project-HAMi/HAMi`, `XHToken/Spark-X2.6`, `XHToken/Spark-plugin`, `XHToken/community`, `a2aproject/a2a-go`, `chromium-full-mirror/external_github.com_prometheus_procfs`, `enclawed/omcp`, `helloworldjhb/HAMi`, `jacobsee/usr-kubernetes-sigs-controller-tools`, `kubernetes-sigs/kubebuilder`, `modelcontextprotocol/modelcontextprotocol`, `vllm-project/aibrix`, `zhcndoc/mcp`
-- ❌ **不再活跃的仓库**：`2033276091/dolphin-mcp-pilot`, `CN-ComplianceCow/goose`, `HanMarry/modelforge`, `NousResearch/hermes-agent`, `a2aproject/A2A`, `aaif-goose/goose`, `agentgateway/community`, `agentgateway/website`, `arbutuslabs/goose-dyslexia`, `ashleemikeyoung/elroi`, `blissito/ghosty-lite`, `codyno-dev-org/Codyno-Desktop`, `colinpthomson1/Obelus`, `dongjiang1989/community-agentgateway`, `e2bgateway/e2bgateway`, `farijarifriyanto-debug/BotConnector-Core`, `gachon-star-want/pleumcode`, `iflytek/.github`, `iflytek/community`, `iflytek/dolphin-mcp-pilot`, `kineticquant/achilles-harness`, `openclaw/openclaw`, `ruykin/dogwatch`, `sara-dev12/A2A`, `sara-dev12/goose`, `shicancan/goose`, `taostat/saygm-desktop`, `yatfa-ai/goose`
+- ❌ **不再活跃的仓库**：`2033276091/dolphin-mcp-pilot`, `CN-ComplianceCow/goose`, `HanMarry/modelforge`, `NousResearch/hermes-agent`, `a2aproject/A2A`, `aaif-goose/goose`, `agentgateway/community`, `agentgateway/website`, `arbutuslabs/goose-dyslexia`, `ashleemikeyoung/elroi`, `blissito/ghosty-lite`, `cjdxb/dolphin-mcp-pilot`, `codyno-dev-org/Codyno-Desktop`, `colinpthomson1/Obelus`, `dongjiang1989/community-agentgateway`, `e2bgateway/e2bgateway`, `farijarifriyanto-debug/BotConnector-Core`, `gachon-star-want/pleumcode`, `iflytek/.github`, `iflytek/community`, `iflytek/dolphin-mcp-pilot`, `kineticquant/achilles-harness`, `maxsoft87/goose`, `openclaw/openclaw`, `ruykin/dogwatch`, `sara-dev12/A2A`, `sara-dev12/goose`, `shicancan/goose`, `taostat/saygm-desktop`, `timmpw/goose`, `yatfa-ai/goose`
 - 🔄 **工作重心转移**：从 **iflytek** 转向 **kubernetes-sigs**
 
 ---
@@ -87,18 +87,18 @@ johan-sellstrom                █                    2%
 
 | 日期 | 活动数 | 活跃度 | 主要工作 |
 |------|--------|--------|----------|
-| **2026-08-17（一）** | **5** | █████ | 5 项活动（agentgateway/agentgateway), iflytek/website, iflytek/website)） |
+| **2026-08-17（一）** | **5** | █████ | 5 项活动（iflytek/website), iflytek/website, agentgateway/agentgateway)） |
 | 2026-08-18（二） | 4 | ████░ | 4 项活动（a2aproject/a2a-go, prometheus-operator/prometheus-operator)） |
 | 2026-08-19（三） | 2 | ██░░░ | PR #8762 (prometheus-operator/prometheus-operator); prometheus-operator/prometheus-operator: update pr |
-| **2026-08-20（四）** | **5** | █████ | 5 项活动（XHToken/community, kubernetes-sigs/agent-sandbox） |
+| **2026-08-20（四）** | **5** | █████ | 5 项活动（kubernetes-sigs/agent-sandbox, XHToken/community） |
 | 2026-08-21（五） | 0 | ░░░░░ | — |
 | 2026-08-22（六） | 0 | ░░░░░ | — |
 | 2026-08-23（日） | 0 | ░░░░░ | — |
-| **2026-08-24（一）** | **9** | █████████ | 9 项活动（iflytek/website), prometheus-operator/prometheus-operator, iflytek/website） |
-| **2026-08-25（二）** | **13** | █████████████ | 13 项活动（kubernetes-sigs/controller-runtime), kubernetes-sigs/kubebuilder), kubernetes-sigs/controller-tools） |
-| **2026-08-26（三）** | **6** | ██████ | 6 项活动（iflytek/website), enclawed/omcp, modelcontextprotocol/modelcontextprotocol)） |
-| **2026-08-27（四）** | **10** | ██████████ | 10 项活动（kubernetes-sigs/controller-tools, jacobsee/usr-kubernetes-sigs-controller-tools, agentgateway/agentgateway） |
-| **2026-08-28（五）** | **10** | ██████████ | 10 项活动（XHToken/Spark-plugin, prometheus/procfs, chromium-full-mirror/external_github.com_prometheus_procfs） |
+| **2026-08-24（一）** | **9** | █████████ | 9 项活动（kubernetes-sigs/agent-sandbox), iflytek/website, prometheus-operator/prometheus-operator） |
+| **2026-08-25（二）** | **13** | █████████████ | 13 项活动（kubernetes-sigs/controller-tools, agentgateway/agentgateway), helloworldjhb/HAMi） |
+| **2026-08-26（三）** | **6** | ██████ | 6 项活动（modelcontextprotocol/modelcontextprotocol), iflytek/website, iflytek/website)） |
+| **2026-08-27（四）** | **10** | ██████████ | 10 项活动（yumaitau/magpie-gateway, devmwangi/t-aegis, XHToken/community） |
+| **2026-08-28（五）** | **10** | ██████████ | 10 项活动（XHToken/Spark-plugin), prometheus/procfs, vllm-project/aibrix)） |
 | 2026-08-29（六） | 1 | █░░░░ | kubernetes-sigs/agent-sandbox: Bump: Update golang |
 | 2026-08-30（日） | 0 | ░░░░░ | — |
 
@@ -130,7 +130,7 @@ johan-sellstrom                █                    2%
 | a2aproject | 1 | 1.5% | a2aproject/a2a-go(1) | Push |
 | enclawed | 1 | 1.5% | enclawed/omcp(1) | Push |
 | yumaitau | 1 | 1.5% | yumaitau/magpie-gateway(1) | Push |
-| rickmwas | 1 | 1.5% | rickmwas/t-aegis(1) | Push |
+| devmwangi | 1 | 1.5% | devmwangi/t-aegis(1) | Push |
 | johan-sellstrom | 1 | 1.5% | johan-sellstrom/agentgateway(1) | Push |
 
 ### 4.2 仓库详细 Top 10
@@ -280,7 +280,7 @@ johan-sellstrom                █                    2%
 | a2aproject/a2a-go | 1 | 2026-08-18 | fix(jsonrpc): lenient decode of error.data to pres |
 | enclawed/omcp | 1 | 2026-08-26 | docs: fix outdated links and incorrect repository  |
 | yumaitau/magpie-gateway | 1 | 2026-08-27 | chore: update golangci-lint plugins and enable unc |
-| rickmwas/t-aegis | 1 | 2026-08-27 | chore: update golangci-lint plugins and enable unc |
+| devmwangi/t-aegis | 1 | 2026-08-27 | chore: update golangci-lint plugins and enable unc |
 | johan-sellstrom/agentgateway | 1 | 2026-08-27 | chore: update golangci-lint plugins and enable unc |
 
 ---
@@ -297,4 +297,4 @@ johan-sellstrom                █                    2%
 
 ---
 
-*报告生成时间：2026-12-21 | 数据来源：GitHub Search API, Events API*
+*报告生成时间：2026-12-28 | 数据来源：GitHub Search API, Events API*

@@ -2,10 +2,10 @@
 
 > **统计周期**：2026年6月8日 — 2026年6月21日
 > **用户**：[dongjiang1989](https://github.com/dongjiang1989)（dongjiang）
-> **身份**：Baidu && Alibaba && DiDi && Huawei | Beijing
+> **身份**：Baidu && Alibaba && DiDi && Huawei | Beijing, World
 > **简介**：I like share！
 @prometheus & @agentgateway & @kubernetes-sigs team member. @ai-dynamo contributor
-> **公开仓库数**：270 | **Followers**：110 | **Following**：33
+> **公开仓库数**：272 | **Followers**：110 | **Following**：33
 
 ---
 
@@ -82,15 +82,15 @@ anil7000                       █                    1%
 |------|--------|--------|----------|
 | 2026-06-08（一） | 2 | ██░░░ | kaicontext-lab/replay-prometheus-operator-0y1j6b: ; prometheus-operator/prometheus-operator: validate  |
 | **2026-06-09（二）** | **10** | ██████████ | 10 项活动（prometheus-operator/prometheus-operator, dongjiang1989/opensearch-api), kaicontext-lab/replay-prometheus-operator-0y1j6b） |
-| **2026-06-10（三）** | **10** | ██████████ | 10 项活动（dongjiang1989/opensearch-api), iflytek/community, dongjiang1989/opensearch-api） |
+| **2026-06-10（三）** | **10** | ██████████ | 10 项活动（dongjiang1989/opensearch-api, iflytek/community, dongjiang1989/opensearch-api)） |
 | **2026-06-11（四）** | **8** | ████████ | 8 项活动（iflytek/website, kubernetes-sigs/prow)） |
 | **2026-06-12（五）** | **7** | ███████ | 7 项活动（iflytek/website), iflytek/website） |
 | 2026-06-13（六） | 0 | ░░░░░ | — |
 | 2026-06-14（日） | 0 | ░░░░░ | — |
 | **2026-06-15（一）** | **30** | ████████████████████ | 30 项活动（iflytek/website), iflytek/website） |
-| **2026-06-16（二）** | **11** | ███████████ | 11 项活动（iflytek/website), iflytek/memflywheel, iflytek/domux） |
-| **2026-06-17（三）** | **19** | ███████████████████ | 19 项活动（iflytek/website), kubernetes-sigs/external-dns, iflytek/iFly-Skills)） |
-| **2026-06-18（四）** | **15** | ███████████████ | 15 项活动（kubeservice-stack/modelx), iflytek/iFly-Skills), kubernetes-sigs/kubebuilder)） |
+| **2026-06-16（二）** | **11** | ███████████ | 11 项活动（iflytek/website, iflytek/memflywheel, iflytek/website)） |
+| **2026-06-17（三）** | **19** | ███████████████████ | 19 项活动（iflytek/website, kubernetes-sigs/external-dns, iflytek/website)） |
+| **2026-06-18（四）** | **15** | ███████████████ | 15 项活动（prometheus-operator/prometheus-operator, iflytek/iFly-Skills), kubernetes-sigs/kubebuilder)） |
 | 2026-06-19（五） | 1 | █░░░░ | kubernetes-sigs/kubebuilder: ⚠️ (autoupdate/v1-alp |
 | 2026-06-20（六） | 2 | ██░░░ | PR #3532 (kubernetes-sigs/controller-runtime); kubernetes-sigs/controller-runtime: update golangc |
 | 2026-06-21（日） | 3 | ███░░ | prometheus/procfs: feat(xfs): add Linux 7.0 XFS st; CodeLinaro-mirror/yocto-mirrors_github_prometheus_; chromium-full-mirror/external_github.com_prometheu |
@@ -309,4 +309,4 @@ anil7000                       █                    1%
 
 ---
 
-*报告生成时间：2026-12-21 | 数据来源：GitHub Search API, Events API*
+*报告生成时间：2026-12-28 | 数据来源：GitHub Search API, Events API*

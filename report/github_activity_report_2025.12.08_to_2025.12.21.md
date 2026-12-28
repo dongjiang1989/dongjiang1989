@@ -2,10 +2,10 @@
 
 > **统计周期**：2025年12月8日 — 2025年12月21日
 > **用户**：[dongjiang1989](https://github.com/dongjiang1989)（dongjiang）
-> **身份**：Baidu && Alibaba && DiDi && Huawei | Beijing
+> **身份**：Baidu && Alibaba && DiDi && Huawei | Beijing, World
 > **简介**：I like share！
 @prometheus & @agentgateway & @kubernetes-sigs team member. @ai-dynamo contributor
-> **公开仓库数**：270 | **Followers**：110 | **Following**：33
+> **公开仓库数**：272 | **Followers**：110 | **Following**：33
 
 ---
 
@@ -86,12 +86,12 @@ Signed-of; kubernetes-sigs/external-dns: fix typo (#6011)
 Si; anil7000/external-dns: fix typo (#6011)
 
 Signed-of |
-| **2025-12-12（五）** | **6** | ██████ | 6 项活动（prometheus-operator/prometheus-operator, kaicontext-lab/replay-prometheus-operator-0y1j6b, kubernetes-sigs/kueue)） |
+| **2025-12-12（五）** | **6** | ██████ | 6 项活动（kubeservice-stack/kubservice-charts, prometheus-operator/prometheus-operator, kaicontext-lab/replay-prometheus-operator-0y1j6b） |
 | 2025-12-13（六） | 0 | ░░░░░ | — |
 | 2025-12-14（日） | 0 | ░░░░░ | — |
-| **2025-12-15（一）** | **12** | ████████████ | 12 项活动（kubeservice-stack/lxcfs-webhook, kubernetes-sigs/controller-runtime), kubeservice-stack/lxcfs-webhook)） |
-| **2025-12-16（二）** | **5** | █████ | 5 项活动（prometheus-operator/prometheus-operator), kaicontext-lab/replay-prometheus-operator-dwi1in, kaicontext-lab/replay-prometheus-operator-0y1j6b） |
-| **2025-12-17（三）** | **7** | ███████ | 7 项活动（prometheus-operator/prometheus-operator, kaicontext-lab/replay-prometheus-operator-0y1j6b, prometheus-operator/prometheus-operator)） |
+| **2025-12-15（一）** | **12** | ████████████ | 12 项活动（kubeservice-stack/lxcfs-webhook, kubeservice-stack/lua-resty-zookeeper, kubernetes-sigs/controller-tools） |
+| **2025-12-16（二）** | **5** | █████ | 5 项活动（kaicontext-lab/replay-prometheus-operator-dwi1in, kaicontext-lab/replay-prometheus-operator-0y1j6b, prometheus-operator/prometheus-operator)） |
+| **2025-12-17（三）** | **7** | ███████ | 7 项活动（kubeservice-stack/lua-resty-zookeeper, prometheus-operator/prometheus-operator, dongjiang1989/zookeeper-registry） |
 | 2025-12-18（四） | 1 | █░░░░ | PR #8192 (prometheus-operator/prometheus-operator) |
 | 2025-12-19（五） | 3 | ███░░ | PR #1 (kubeservice-stack/lua-resty-zookeeper); kubeservice-stack/lua-resty-zookeeper: Merge pull ; kubeservice-stack/lua-resty-zookeeper: add lua lin |
 | 2025-12-20（六） | 0 | ░░░░░ | — |
@@ -263,4 +263,4 @@ Signed-of |
 
 ---
 
-*报告生成时间：2026-12-21 | 数据来源：GitHub Search API, Events API*
+*报告生成时间：2026-12-28 | 数据来源：GitHub Search API, Events API*

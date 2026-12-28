@@ -2,10 +2,10 @@
 
 > **统计周期**：2026年7月6日 — 2026年7月19日
 > **用户**：[dongjiang1989](https://github.com/dongjiang1989)（dongjiang）
-> **身份**：Baidu && Alibaba && DiDi && Huawei | Beijing
+> **身份**：Baidu && Alibaba && DiDi && Huawei | Beijing, World
 > **简介**：I like share！
 @prometheus & @agentgateway & @kubernetes-sigs team member. @ai-dynamo contributor
-> **公开仓库数**：270 | **Followers**：110 | **Following**：33
+> **公开仓库数**：272 | **Followers**：110 | **Following**：33
 
 ---
 
@@ -15,12 +15,12 @@
 
 | 维度 | 数值 |
 |------|------|
-| 涉及组织数 | **154** 个 |
-| 涉及仓库数 | **161** 个 |
+| 涉及组织数 | **152** 个 |
+| 涉及仓库数 | **159** 个 |
 | Pull Request 数 | **35** 个（已合并 35，开放 0） |
 | Issue 数 | **2** 个 |
-| Commit 数 | **318** 次 |
-| 总活动量 | **355** |
+| Commit 数 | **314** 次 |
+| 总活动量 | **351** |
 
 ### 🎯 工作重心分布
 
@@ -36,7 +36,7 @@ e2b-dev                        █                    1%
 BRIDGE-ALLAH                   █                    1%
 skirubak                       █                    1%
 yumaitau                       █                    1%
-rickmwas                       █                    1%
+devmwangi                      █                    1%
 johan-sellstrom                █                    1%
 prometheus                     █                    1%
 thanos-io                      █                    1%
@@ -53,13 +53,11 @@ Muhammad-Musharraf             █                    1%
 Chan-Yong-Kim                  █                    1%
 kiendev98                      █                    1%
 imshyma                        █                    1%
-allr-ajmx                      █                    1%
 ngpestelos-mirrors             █                    1%
 OneWhitepaper                  █                    1%
 mikefelder                     █                    1%
 shyn55                         █                    1%
 DXFB                           █                    1%
-wanliqin                       █                    1%
 KaloyanYosifov                 █                    1%
 Clawpump                       █                    1%
 Carrie111998                   █                    1%
@@ -185,9 +183,9 @@ kgateway-dev                   █                    0%
 
 1. **iflytek** 是最大贡献方向（5%），涉及 3 个仓库，共 18 次活动。
 2. 共 **35** 个 PR 已合并，覆盖 14 个仓库。
-3. 活跃高峰出现在 **2026-07-15**（275 次活动），展现了高强度的工作节奏。
+3. 活跃高峰出现在 **2026-07-15**（271 次活动），展现了高强度的工作节奏。
 4. 创建了 **2** 个 Issue，涉及项目规划、Bug 追踪和社区互动。
-5. 在 157 个仓库提交了 **318** 次代码。
+5. 在 155 个仓库提交了 **314** 次代码。
 
 ### 📊 与上一个双周对比
 
@@ -195,13 +193,13 @@ kgateway-dev                   █                    0%
 
 | 指标 | 上双周 | 本双周 | 变化 | 趋势 |
 |------|--------|--------|------|------|
-| **总活动量** | 109 | **355** | +226% | 📈 +246 |
+| **总活动量** | 111 | **351** | +216% | 📈 +240 |
 | Pull Request | 38 | 35 | -8% | 📉 -3 |
 | Issue | 15 | 2 | -87% | 📉 -13 |
-| Commit | 56 | 318 | +468% | 📈 +262 |
+| Commit | 58 | 314 | +441% | 📈 +256 |
 
-- 🆕 **新增活跃仓库**：`0xgitpushpray/hermes-agent`, `1deat0r/3V0-Agent`, `1deat0r/axiom-agent-legacy`, `1deat0r/f1nance-agent`, `7hqzd4gtvq-del/namig-agent`, `A-C-I-SOFTWARE-AND-DEVELOPMENT/M.U.S.E`, `Ablankpaper/aera-runtime`, `Ansatz-agent/hermes-agent`, `Bear615/houseofagents`, `Brez421/hermes-agent`, `CaravelaLabs/CaravelaWinDesktop`, `Carrie111998/Hermes`, `Chan-Yong-Kim/Hermes-Agent-Training`, `ChatArch/hermes-agent`, `Clawpump/claw-agent`, `DXFB/hermes-agent-v2026.8.19`, `DavidMcFarlin/hermes-agent-evolved`, `Goquest-Media/hermes-agent-stable`, `HaroPad-Hermes/hermes-agent`, `InSelfControll/relayhelm`, `Jaikarans2003/okvevo-app-local-machine`, `JanIngoHaas/hermes-agent`, `Jasonsun77/hermes-desktop-remote`, `KaloyanYosifov/hermes-agent`, `LMPrado-DZ23/Hermes-OmniRoute-Studio`, `LT-enoch/hermes-agent`, `Lexus2016/hermes-agent-evolution`, `MaanavN/Mercury`, `Matt0080828/hermes-agent-iot`, `Milize21/paradise_Hermes`, `Muhammad-Musharraf/hermes-agent`, `OneWhitepaper/Aino`, `Pakeshiel/hermes-agent`, `RBNoronha/hermes-agent`, `Rakshan001/hermes-lab`, `Rhojer/koda-agent`, `Rohit-Kuinkel/HermesAgent`, `Sanjaykumar2-creator/aispm-test-33`, `Soham407/hermes-assistants`, `StephenZ06/hermes-agent`, `Steve-in-TX/hermes-agent`, `Stockfish18/hermes-agent`, `TwitterArchives/ad`, `Vibarche/indagis-agent`, `abboltuz/hermes-agent`, `abhraweb-boop/ariadne`, `airclear/hermes-agent`, `aivrar/portable-hermes-agent`, `alechn/hermes-agent`, `allr-ajmx/allr-agent`, `aperturerobotics/prometheus-lite`, `ashishnotfound/iris-bot`, `ashneil12/vanilla-hermes-agent-canary`, `baominh5xx2/ResearchOS-Agent`, `bhaweshkrsingh-in/ideaHermes`, `bhaweshkrsingh/ideaHermes`, `bhodgens/hermes-agent`, `bignormal/aera-runtime`, `br41s/hermes-sandbox`, `cachacon-ai/hermes-agent-linux-pantheon`, `chidionyema/hermes-agent`, `cncf/landscape`, `codehornets/hermes-codehornets`, `connectrpc/connect-go`, `connectrpc/connect-py`, `cryztoobal/Hermes-Orquestador`, `csmiller34/hermes-agent-xmpp`, `csorrells42/Photon`, `cxnaive/hermes-agent-llbot`, `cyt9772/hermes-agent`, `demogxp-mig/prometheus`, `demogxp-mig2/prometheus`, `dimayugabenedict75/hermes-agent`, `dleeshueling-star/https-github.com-NousResearch-hermes-agent`, `dmantipinai-hash/hermes-agent`, `dongjiang1989/connect-py`, `dongjiang1989/memflywheel`, `e2b-dev/E2B`, `embryo-zero/embryo-monitor`, `feiguang50-hub/HermesAgentDIY`, `geminiyubing-jpg/hermes-agent`, `gitLongjie/yunclaw-desktop`, `grafana/mimir-prometheus`, `halah-lo/hermes-halahlo`, `hermes-3640/hermes-agent`, `hushh-labs/hussh-one-hermes`, `i-enliven/hermes-agent`, `iforaa/druzhok-hermes`, `iiyang1016/HerBot`, `imshyma/Cloudysoul-marketing`, `imxiaoxin13/Hermes`, `jabgalex/hermes-agent`, `jankratochvilcz/hermes-agent`, `jnorthrup/hermes-trikeshed-graalpy-archive`, `junhoolee/hermes-agent`, `kiendev98/hermes-agent-mochi`, `kienntpixon/pixi-agent`, `kylanj7/hermes-agent-stock-market-analysis`, `letruk33-droid/drop333`, `liquiaisubs-sudo/liqui-hermes-deploy`, `luluthehungrycat/edgmes-agent`, `luthfisy/hermes-agent`, `mikefelder/hermes-agent-azure-terraform`, `mktest2179-a11y/ulkucu-baba`, `mmcen/hermes-anynines`, `mustafacem/hermes-budget-explore`, `nastechai/Updates`, `nastechresearch/nastech-agent`, `neeraj-mittal/kgateway`, `ngpestelos-mirrors/hermes-agent`, `october-dev/loki`, `pakgun10/hermesagent`, `pbga0517/Henry-hermes-agent`, `plm66/hermes-delegate`, `prometheus/prometheus`, `prometheus/sigv4`, `reck74/Janitor-Agent`, `richard-guan-dev/hermes-agent`, `riddhimaaan/eternal`, `rontowerdragonsingingZi/hermes-agent-backup`, `saimunprince/digital-partner`, `sandfairy1219/hermes-agent`, `shalomfriss/hermex`, `shawnlinator/beryl-seal`, `shyn55/hermes-agent2`, `sjuxax/hermes-agent-not-a-fork`, `sligo-droid/hermes-agent`, `smc-copilot/hermes-agent`, `swarajvadakkedath/eve-hermes-agent`, `takeeeasy/hermes-agent`, `tamstuz/hermes`, `thanos-io/thanos`, `tigermkiiiddd/hermes-agent-stable`, `to-ge-da/hermes-agent-sdk`, `tolgaakcaoglu/hafiye`, `uudruid74/hermes-agent`, `uxheavy/hermes-agent-P17`, `wanliqin/hermes-agent`, `weareturnone/hermes-agent`, `wjsgudrnr12/rodi-cli`, `xRetr00/Marvi`, `xiaoping1111/hermes-cn`, `xmonader/hermes-agent-mirror`, `ykoh42/async-hermes-agent`, `zacharyjleach-stack/Aries`, `zaorenn/thefool-desktop`, `zapabob/aonovis`, `zed-wong/hermesbot`
-- ❌ **不再活跃的仓库**：`CodeLinaro-mirror/yocto-mirrors_github_prometheus_procfs`, `NousResearch/hermes-agent`, `aaif-goose/goose`, `chromium-full-mirror/external_github.com_prometheus_procfs`, `dongjiang1989/agentgateway`, `dongjiang1989/dongjiang1989`, `dongjiang1989/kgateway`, `iflytek/.github`, `iflytek/astron-agent`, `iflytek/community`, `iflytek/domux`, `iflytek/iFly-Skills`, `jacobsee/usr-kubernetes-sigs-controller-tools`, `kubernetes-sigs/controller-tools`, `kubeservice-stack/echo`, `luxi233/astron-agent`, `prometheus/procfs`, `ynyyzyrf/astron`
+- 🆕 **新增活跃仓库**：`0xgitpushpray/hermes-agent`, `1deat0r/3V0-Agent`, `1deat0r/axiom-agent-legacy`, `1deat0r/f1nance-agent`, `7hqzd4gtvq-del/namig-agent`, `A-C-I-SOFTWARE-AND-DEVELOPMENT/M.U.S.E`, `Ablankpaper/aera-runtime`, `Ansatz-agent/hermes-agent`, `Bear615/houseofagents`, `Brez421/hermes-agent`, `CaravelaLabs/CaravelaWinDesktop`, `Carrie111998/Hermes`, `Chan-Yong-Kim/Hermes-Agent-Training`, `ChatArch/hermes-agent`, `Clawpump/claw-agent`, `DXFB/hermes-agent-v2026.8.19`, `DavidMcFarlin/hermes-agent-evolved`, `Goquest-Media/hermes-agent-stable`, `HaroPad-Hermes/hermes-agent`, `InSelfControll/relayhelm`, `Jaikarans2003/okvevo-app-local-machine`, `JanIngoHaas/hermes-agent`, `Jasonsun77/hermes-desktop-remote`, `KaloyanYosifov/hermes-agent`, `LMPrado-DZ23/Hermes-OmniRoute-Studio`, `LT-enoch/hermes-agent`, `Lexus2016/hermes-agent-evolution`, `MaanavN/Mercury`, `Matt0080828/hermes-agent-iot`, `Milize21/paradise_Hermes`, `Muhammad-Musharraf/hermes-agent`, `OneWhitepaper/Aino`, `Pakeshiel/hermes-agent`, `RBNoronha/hermes-agent`, `Rakshan001/hermes-lab`, `Rhojer/koda-agent`, `Rohit-Kuinkel/HermesAgent`, `Sanjaykumar2-creator/aispm-test-33`, `Soham407/hermes-assistants`, `StephenZ06/hermes-agent`, `Steve-in-TX/hermes-agent`, `Stockfish18/hermes-agent`, `TwitterArchives/ad`, `Vibarche/indagis-agent`, `abboltuz/hermes-agent`, `abhraweb-boop/ariadne`, `airclear/hermes-agent`, `aivrar/portable-hermes-agent`, `alechn/hermes-agent`, `aperturerobotics/prometheus-lite`, `ashishnotfound/iris-bot`, `ashneil12/vanilla-hermes-agent-canary`, `baominh5xx2/ResearchOS-Agent`, `bhaweshkrsingh-in/ideaHermes`, `bhaweshkrsingh/ideaHermes`, `bhodgens/hermes-agent`, `bignormal/aera-runtime`, `br41s/hermes-sandbox`, `cachacon-ai/hermes-agent-linux-pantheon`, `chidionyema/hermes-agent`, `cncf/landscape`, `codehornets/hermes-codehornets`, `connectrpc/connect-go`, `connectrpc/connect-py`, `cryztoobal/Hermes-Orquestador`, `csmiller34/hermes-agent-xmpp`, `csorrells42/Photon`, `cxnaive/hermes-agent-llbot`, `cyt9772/hermes-agent`, `demogxp-mig/prometheus`, `demogxp-mig2/prometheus`, `dimayugabenedict75/hermes-agent`, `dleeshueling-star/https-github.com-NousResearch-hermes-agent`, `dmantipinai-hash/hermes-agent`, `dongjiang1989/connect-py`, `dongjiang1989/memflywheel`, `e2b-dev/E2B`, `embryo-zero/embryo-monitor`, `feiguang50-hub/HermesAgentDIY`, `geminiyubing-jpg/hermes-agent`, `gitLongjie/yunclaw-desktop`, `grafana/mimir-prometheus`, `halah-lo/hermes-halahlo`, `hermes-3640/hermes-agent`, `hushh-labs/hussh-one-hermes`, `i-enliven/hermes-agent`, `iforaa/druzhok-hermes`, `iiyang1016/HerBot`, `imshyma/Cloudysoul-marketing`, `imxiaoxin13/Hermes`, `jabgalex/hermes-agent`, `jankratochvilcz/hermes-agent`, `jnorthrup/hermes-trikeshed-graalpy-archive`, `junhoolee/hermes-agent`, `kiendev98/hermes-agent-mochi`, `kienntpixon/pixi-agent`, `kylanj7/hermes-agent-stock-market-analysis`, `letruk33-droid/drop333`, `liquiaisubs-sudo/liqui-hermes-deploy`, `luluthehungrycat/edgmes-agent`, `luthfisy/hermes-agent`, `mikefelder/hermes-agent-azure-terraform`, `mktest2179-a11y/ulkucu-baba`, `mmcen/hermes-anynines`, `mustafacem/hermes-budget-explore`, `nastechai/Updates`, `nastechresearch/nastech-agent`, `neeraj-mittal/kgateway`, `ngpestelos-mirrors/hermes-agent`, `october-dev/loki`, `pakgun10/hermesagent`, `pbga0517/Henry-hermes-agent`, `plm66/hermes-delegate`, `prometheus/prometheus`, `prometheus/sigv4`, `reck74/Janitor-Agent`, `richard-guan-dev/hermes-agent`, `riddhimaaan/eternal`, `rontowerdragonsingingZi/hermes-agent-backup`, `saimunprince/digital-partner`, `sandfairy1219/hermes-agent`, `shalomfriss/hermex`, `shawnlinator/beryl-seal`, `shyn55/hermes-agent2`, `sjuxax/hermes-agent-not-a-fork`, `sligo-droid/hermes-agent`, `smc-copilot/hermes-agent`, `swarajvadakkedath/eve-hermes-agent`, `takeeeasy/hermes-agent`, `tamstuz/hermes`, `thanos-io/thanos`, `tigermkiiiddd/hermes-agent-stable`, `to-ge-da/hermes-agent-sdk`, `tolgaakcaoglu/hafiye`, `uudruid74/hermes-agent`, `uxheavy/hermes-agent-P17`, `weareturnone/hermes-agent`, `wjsgudrnr12/rodi-cli`, `xRetr00/Marvi`, `xiaoping1111/hermes-cn`, `xmonader/hermes-agent-mirror`, `ykoh42/async-hermes-agent`, `zacharyjleach-stack/Aries`, `zaorenn/thefool-desktop`, `zapabob/aonovis`, `zed-wong/hermesbot`
+- ❌ **不再活跃的仓库**：`CodeLinaro-mirror/yocto-mirrors_github_prometheus_procfs`, `NousResearch/hermes-agent`, `aaif-goose/goose`, `chenwowo-2/astron-shy`, `chromium-full-mirror/external_github.com_prometheus_procfs`, `dongjiang1989/agentgateway`, `dongjiang1989/dongjiang1989`, `dongjiang1989/kgateway`, `iflytek/.github`, `iflytek/astron-agent`, `iflytek/community`, `iflytek/domux`, `iflytek/iFly-Skills`, `jacobsee/usr-kubernetes-sigs-controller-tools`, `kubernetes-sigs/controller-tools`, `kubeservice-stack/echo`, `luxi233/astron-agent`, `prometheus/procfs`, `ynyyzyrf/astron`
 - ✅ **工作重心稳定**：继续聚焦 **iflytek**
 
 ---
@@ -210,10 +208,10 @@ kgateway-dev                   █                    0%
 
 | 指标 | 数量 | 说明 |
 |------|------|------|
-| 📊 **总活动** | **355** | PR + Issue + Commit |
+| 📊 **总活动** | **351** | PR + Issue + Commit |
 | 📝 **Pull Request** | 35 | 已合并 35，开放 0 |
 | 📋 **Issue** | 2 | 创建 Issue |
-| 💻 **Commit** | 318 | 代码提交 |
+| 💻 **Commit** | 314 | 代码提交 |
 
 ---
 
@@ -221,22 +219,22 @@ kgateway-dev                   █                    0%
 
 | 日期 | 活动数 | 活跃度 | 主要工作 |
 |------|--------|--------|----------|
-| **2026-07-06（一）** | **9** | █████████ | 9 项活动（iflytek/website), dongjiang1989/memflywheel), prometheus-operator/prometheus-operator） |
-| **2026-07-07（二）** | **8** | ████████ | 8 项活动（iflytek/astron-harness-tutorial, agentgateway/agentgateway, iflytek/website） |
-| **2026-07-08（三）** | **15** | ███████████████ | 15 项活动（iflytek/website), agentgateway/agentgateway, BRIDGE-ALLAH/MW-GATEWAY） |
-| **2026-07-09（四）** | **8** | ████████ | 8 项活动（prometheus-operator/prometheus-operator, prometheus/sigv4), kaicontext-lab/replay-prometheus-operator-0y1j6b） |
+| **2026-07-06（一）** | **9** | █████████ | 9 项活动（iflytek/memflywheel, prometheus-operator/prometheus-operator, iflytek/website)） |
+| **2026-07-07（二）** | **8** | ████████ | 8 项活动（iflytek/website, skirubak/agentgateway, yumaitau/magpie-gateway） |
+| **2026-07-08（三）** | **15** | ███████████████ | 15 项活动（skirubak/agentgateway, agentgateway/agentgateway), iflytek/website)） |
+| **2026-07-09（四）** | **8** | ████████ | 8 项活动（kubernetes-sigs/agent-sandbox), iflytek/website, prometheus-operator/prometheus-operator） |
 | 2026-07-10（五） | 0 | ░░░░░ | — |
-| **2026-07-11（六）** | **5** | █████ | 5 项活动（dongjiang1989/connect-py), e2b-dev/E2B), kubernetes-sigs/agent-sandbox)） |
+| **2026-07-11（六）** | **5** | █████ | 5 项活动（connectrpc/connect-py), dongjiang1989/connect-py), kubernetes-sigs/agent-sandbox)） |
 | 2026-07-12（日） | 0 | ░░░░░ | — |
-| 2026-07-13（一） | 4 | ████░ | 4 项活动（e2b-dev/E2B), connectrpc/connect-go), connectrpc/connect-py） |
-| **2026-07-14（二）** | **8** | ████████ | 8 项活动（iflytek/website), kgateway-dev/kgateway, iflytek/memflywheel） |
-| **2026-07-15（三）** | **275** | ████████████████████ | 275 项活动（kylanj7/hermes-agent-stock-market-analysis, zed-wong/hermesbot, smc-copilot/hermes-agent） |
-| **2026-07-16（四）** | **18** | ██████████████████ | 18 项活动（demogxp-mig2/prometheus, prometheus/prometheus, demogxp-mig/prometheus） |
-| 2026-07-17（五） | 4 | ████░ | 4 项活动（iflytek/website), iflytek/memflywheel, iflytek/website） |
+| 2026-07-13（一） | 4 | ████░ | 4 项活动（connectrpc/connect-go), connectrpc/connect-py, e2b-dev/E2B)） |
+| **2026-07-14（二）** | **8** | ████████ | 8 项活动（iflytek/website, iflytek/memflywheel, iflytek/website)） |
+| **2026-07-15（三）** | **271** | ████████████████████ | 271 项活动（connectrpc/connect-py), kiendev98/hermes-agent-mochi, DavidMcFarlin/hermes-agent-evolved） |
+| **2026-07-16（四）** | **18** | ██████████████████ | 18 项活动（embryo-zero/embryo-monitor, kubernetes-sigs/agent-sandbox), prometheus/prometheus） |
+| 2026-07-17（五） | 4 | ████░ | 4 项活动（iflytek/website), connectrpc/connect-go, iflytek/memflywheel） |
 | 2026-07-18（六） | 0 | ░░░░░ | — |
 | 2026-07-19（日） | 0 | ░░░░░ | — |
 
-> **活跃高峰**：2026-07-15（275 次活动）为最高峰。
+> **活跃高峰**：2026-07-15（271 次活动）为最高峰。
 
 ---
 
@@ -253,13 +251,13 @@ kgateway-dev                   █                    0%
 | 1deat0r | 6 | 1.7% | 1deat0r/3V0-Agent(2), 1deat0r/axiom-agent-legacy(2), 1deat0r/f1nance-agent(2) | Push |
 | agentgateway | 5 | 1.4% | agentgateway/agentgateway(5) | PR, Push |
 | kaicontext-lab | 4 | 1.1% | kaicontext-lab/replay-prometheus-operator-0y1j6b(4) | Push |
-| e2b-dev | 3 | 0.8% | e2b-dev/E2B(3) | PR |
-| BRIDGE-ALLAH | 3 | 0.8% | BRIDGE-ALLAH/MW-GATEWAY(3) | Push |
-| skirubak | 3 | 0.8% | skirubak/agentgateway(3) | Push |
-| yumaitau | 3 | 0.8% | yumaitau/magpie-gateway(3) | Push |
-| rickmwas | 3 | 0.8% | rickmwas/t-aegis(3) | Push |
-| johan-sellstrom | 3 | 0.8% | johan-sellstrom/agentgateway(3) | Push |
-| prometheus | 3 | 0.8% | prometheus/prometheus(2), prometheus/sigv4(1) | PR, Push |
+| e2b-dev | 3 | 0.9% | e2b-dev/E2B(3) | PR |
+| BRIDGE-ALLAH | 3 | 0.9% | BRIDGE-ALLAH/MW-GATEWAY(3) | Push |
+| skirubak | 3 | 0.9% | skirubak/agentgateway(3) | Push |
+| yumaitau | 3 | 0.9% | yumaitau/magpie-gateway(3) | Push |
+| devmwangi | 3 | 0.9% | devmwangi/t-aegis(3) | Push |
+| johan-sellstrom | 3 | 0.9% | johan-sellstrom/agentgateway(3) | Push |
+| prometheus | 3 | 0.9% | prometheus/prometheus(2), prometheus/sigv4(1) | PR, Push |
 | thanos-io | 2 | 0.6% | thanos-io/thanos(2) | PR, Push |
 | cncf | 2 | 0.6% | cncf/landscape(2) | PR, Push |
 | october-dev | 2 | 0.6% | october-dev/loki(2) | Push |
@@ -274,13 +272,11 @@ kgateway-dev                   █                    0%
 | Chan-Yong-Kim | 2 | 0.6% | Chan-Yong-Kim/Hermes-Agent-Training(2) | Push |
 | kiendev98 | 2 | 0.6% | kiendev98/hermes-agent-mochi(2) | Push |
 | imshyma | 2 | 0.6% | imshyma/Cloudysoul-marketing(2) | Push |
-| allr-ajmx | 2 | 0.6% | allr-ajmx/allr-agent(2) | Push |
 | ngpestelos-mirrors | 2 | 0.6% | ngpestelos-mirrors/hermes-agent(2) | Push |
 | OneWhitepaper | 2 | 0.6% | OneWhitepaper/Aino(2) | Push |
 | mikefelder | 2 | 0.6% | mikefelder/hermes-agent-azure-terraform(2) | Push |
 | shyn55 | 2 | 0.6% | shyn55/hermes-agent2(2) | Push |
 | DXFB | 2 | 0.6% | DXFB/hermes-agent-v2026.8.19(2) | Push |
-| wanliqin | 2 | 0.6% | wanliqin/hermes-agent(2) | Push |
 | KaloyanYosifov | 2 | 0.6% | KaloyanYosifov/hermes-agent(2) | Push |
 | Clawpump | 2 | 0.6% | Clawpump/claw-agent(2) | Push |
 | Carrie111998 | 2 | 0.6% | Carrie111998/Hermes(2) | Push |
@@ -470,7 +466,7 @@ kgateway-dev                   █                    0%
 
 | # | 仓库 | Issue | 标题 | 状态 |
 |---|------|-------|------|------|
-| 1 | kubernetes-sigs/agent-sandbox | [#1154](https://github.com/kubernetes-sigs/agent-sandbox/issues/1154) | Proposal: Add E2B-compatible HTTP API gateway for seamless SDK migrati | 🟢 开放 |
+| 1 | kubernetes-sigs/agent-sandbox | [#1154](https://github.com/kubernetes-sigs/agent-sandbox/issues/1154) | Proposal: Add E2B-compatible HTTP API gateway for seamless SDK migrati | ✅ 已关闭 |
 | 2 | iflytek/memflywheel | [#31](https://github.com/iflytek/memflywheel/issues/31) | feat(e2e): Add E2E automated test coverage for PI, Hermas, Openclaw, O | ✅ 已关闭 |
 
 ---
@@ -550,7 +546,7 @@ kgateway-dev                   █                    0%
 | skirubak/agentgateway | 3 | 2026-07-08 | fix: Remove duplicate CEL validation markers (#246; test: add goleak to detect goroutine leaks in cont; feat(metrics): add agentgateway_controller_build_i |
 | connectrpc/connect-py | 3 | 2026-07-14 | Add note about http client ownership to client doc; Avoid unnecessary copies in IdentityCompression an; Avoid quadratic buffer copies in EnvelopeReader st |
 | yumaitau/magpie-gateway | 3 | 2026-07-08 | fix: Remove duplicate CEL validation markers (#246; test: add goleak to detect goroutine leaks in cont; feat(metrics): add agentgateway_controller_build_i |
-| rickmwas/t-aegis | 3 | 2026-07-08 | fix: Remove duplicate CEL validation markers (#246; test: add goleak to detect goroutine leaks in cont; feat(metrics): add agentgateway_controller_build_i |
+| devmwangi/t-aegis | 3 | 2026-07-08 | fix: Remove duplicate CEL validation markers (#246; test: add goleak to detect goroutine leaks in cont; feat(metrics): add agentgateway_controller_build_i |
 | johan-sellstrom/agentgateway | 3 | 2026-07-08 | fix: Remove duplicate CEL validation markers (#246; test: add goleak to detect goroutine leaks in cont; feat(metrics): add agentgateway_controller_build_i |
 | iflytek/memflywheel | 3 | 2026-07-14 | feat(e2e): add unified data-driven K8s E2E test fr; feat(e2e): add OpenClaw agent to K8s E2E test fram; security(deps): upgrade esbuild to 0.28.1 to resol |
 | october-dev/loki | 2 | 2026-07-15 | fix(cli): dispatch /indicator to set the busy-indi; fix(skills-hub): include owner in ClawHub source U |
@@ -565,13 +561,11 @@ kgateway-dev                   █                    0%
 | Chan-Yong-Kim/Hermes-Agent-Training | 2 | 2026-07-15 | fix(cli): dispatch /indicator to set the busy-indi; fix(skills-hub): include owner in ClawHub source U |
 | kiendev98/hermes-agent-mochi | 2 | 2026-07-15 | fix(cli): dispatch /indicator to set the busy-indi; fix(skills-hub): include owner in ClawHub source U |
 | imshyma/Cloudysoul-marketing | 2 | 2026-07-15 | fix(cli): dispatch /indicator to set the busy-indi; fix(skills-hub): include owner in ClawHub source U |
-| allr-ajmx/allr-agent | 2 | 2026-07-15 | fix(cli): dispatch /indicator to set the busy-indi; fix(skills-hub): include owner in ClawHub source U |
 | ngpestelos-mirrors/hermes-agent | 2 | 2026-07-15 | fix(cli): dispatch /indicator to set the busy-indi; fix(skills-hub): include owner in ClawHub source U |
 | OneWhitepaper/Aino | 2 | 2026-07-15 | fix(cli): dispatch /indicator to set the busy-indi; fix(skills-hub): include owner in ClawHub source U |
 | mikefelder/hermes-agent-azure-terraform | 2 | 2026-07-15 | fix(cli): dispatch /indicator to set the busy-indi; fix(skills-hub): include owner in ClawHub source U |
 | shyn55/hermes-agent2 | 2 | 2026-07-15 | fix(cli): dispatch /indicator to set the busy-indi; fix(skills-hub): include owner in ClawHub source U |
 | DXFB/hermes-agent-v2026.8.19 | 2 | 2026-07-15 | fix(cli): dispatch /indicator to set the busy-indi; fix(skills-hub): include owner in ClawHub source U |
-| wanliqin/hermes-agent | 2 | 2026-07-15 | fix(cli): dispatch /indicator to set the busy-indi; fix(skills-hub): include owner in ClawHub source U |
 | KaloyanYosifov/hermes-agent | 2 | 2026-07-15 | fix(cli): dispatch /indicator to set the busy-indi; fix(skills-hub): include owner in ClawHub source U |
 | Clawpump/claw-agent | 2 | 2026-07-15 | fix(cli): dispatch /indicator to set the busy-indi; fix(skills-hub): include owner in ClawHub source U |
 | Carrie111998/Hermes | 2 | 2026-07-15 | fix(cli): dispatch /indicator to set the busy-indi; fix(skills-hub): include owner in ClawHub source U |
@@ -717,4 +711,4 @@ kgateway-dev                   █                    0%
 
 ---
 
-*报告生成时间：2026-12-21 | 数据来源：GitHub Search API, Events API*
+*报告生成时间：2026-12-28 | 数据来源：GitHub Search API, Events API*

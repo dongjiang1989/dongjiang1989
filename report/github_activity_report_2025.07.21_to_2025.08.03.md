@@ -2,10 +2,10 @@
 
 > **统计周期**：2025年7月21日 — 2025年8月3日
 > **用户**：[dongjiang1989](https://github.com/dongjiang1989)（dongjiang）
-> **身份**：Baidu && Alibaba && DiDi && Huawei | Beijing
+> **身份**：Baidu && Alibaba && DiDi && Huawei | Beijing, World
 > **简介**：I like share！
 @prometheus & @agentgateway & @kubernetes-sigs team member. @ai-dynamo contributor
-> **公开仓库数**：270 | **Followers**：110 | **Following**：33
+> **公开仓库数**：272 | **Followers**：110 | **Following**：33
 
 ---
 
@@ -84,19 +84,19 @@ jimmidyson                     █                    1%
 
 | 日期 | 活动数 | 活跃度 | 主要工作 |
 |------|--------|--------|----------|
-| **2025-07-21（一）** | **15** | ███████████████ | 15 项活动（kubernetes-sigs/controller-tools, jacobsee/usr-kubernetes-sigs-controller-tools, prometheus-operator/prometheus-operator） |
+| **2025-07-21（一）** | **15** | ███████████████ | 15 项活动（prometheus/procfs, prometheus-operator/prometheus-operator, kaicontext-lab/replay-prometheus-operator-0y1j6b） |
 | 2025-07-22（二） | 0 | ░░░░░ | — |
-| 2025-07-23（三） | 4 | ████░ | 4 项活动（prometheus-operator/prometheus-operator), kaicontext-lab/replay-prometheus-operator-dwi1in, kaicontext-lab/replay-prometheus-operator-0y1j6b） |
-| **2025-07-24（四）** | **20** | ████████████████████ | 20 项活动（tmohanvamsi/kagent, erauner12/kagent-detached, pukacho/kagent） |
+| 2025-07-23（三） | 4 | ████░ | 4 项活动（kaicontext-lab/replay-prometheus-operator-dwi1in, kaicontext-lab/replay-prometheus-operator-0y1j6b, prometheus-operator/prometheus-operator)） |
+| **2025-07-24（四）** | **20** | ████████████████████ | 20 项活动（erauner12/kagent-detached, prometheus-operator/prometheus-operator, kagent-dev/kagent） |
 | 2025-07-25（五） | 1 | █░░░░ | PR #650 (kagent-dev/kagent) |
 | 2025-07-26（六） | 0 | ░░░░░ | — |
 | 2025-07-27（日） | 0 | ░░░░░ | — |
 | 2025-07-28（一） | 0 | ░░░░░ | — |
-| **2025-07-29（二）** | **5** | █████ | 5 项活动（prometheus-operator/prometheus-operator), kaicontext-lab/replay-prometheus-operator-dwi1in, kaicontext-lab/replay-prometheus-operator-0y1j6b） |
-| **2025-07-30（三）** | **6** | ██████ | 6 项活动（prometheus-operator/prometheus-operator, jacobsee/usr-kubernetes-sigs-controller-tools, kubernetes-sigs/controller-tools） |
-| **2025-07-31（四）** | **8** | ████████ | 8 项活动（kubernetes-sigs/controller-runtime), jacobsee/usr-kubernetes-sigs-controller-tools, kubernetes-sigs/controller-tools） |
+| **2025-07-29（二）** | **5** | █████ | 5 项活动（kaicontext-lab/replay-prometheus-operator-dwi1in, kaicontext-lab/replay-prometheus-operator-0y1j6b, prometheus-operator/prometheus-operator)） |
+| **2025-07-30（三）** | **6** | ██████ | 6 项活动（prometheus-operator/prometheus-operator, kaicontext-lab/replay-prometheus-operator-0y1j6b, kubernetes-sigs/controller-tools)） |
+| **2025-07-31（四）** | **8** | ████████ | 8 项活动（kubernetes-sigs/controller-tools, dongjiang1989/dongjiang1989, kubernetes-sigs/controller-tools)） |
 | 2025-08-01（五） | 0 | ░░░░░ | — |
-| **2025-08-02（六）** | **10** | ██████████ | 10 项活动（punith1006/LaaS-Hami, jimmidyson/kcp-cluster-api, Caiovsk10/testeclone） |
+| **2025-08-02（六）** | **10** | ██████████ | 10 项活动（chrischdi/openshift-cluster-api, Project-HAMi/HAMi-core, punith1006/LaaS-Hami） |
 | 2025-08-03（日） | 0 | ░░░░░ | — |
 
 > **活跃高峰**：2025-07-24（20 次活动）为最高峰。
@@ -285,4 +285,4 @@ jimmidyson                     █                    1%
 
 ---
 
-*报告生成时间：2026-12-21 | 数据来源：GitHub Search API, Events API*
+*报告生成时间：2026-12-28 | 数据来源：GitHub Search API, Events API*

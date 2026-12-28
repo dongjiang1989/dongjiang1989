@@ -2,10 +2,10 @@
 
 > **统计周期**：2026年8月31日 — 2026年9月13日
 > **用户**：[dongjiang1989](https://github.com/dongjiang1989)（dongjiang）
-> **身份**：Baidu && Alibaba && DiDi && Huawei | Beijing
+> **身份**：Baidu && Alibaba && DiDi && Huawei | Beijing, World
 > **简介**：I like share！
 @prometheus & @agentgateway & @kubernetes-sigs team member. @ai-dynamo contributor
-> **公开仓库数**：270 | **Followers**：110 | **Following**：33
+> **公开仓库数**：272 | **Followers**：110 | **Following**：33
 
 ---
 
@@ -15,33 +15,33 @@
 
 | 维度 | 数值 |
 |------|------|
-| 涉及组织数 | **43** 个 |
-| 涉及仓库数 | **55** 个 |
+| 涉及组织数 | **45** 个 |
+| 涉及仓库数 | **57** 个 |
 | Pull Request 数 | **34** 个（已合并 28，开放 6） |
 | Issue 数 | **19** 个 |
-| Commit 数 | **79** 次 |
-| 总活动量 | **132** |
+| Commit 数 | **81** 次 |
+| 总活动量 | **134** |
 
 ### 🎯 工作重心分布
 
 ```
 e2bgateway                     ████                 24%
 kubernetes-sigs                █                    8%
-prometheus                     █                    8%
+prometheus                     █                    7%
 prometheus-operator            █                    7%
 agentgateway                   █                    6%
-iflytek                        █                    5%
+iflytek                        █                    4%
 XHToken                        █                    4%
 a-ghorbani                     █                    2%
 BRIDGE-ALLAH                   █                    2%
 yumaitau                       █                    2%
-rickmwas                       █                    2%
+devmwangi                      █                    2%
 johan-sellstrom                █                    2%
-mybigday                       █                    2%
-ollama                         █                    2%
-dongjiang1989                  █                    2%
-joshuajimenezw-spec            █                    2%
-shawnlinator                   █                    2%
+mybigday                       █                    1%
+ollama                         █                    1%
+dongjiang1989                  █                    1%
+joshuajimenezw-spec            █                    1%
+shawnlinator                   █                    1%
 PC267                          █                    1%
 jangid-ankit                   █                    1%
 techphonever                   █                    1%
@@ -49,10 +49,10 @@ Solarity-AI                    █                    1%
 grafana                        █                    1%
 danylomaiberov-max             █                    1%
 gurpyarsingh6367-create        █                    1%
+jicki                          █                    1%
 linarezwilyer2-boop            █                    1%
 chromium-full-mirror           █                    1%
 skullrex0987-ctrl              █                    1%
-BallParkBanter                 █                    1%
 jacobsee                       █                    1%
 velmurugan61682-ai             █                    1%
 lucaslevitation-cyber          █                    1%
@@ -65,8 +65,10 @@ Kanhaiyamisra                  █                    1%
 embryo-zero                    █                    1%
 CodeLinaro-mirror              █                    1%
 sciancimedia                   █                    1%
+Sarcobo1                       █                    1%
 vllm-project                   █                    1%
 niewan2012-eng                 █                    1%
+Serp3n7                        █                    1%
 rdatguacharo-hue               █                    1%
 ```
 
@@ -77,7 +79,7 @@ rdatguacharo-hue               █                    1%
 3. **6** 个 PR 仍在开放/Review 中。
 4. 活跃高峰出现在 **2026-09-02**（28 次活动），展现了高强度的工作节奏。
 5. 创建了 **19** 个 Issue，涉及项目规划、Bug 追踪和社区互动。
-6. 在 51 个仓库提交了 **79** 次代码。
+6. 在 53 个仓库提交了 **81** 次代码。
 
 ### 📊 与上一个双周对比
 
@@ -85,12 +87,12 @@ rdatguacharo-hue               █                    1%
 
 | 指标 | 上双周 | 本双周 | 变化 | 趋势 |
 |------|--------|--------|------|------|
-| **总活动量** | 65 | **132** | +103% | 📈 +67 |
+| **总活动量** | 65 | **134** | +106% | 📈 +69 |
 | Pull Request | 26 | 34 | +31% | 📈 +8 |
 | Issue | 0 | 19 | 🆕 新增 | 📈 +19 |
-| Commit | 39 | 79 | +103% | 📈 +40 |
+| Commit | 39 | 81 | +108% | 📈 +42 |
 
-- 🆕 **新增活跃仓库**：`BallParkBanter/pocketpal-bray`, `CodeLinaro-mirror/yocto-mirrors_github_prometheus_common`, `FeAlias/IAMathTutor`, `Kanhaiyamisra/PocketPal`, `PC267/pocketpal-ai`, `Solarity-AI/mimir-offline-ai-android`, `a-ghorbani/pocketpal-ai`, `chromium-full-mirror/external_github.com_prometheus_common`, `danylomaiberov-max/pocket-pal-fork`, `dongjiang1989/dongjiang1989`, `e2bgateway/e2bgateway`, `embryo-zero/embryo-monitor`, `grafana/mimir-prometheus`, `gurpyarsingh6367-create/gur-ai`, `jangid-ankit/pocketpal-reverse-engineered`, `joshuajimenezw-spec/UCVAG`, `joshuajimenezw-spec/UCVAG-IA`, `kubernetes-sigs/external-dns`, `linarezwilyer2-boop/UCVAG-1.1`, `longtime04/pocketpal-ai`, `lucaslevitation-cyber/Intelig-ncia-artificial`, `mybigday/llama.rn`, `niewan2012-eng/pocketpal-ai-mod`, `ollama/ollama`, `prometheus-operator/community`, `prometheus/alertmanager`, `prometheus/common`, `prometheus/node_exporter`, `prometheus/prometheus`, `prometheus/sigv4`, `rdatguacharo-hue/UCVAG`, `realizer-1966/pocketpal-ai`, `reehazshrestha/PoketPals-AI`, `sciancimedia/mi-ia-voz`, `shawnlinator/beryl-seal`, `shawnlinator/indigo-zebu`, `skullrex0987-ctrl/pocketpal-ai-mali`, `srecloud20/nodeexporter`, `techphonever/Agentfreshia`, `velmurugan61682-ai/ai-brain`
+- 🆕 **新增活跃仓库**：`CodeLinaro-mirror/yocto-mirrors_github_prometheus_common`, `FeAlias/IAMathTutor`, `Kanhaiyamisra/PocketPal`, `PC267/pocketpal-ai`, `Sarcobo1/Uchqun`, `Serp3n7/pocketpal-ai`, `Solarity-AI/mimir-offline-ai-android`, `a-ghorbani/pocketpal-ai`, `chromium-full-mirror/external_github.com_prometheus_common`, `danylomaiberov-max/pocket-pal-fork`, `dongjiang1989/dongjiang1989`, `e2bgateway/e2bgateway`, `embryo-zero/embryo-monitor`, `grafana/mimir-prometheus`, `gurpyarsingh6367-create/gur-ai`, `jangid-ankit/pocketpal-reverse-engineered`, `jicki/node_exporter`, `joshuajimenezw-spec/UCVAG`, `joshuajimenezw-spec/UCVAG-IA`, `kubernetes-sigs/external-dns`, `linarezwilyer2-boop/UCVAG-1.1`, `longtime04/pocketpal-ai`, `lucaslevitation-cyber/Intelig-ncia-artificial`, `mybigday/llama.rn`, `niewan2012-eng/pocketpal-ai-mod`, `ollama/ollama`, `prometheus-operator/community`, `prometheus/alertmanager`, `prometheus/common`, `prometheus/node_exporter`, `prometheus/prometheus`, `prometheus/sigv4`, `rdatguacharo-hue/UCVAG`, `realizer-1966/pocketpal-ai`, `reehazshrestha/PoketPals-AI`, `sciancimedia/mi-ia-voz`, `shawnlinator/beryl-seal`, `shawnlinator/indigo-zebu`, `skullrex0987-ctrl/pocketpal-ai-mali`, `srecloud20/nodeexporter`, `techphonever/Agentfreshia`, `velmurugan61682-ai/ai-brain`
 - ❌ **不再活跃的仓库**：`CodeLinaro-mirror/yocto-mirrors_github_prometheus_procfs`, `Project-HAMi/HAMi`, `XHToken/community`, `a2aproject/a2a-go`, `chromium-full-mirror/external_github.com_prometheus_procfs`, `enclawed/omcp`, `helloworldjhb/HAMi`, `modelcontextprotocol/modelcontextprotocol`, `prometheus/procfs`, `zhcndoc/mcp`
 - 🔄 **工作重心转移**：从 **kubernetes-sigs** 转向 **e2bgateway**
 
@@ -100,10 +102,10 @@ rdatguacharo-hue               █                    1%
 
 | 指标 | 数量 | 说明 |
 |------|------|------|
-| 📊 **总活动** | **132** | PR + Issue + Commit |
+| 📊 **总活动** | **134** | PR + Issue + Commit |
 | 📝 **Pull Request** | 34 | 已合并 28，开放 6 |
 | 📋 **Issue** | 19 | 创建 Issue |
-| 💻 **Commit** | 79 | 代码提交 |
+| 💻 **Commit** | 81 | 代码提交 |
 
 ---
 
@@ -111,18 +113,18 @@ rdatguacharo-hue               █                    1%
 
 | 日期 | 活动数 | 活跃度 | 主要工作 |
 |------|--------|--------|----------|
-| **2026-08-31（一）** | **8** | ████████ | 8 项活动（prometheus/sigv4, prometheus/node_exporter, XHToken/Spark-plugin） |
+| **2026-08-31（一）** | **9** | █████████ | 9 项活动（kubernetes-sigs/agent-sandbox), srecloud20/nodeexporter, prometheus/node_exporter） |
 | 2026-09-01（二） | 1 | █░░░░ | PR #8784 (prometheus-operator/prometheus-operator) |
-| **2026-09-02（三）** | **28** | ████████████████████ | 28 项活动（e2bgateway/e2bgateway, prometheus/prometheus, prometheus/prometheus)） |
-| **2026-09-03（四）** | **6** | ██████ | 6 项活动（prometheus-operator/prometheus-operator, prometheus-operator/prometheus-operator), agentgateway/agentgateway)） |
-| **2026-09-04（五）** | **13** | █████████████ | 13 项活动（prometheus-operator/prometheus-operator, kubernetes-sigs/kubebuilder, yumaitau/magpie-gateway） |
+| **2026-09-02（三）** | **28** | ████████████████████ | 28 项活动（embryo-zero/embryo-monitor, prometheus/prometheus, prometheus-operator/prometheus-operator） |
+| **2026-09-03（四）** | **6** | ██████ | 6 项活动（prometheus-operator/prometheus-operator, XHToken/Spark-X2.6, agentgateway/agentgateway)） |
+| **2026-09-04（五）** | **13** | █████████████ | 13 项活动（kubernetes-sigs/agent-sandbox), vllm-project/aibrix, prometheus-operator/prometheus-operator） |
 | 2026-09-05（六） | 2 | ██░░░ | PR #1571 (kubernetes-sigs/agent-sandbox); kubernetes-sigs/agent-sandbox: feat: upgrade contr |
-| **2026-09-06（日）** | **6** | ██████ | 6 项活动（agentgateway/agentgateway), dongjiang1989/dongjiang1989, iflytek/website） |
-| **2026-09-07（一）** | **6** | ██████ | 6 项活动（mybigday/llama.rn), ollama/ollama), prometheus-operator/prometheus-operator)） |
-| **2026-09-08（二）** | **15** | ███████████████ | 15 项活动（e2bgateway/e2bgateway, a-ghorbani/pocketpal-ai), XHToken/Spark-X2.6） |
-| **2026-09-09（三）** | **8** | ████████ | 8 项活动（jacobsee/usr-kubernetes-sigs-controller-tools, kubernetes-sigs/controller-tools, agentgateway/agentgateway） |
-| **2026-09-10（四）** | **23** | ████████████████████ | 23 项活动（a-ghorbani/pocketpal-ai, joshuajimenezw-spec/UCVAG, velmurugan61682-ai/ai-brain） |
-| **2026-09-11（五）** | **11** | ███████████ | 11 项活动（iflytek/website), e2bgateway/e2bgateway, yumaitau/magpie-gateway） |
+| **2026-09-06（日）** | **6** | ██████ | 6 项活动（iflytek/website), dongjiang1989/dongjiang1989, iflytek/website） |
+| **2026-09-07（一）** | **6** | ██████ | 6 项活动（prometheus/common), dongjiang1989/dongjiang1989, mybigday/llama.rn)） |
+| **2026-09-08（二）** | **15** | ███████████████ | 15 项活动（XHToken/Spark-X2.6, agentgateway/agentgateway), e2bgateway/e2bgateway)） |
+| **2026-09-09（三）** | **8** | ████████ | 8 项活动（yumaitau/magpie-gateway, devmwangi/t-aegis, agentgateway/agentgateway） |
+| **2026-09-10（四）** | **24** | ████████████████████ | 24 项活动（joshuajimenezw-spec/UCVAG-IA, Sarcobo1/Uchqun, skullrex0987-ctrl/pocketpal-ai-mali） |
+| **2026-09-11（五）** | **11** | ███████████ | 11 项活动（iflytek/website, iflytek/website), kubernetes-sigs/agent-sandbox） |
 | 2026-09-12（六） | 2 | ██░░░ | PR #987 (prometheus/common); XHToken/Spark-X2.6: Update release notes for Spark |
 | 2026-09-13（日） | 3 | ███░░ | chromium-full-mirror/external_github.com_prometheu; CodeLinaro-mirror/yocto-mirrors_github_prometheus_; prometheus/common: Update gofumpt config and apply |
 
@@ -136,49 +138,51 @@ rdatguacharo-hue               █                    1%
 
 | 组织 | 活动数 | 占比 | 核心仓库 | 贡献类型 |
 |------|--------|------|----------|----------|
-| **e2bgateway** | 32 | 24.2% | e2bgateway/e2bgateway(32) | Issue, PR, Push |
-| kubernetes-sigs | 11 | 8.3% | kubernetes-sigs/agent-sandbox(5), kubernetes-sigs/controller-tools(2), kubernetes-sigs/controller-runtime(2) | PR, Push |
-| prometheus | 10 | 7.6% | prometheus/common(3), prometheus/node_exporter(3), prometheus/prometheus(2) | PR, Push |
-| prometheus-operator | 9 | 6.8% | prometheus-operator/prometheus-operator(8), prometheus-operator/community(1) | Issue, PR, Push |
-| agentgateway | 8 | 6.1% | agentgateway/agentgateway(8) | PR, Push |
+| **e2bgateway** | 32 | 23.9% | e2bgateway/e2bgateway(32) | Issue, PR, Push |
+| kubernetes-sigs | 11 | 8.2% | kubernetes-sigs/agent-sandbox(5), kubernetes-sigs/controller-tools(2), kubernetes-sigs/controller-runtime(2) | PR, Push |
+| prometheus | 10 | 7.5% | prometheus/common(3), prometheus/node_exporter(3), prometheus/prometheus(2) | PR, Push |
+| prometheus-operator | 9 | 6.7% | prometheus-operator/prometheus-operator(8), prometheus-operator/community(1) | Issue, PR, Push |
+| agentgateway | 8 | 6.0% | agentgateway/agentgateway(8) | PR, Push |
 | iflytek | 6 | 4.5% | iflytek/website(6) | PR, Push |
-| XHToken | 5 | 3.8% | XHToken/Spark-X2.6(4), XHToken/Spark-plugin(1) | Push |
-| a-ghorbani | 3 | 2.3% | a-ghorbani/pocketpal-ai(3) | PR, Push |
-| BRIDGE-ALLAH | 3 | 2.3% | BRIDGE-ALLAH/MW-GATEWAY(3) | Push |
-| yumaitau | 3 | 2.3% | yumaitau/magpie-gateway(3) | Push |
-| rickmwas | 3 | 2.3% | rickmwas/t-aegis(3) | Push |
-| johan-sellstrom | 3 | 2.3% | johan-sellstrom/agentgateway(3) | Push |
+| XHToken | 5 | 3.7% | XHToken/Spark-X2.6(4), XHToken/Spark-plugin(1) | Push |
+| a-ghorbani | 3 | 2.2% | a-ghorbani/pocketpal-ai(3) | PR, Push |
+| BRIDGE-ALLAH | 3 | 2.2% | BRIDGE-ALLAH/MW-GATEWAY(3) | Push |
+| yumaitau | 3 | 2.2% | yumaitau/magpie-gateway(3) | Push |
+| devmwangi | 3 | 2.2% | devmwangi/t-aegis(3) | Push |
+| johan-sellstrom | 3 | 2.2% | johan-sellstrom/agentgateway(3) | Push |
 | mybigday | 2 | 1.5% | mybigday/llama.rn(2) | PR, Push |
 | ollama | 2 | 1.5% | ollama/ollama(2) | Issue, PR |
 | dongjiang1989 | 2 | 1.5% | dongjiang1989/dongjiang1989(2) | Push |
 | joshuajimenezw-spec | 2 | 1.5% | joshuajimenezw-spec/UCVAG-IA(1), joshuajimenezw-spec/UCVAG(1) | Push |
 | shawnlinator | 2 | 1.5% | shawnlinator/beryl-seal(1), shawnlinator/indigo-zebu(1) | Push |
-| PC267 | 1 | 0.8% | PC267/pocketpal-ai(1) | Push |
-| jangid-ankit | 1 | 0.8% | jangid-ankit/pocketpal-reverse-engineered(1) | Push |
-| techphonever | 1 | 0.8% | techphonever/Agentfreshia(1) | Push |
-| Solarity-AI | 1 | 0.8% | Solarity-AI/mimir-offline-ai-android(1) | Push |
-| grafana | 1 | 0.8% | grafana/mimir-prometheus(1) | Push |
-| danylomaiberov-max | 1 | 0.8% | danylomaiberov-max/pocket-pal-fork(1) | Push |
-| gurpyarsingh6367-create | 1 | 0.8% | gurpyarsingh6367-create/gur-ai(1) | Push |
-| linarezwilyer2-boop | 1 | 0.8% | linarezwilyer2-boop/UCVAG-1.1(1) | Push |
-| chromium-full-mirror | 1 | 0.8% | chromium-full-mirror/external_github.com_prometheus_common(1) | Push |
-| skullrex0987-ctrl | 1 | 0.8% | skullrex0987-ctrl/pocketpal-ai-mali(1) | Push |
-| BallParkBanter | 1 | 0.8% | BallParkBanter/pocketpal-bray(1) | Push |
-| jacobsee | 1 | 0.8% | jacobsee/usr-kubernetes-sigs-controller-tools(1) | Push |
-| velmurugan61682-ai | 1 | 0.8% | velmurugan61682-ai/ai-brain(1) | Push |
-| lucaslevitation-cyber | 1 | 0.8% | lucaslevitation-cyber/Intelig-ncia-artificial(1) | Push |
-| longtime04 | 1 | 0.8% | longtime04/pocketpal-ai(1) | Push |
-| srecloud20 | 1 | 0.8% | srecloud20/nodeexporter(1) | Push |
-| FeAlias | 1 | 0.8% | FeAlias/IAMathTutor(1) | Push |
-| reehazshrestha | 1 | 0.8% | reehazshrestha/PoketPals-AI(1) | Push |
-| realizer-1966 | 1 | 0.8% | realizer-1966/pocketpal-ai(1) | Push |
-| Kanhaiyamisra | 1 | 0.8% | Kanhaiyamisra/PocketPal(1) | Push |
-| embryo-zero | 1 | 0.8% | embryo-zero/embryo-monitor(1) | Push |
-| CodeLinaro-mirror | 1 | 0.8% | CodeLinaro-mirror/yocto-mirrors_github_prometheus_common(1) | Push |
-| sciancimedia | 1 | 0.8% | sciancimedia/mi-ia-voz(1) | Push |
-| vllm-project | 1 | 0.8% | vllm-project/aibrix(1) | Push |
-| niewan2012-eng | 1 | 0.8% | niewan2012-eng/pocketpal-ai-mod(1) | Push |
-| rdatguacharo-hue | 1 | 0.8% | rdatguacharo-hue/UCVAG(1) | Push |
+| PC267 | 1 | 0.7% | PC267/pocketpal-ai(1) | Push |
+| jangid-ankit | 1 | 0.7% | jangid-ankit/pocketpal-reverse-engineered(1) | Push |
+| techphonever | 1 | 0.7% | techphonever/Agentfreshia(1) | Push |
+| Solarity-AI | 1 | 0.7% | Solarity-AI/mimir-offline-ai-android(1) | Push |
+| grafana | 1 | 0.7% | grafana/mimir-prometheus(1) | Push |
+| danylomaiberov-max | 1 | 0.7% | danylomaiberov-max/pocket-pal-fork(1) | Push |
+| gurpyarsingh6367-create | 1 | 0.7% | gurpyarsingh6367-create/gur-ai(1) | Push |
+| jicki | 1 | 0.7% | jicki/node_exporter(1) | Push |
+| linarezwilyer2-boop | 1 | 0.7% | linarezwilyer2-boop/UCVAG-1.1(1) | Push |
+| chromium-full-mirror | 1 | 0.7% | chromium-full-mirror/external_github.com_prometheus_common(1) | Push |
+| skullrex0987-ctrl | 1 | 0.7% | skullrex0987-ctrl/pocketpal-ai-mali(1) | Push |
+| jacobsee | 1 | 0.7% | jacobsee/usr-kubernetes-sigs-controller-tools(1) | Push |
+| velmurugan61682-ai | 1 | 0.7% | velmurugan61682-ai/ai-brain(1) | Push |
+| lucaslevitation-cyber | 1 | 0.7% | lucaslevitation-cyber/Intelig-ncia-artificial(1) | Push |
+| longtime04 | 1 | 0.7% | longtime04/pocketpal-ai(1) | Push |
+| srecloud20 | 1 | 0.7% | srecloud20/nodeexporter(1) | Push |
+| FeAlias | 1 | 0.7% | FeAlias/IAMathTutor(1) | Push |
+| reehazshrestha | 1 | 0.7% | reehazshrestha/PoketPals-AI(1) | Push |
+| realizer-1966 | 1 | 0.7% | realizer-1966/pocketpal-ai(1) | Push |
+| Kanhaiyamisra | 1 | 0.7% | Kanhaiyamisra/PocketPal(1) | Push |
+| embryo-zero | 1 | 0.7% | embryo-zero/embryo-monitor(1) | Push |
+| CodeLinaro-mirror | 1 | 0.7% | CodeLinaro-mirror/yocto-mirrors_github_prometheus_common(1) | Push |
+| sciancimedia | 1 | 0.7% | sciancimedia/mi-ia-voz(1) | Push |
+| Sarcobo1 | 1 | 0.7% | Sarcobo1/Uchqun(1) | Push |
+| vllm-project | 1 | 0.7% | vllm-project/aibrix(1) | Push |
+| niewan2012-eng | 1 | 0.7% | niewan2012-eng/pocketpal-ai-mod(1) | Push |
+| Serp3n7 | 1 | 0.7% | Serp3n7/pocketpal-ai(1) | Push |
+| rdatguacharo-hue | 1 | 0.7% | rdatguacharo-hue/UCVAG(1) | Push |
 
 ### 4.2 仓库详细 Top 10
 
@@ -343,7 +347,7 @@ rdatguacharo-hue               █                    1%
 | iflytek/website | 3 | 2026-09-06 | fix(deps): resolve 6 security vulnerabilities and ; fix(contribute): ensure contributor data fetched d; chore(deps): bump svgo, sharp, smol-toml to resolv |
 | BRIDGE-ALLAH/MW-GATEWAY | 3 | 2026-09-11 | fix(xds): harden leaf cert rotation with observabi; fix(mcp): propagate _meta envelope to multi-target; fix(controller): propagate Gateway ancestry throug |
 | yumaitau/magpie-gateway | 3 | 2026-09-11 | fix(xds): harden leaf cert rotation with observabi; fix(mcp): propagate _meta envelope to multi-target; fix(controller): propagate Gateway ancestry throug |
-| rickmwas/t-aegis | 3 | 2026-09-11 | fix(xds): harden leaf cert rotation with observabi; fix(mcp): propagate _meta envelope to multi-target; fix(controller): propagate Gateway ancestry throug |
+| devmwangi/t-aegis | 3 | 2026-09-11 | fix(xds): harden leaf cert rotation with observabi; fix(mcp): propagate _meta envelope to multi-target; fix(controller): propagate Gateway ancestry throug |
 | johan-sellstrom/agentgateway | 3 | 2026-09-11 | fix(xds): harden leaf cert rotation with observabi; fix(mcp): propagate _meta envelope to multi-target; fix(controller): propagate Gateway ancestry throug |
 | kubernetes-sigs/controller-runtime | 2 | 2026-09-03 | 🐛 Fix goroutine leaks in cache Start() methods; 🌱 Bump to golangci-lint v2.13.1 (#3580) |
 | kubernetes-sigs/agent-sandbox | 2 | 2026-09-05 | feat: upgrade controller-runtime to v0.25.0 and en; fix(sandboxd): kill process group on context cance |
@@ -358,6 +362,7 @@ rdatguacharo-hue               █                    1%
 | danylomaiberov-max/pocket-pal-fork | 1 | 2026-09-10 | chore(deps): upgrade llama.rn to 0.13.0-rc.3 (llam |
 | gurpyarsingh6367-create/gur-ai | 1 | 2026-09-10 | chore(deps): upgrade llama.rn to 0.13.0-rc.3 (llam |
 | prometheus/sigv4 | 1 | 2026-08-31 | feat: add SessionName and Tags support for STS Ass |
+| jicki/node_exporter | 1 | 2026-08-31 | ump prometheus/procfs to v0.22.0 (#3799) |
 | linarezwilyer2-boop/UCVAG-1.1 | 1 | 2026-09-10 | chore(deps): upgrade llama.rn to 0.13.0-rc.3 (llam |
 | a-ghorbani/pocketpal-ai | 1 | 2026-09-10 | chore(deps): upgrade llama.rn to 0.13.0-rc.3 (llam |
 | mybigday/llama.rn | 1 | 2026-09-08 | feat: sync llama.cpp to b10829 (#388) |
@@ -365,7 +370,6 @@ rdatguacharo-hue               █                    1%
 | skullrex0987-ctrl/pocketpal-ai-mali | 1 | 2026-09-10 | chore(deps): upgrade llama.rn to 0.13.0-rc.3 (llam |
 | joshuajimenezw-spec/UCVAG-IA | 1 | 2026-09-10 | chore(deps): upgrade llama.rn to 0.13.0-rc.3 (llam |
 | kubernetes-sigs/kubebuilder | 1 | 2026-09-04 | ✨ (go/v4): upgrade golangci-lint to v2.13.1 (#5992 |
-| BallParkBanter/pocketpal-bray | 1 | 2026-09-10 | chore(deps): upgrade llama.rn to 0.13.0-rc.3 (llam |
 | jacobsee/usr-kubernetes-sigs-controller-tools | 1 | 2026-09-09 | chore(deps): bump sigs.k8s.io/controller-runtime f |
 | velmurugan61682-ai/ai-brain | 1 | 2026-09-10 | chore(deps): upgrade llama.rn to 0.13.0-rc.3 (llam |
 | lucaslevitation-cyber/Intelig-ncia-artificial | 1 | 2026-09-10 | chore(deps): upgrade llama.rn to 0.13.0-rc.3 (llam |
@@ -383,9 +387,11 @@ rdatguacharo-hue               █                    1%
 | CodeLinaro-mirror/yocto-mirrors_github_prometheus_common | 1 | 2026-09-13 | Update gofumpt config and apply new formatting (#9 |
 | sciancimedia/mi-ia-voz | 1 | 2026-09-10 | chore(deps): upgrade llama.rn to 0.13.0-rc.3 (llam |
 | prometheus/common | 1 | 2026-09-13 | Update gofumpt config and apply new formatting (#9 |
+| Sarcobo1/Uchqun | 1 | 2026-09-10 | chore(deps): upgrade llama.rn to 0.13.0-rc.3 (llam |
 | vllm-project/aibrix | 1 | 2026-09-04 | [CI] Upgrade golangci-lint to v2.13.1 (#2630) |
 | niewan2012-eng/pocketpal-ai-mod | 1 | 2026-09-10 | chore(deps): upgrade llama.rn to 0.13.0-rc.3 (llam |
 | joshuajimenezw-spec/UCVAG | 1 | 2026-09-10 | chore(deps): upgrade llama.rn to 0.13.0-rc.3 (llam |
+| Serp3n7/pocketpal-ai | 1 | 2026-09-10 | chore(deps): upgrade llama.rn to 0.13.0-rc.3 (llam |
 | rdatguacharo-hue/UCVAG | 1 | 2026-09-10 | chore(deps): upgrade llama.rn to 0.13.0-rc.3 (llam |
 
 ---
@@ -410,4 +416,4 @@ rdatguacharo-hue               █                    1%
 
 ---
 
-*报告生成时间：2026-12-21 | 数据来源：GitHub Search API, Events API*
+*报告生成时间：2026-12-28 | 数据来源：GitHub Search API, Events API*

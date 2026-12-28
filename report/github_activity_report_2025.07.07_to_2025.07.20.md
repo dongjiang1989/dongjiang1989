@@ -2,10 +2,10 @@
 
 > **统计周期**：2025年7月7日 — 2025年7月20日
 > **用户**：[dongjiang1989](https://github.com/dongjiang1989)（dongjiang）
-> **身份**：Baidu && Alibaba && DiDi && Huawei | Beijing
+> **身份**：Baidu && Alibaba && DiDi && Huawei | Beijing, World
 > **简介**：I like share！
 @prometheus & @agentgateway & @kubernetes-sigs team member. @ai-dynamo contributor
-> **公开仓库数**：270 | **Followers**：110 | **Following**：33
+> **公开仓库数**：272 | **Followers**：110 | **Following**：33
 
 ---
 
@@ -82,12 +82,12 @@ kev1N916                       █                    5%
 |------|--------|--------|----------|
 | 2025-07-07（一） | 2 | ██░░░ | solution156/kubeblocks-addons: Fix: add redis shar; apecloud/kubeblocks-addons: Fix: add redis shardin |
 | 2025-07-08（二） | 0 | ░░░░░ | — |
-| **2025-07-09（三）** | **11** | ███████████ | 11 项活动（volcano-sh/volcano, bhcoder23/volcano, GsonZhao/volcano） |
+| **2025-07-09（三）** | **11** | ███████████ | 11 项活动（bhcoder23/volcano, AhmaadKaleeem/volcano, handan-yxh/volcano-old-test） |
 | 2025-07-10（四） | 3 | ███░░ | kaicontext-lab/replay-prometheus-operator-0y1j6b: ; prometheus-operator/prometheus-operator: update go; kaicontext-lab/replay-prometheus-operator-dwi1in:  |
 | 2025-07-11（五） | 0 | ░░░░░ | — |
 | 2025-07-12（六） | 0 | ░░░░░ | — |
 | 2025-07-13（日） | 0 | ░░░░░ | — |
-| 2025-07-14（一） | 4 | ████░ | 4 项活动（kubeservice-stack/golang-tools, kubeservice-stack/golang-tools)） |
+| 2025-07-14（一） | 4 | ████░ | 4 项活动（kubeservice-stack/golang-tools), kubeservice-stack/golang-tools） |
 | 2025-07-15（二） | 0 | ░░░░░ | — |
 | 2025-07-16（三） | 2 | ██░░░ | PR #7728 (prometheus-operator/prometheus-operator); PR #7725 (prometheus-operator/prometheus-operator) |
 | 2025-07-17（四） | 0 | ░░░░░ | — |
@@ -244,4 +244,4 @@ kev1N916                       █                    5%
 
 ---
 
-*报告生成时间：2026-12-21 | 数据来源：GitHub Search API, Events API*
+*报告生成时间：2026-12-28 | 数据来源：GitHub Search API, Events API*

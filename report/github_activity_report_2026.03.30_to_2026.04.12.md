@@ -2,10 +2,10 @@
 
 > **统计周期**：2026年3月30日 — 2026年4月12日
 > **用户**：[dongjiang1989](https://github.com/dongjiang1989)（dongjiang）
-> **身份**：Baidu && Alibaba && DiDi && Huawei | Beijing
+> **身份**：Baidu && Alibaba && DiDi && Huawei | Beijing, World
 > **简介**：I like share！
 @prometheus & @agentgateway & @kubernetes-sigs team member. @ai-dynamo contributor
-> **公开仓库数**：270 | **Followers**：110 | **Following**：33
+> **公开仓库数**：272 | **Followers**：110 | **Following**：33
 
 ---
 
@@ -83,7 +83,7 @@ prometheus                     █                    3%
 | 2026-04-06（一） | 0 | ░░░░░ | — |
 | 2026-04-07（二） | 3 | ███░░ | PR #8495 (prometheus-operator/prometheus-operator); PR #5157 (prometheus/alertmanager); PR #8494 (prometheus-operator/prometheus-operator) |
 | 2026-04-08（三） | 3 | ███░░ | PR #549 (kubernetes-sigs/agent-sandbox); PR #548 (kubernetes-sigs/agent-sandbox); PR #545 (kubernetes-sigs/agent-sandbox) |
-| **2026-04-09（四）** | **8** | ████████ | 8 项活动（prometheus-operator/prometheus-operator, shrutiyam-glitch/agent-sandbox-trial, kaicontext-lab/replay-prometheus-operator-0y1j6b） |
+| **2026-04-09（四）** | **8** | ████████ | 8 项活动（prometheus-operator/prometheus-operator, kubernetes-sigs/agent-sandbox, kaicontext-lab/replay-prometheus-operator-0y1j6b） |
 | **2026-04-10（五）** | **6** | ██████ | 6 项活动（dongjiang1989/opensearch-api） |
 | 2026-04-11（六） | 0 | ░░░░░ | — |
 | 2026-04-12（日） | 2 | ██░░░ | PR #576 (kubernetes-sigs/agent-sandbox); dongjiang1989/opensearch-api: update opensearch ap |
@@ -222,7 +222,7 @@ prometheus                     █                    3%
 | [dongjiang1989/opensearch-api](https://github.com/dongjiang1989/opensearch-api) | 2026-04-10 | opensearch-api apiserver |
 | [iflytek/skillhub](https://github.com/iflytek/skillhub) | 2026-04-09 | Self-hosted, open-source agent skill registry for enterprise |
 | [iflytek/astron-agent](https://github.com/iflytek/astron-agent) | 2026-04-07 | Enterprise-grade, commercial-friendly agentic workflow platf |
-| [Twigpine/openclaude](https://github.com/Twigpine/openclaude) | 2026-04-01 | runs anywhere. uses anything |
+| [Twigpine/openclaude](https://github.com/Twigpine/openclaude) | 2026-04-01 | Open terminal for any LLM |
 
 ---
 
@@ -232,4 +232,4 @@ prometheus                     █                    3%
 
 ---
 
-*报告生成时间：2026-12-21 | 数据来源：GitHub Search API, Events API*
+*报告生成时间：2026-12-28 | 数据来源：GitHub Search API, Events API*
